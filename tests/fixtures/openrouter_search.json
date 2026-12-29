@@ -1,0 +1,62 @@
+{
+ "id": "gen-example",
+ "object": "chat.completion",
+ "created": 1798531419,
+ "model": "anthropic/claude-opus-5.6",
+ "provider": "Claude Platform on AWS",
+ "system_fingerprint": null,
+ "service_tier": "default",
+ "choices": [
+  {
+   "index": 0,
+   "logprobs": null,
+   "finish_reason": "stop",
+   "native_finish_reason": "end_turn",
+   "message": {
+    "role": "assistant",
+    "content": "The winners were Aston Villa, 2-0, through a Nicolas Jackson goal and an Ilia Gruev own goal.",
+    "refusal": null,
+    "reasoning": null,
+    "annotations": [
+     {
+      "type": "url_citation",
+      "url_citation": {
+       "url": "https://www.sofascore.com/football/match/aston-villa-leeds-united/JsP",
+       "title": "Aston Villa vs Leeds United live score, H2H and lineups | Sofascore",
+       "start_index": 0,
+       "end_index": 0,
+       "content": "Aston Villa - Leeds United \u00b7 26/12/2026 \u00b7 12:30 \u00b7 Aston Villa \u00b7 2 - 0 \u00b7 Finished \u00b7 Leeds \u00b7 Ilia Gruev \u00b7 28' (OG) Nicolas Jackson \u00b7 16' Match Momentum ..."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 22077,
+  "completion_tokens": 130,
+  "total_tokens": 22207,
+  "cost": 0.100908,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.100908,
+   "upstream_inference_prompt_cost": 0.088308,
+   "upstream_inference_completions_cost": 0.0026
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  },
+  "server_tool_use_details": {
+   "web_search_requests": 1,
+   "web_fetch_requests": 0
+  }
+ }
+}

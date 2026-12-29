@@ -1,119 +1,120 @@
-from sqlalchemy import Column, Integer, String, Float, DateTime, ForeignKey, JSON, Index
-from sqlalchemy.orm import relationship
-from datetime import datetime
-from .database import Base
+"""Database tables. migrations/001_initial.sql must match (tests check it)."""
+
+from datetime import UTC, datetime
+
+from sqlalchemy import JSON, Boolean, Float, ForeignKey, Integer, String, Text
+from sqlalchemy.orm import Mapped, mapped_column, relationship
+
+from backend.database import Base, UTCDateTime
+
+
+def _now() -> datetime:
+    return datetime.now(UTC)
+
 
 class Prediction(Base):
+    """One council run on one event."""
+
     __tablename__ = "predictions"
 
-    id = Column(Integer, primary_key=True, index=True)
-    market_ticker = Column(String, index=True, nullable=False)
-    market_title = Column(String, nullable=False)
-    category = Column(String, index=True)
-    consensus_probability = Column(Float)
-    confidence = Column(Float)
-    recommendation = Column(String)
-    edge = Column(Float)
-    expected_value = Column(Float)
-    bet_size = Column(Float)
-    created_at = Column(DateTime, default=datetime.utcnow)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    event_ticker: Mapped[str] = mapped_column(String, index=True)
+    series_ticker: Mapped[str] = mapped_column(String)
+    title: Mapped[str] = mapped_column(String)
+    category: Mapped[str] = mapped_column(String, index=True)
+    rules: Mapped[str] = mapped_column(Text, default="")
+    starts_at: Mapped[datetime | None] = mapped_column(UTCDateTime)
+    close_time: Mapped[datetime] = mapped_column(UTCDateTime)
+    fee_multiplier: Mapped[float] = mapped_column(Float, default=1)
+    mutually_exclusive: Mapped[bool] = mapped_column(Boolean, default=False)
+    status: Mapped[str] = mapped_column(String, index=True)
+    error: Mapped[str | None] = mapped_column(Text)
+    research_summary: Mapped[str | None] = mapped_column(Text)
+    research_model: Mapped[str | None] = mapped_column(String)
+    research_cost_usd: Mapped[float] = mapped_column(Float, default=0)
+    sources: Mapped[list] = mapped_column(JSON, default=list)
+    confidence: Mapped[float | None] = mapped_column(Float)
+    spread: Mapped[float | None] = mapped_column(Float)
+    summary: Mapped[str] = mapped_column(Text, default="")
+    cost_usd: Mapped[float] = mapped_column(Float, default=0)
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=_now, index=True)
 
-    analyses = relationship("CouncilAnalysis", back_populates="prediction")
-    snapshots = relationship("MarketSnapshot", back_populates="prediction")
-    results = relationship("Result", back_populates="prediction")
+    outcomes: Mapped[list["PredictionOutcome"]] = relationship(
+        back_populates="prediction", cascade="all, delete-orphan", order_by="PredictionOutcome.id"
+    )
+    analyses: Mapped[list["CouncilAnalysis"]] = relationship(
+        back_populates="prediction", cascade="all, delete-orphan", order_by="CouncilAnalysis.id"
+    )
 
-    def to_dict(self):
-        return {
-            "id": self.id,
-            "market_ticker": self.market_ticker,
-            "market_title": self.market_title,
-            "category": self.category,
-            "consensus_probability": self.consensus_probability,
-            "confidence": self.confidence,
-            "recommendation": self.recommendation,
-            "edge": self.edge,
-            "expected_value": self.expected_value,
-            "bet_size": self.bet_size,
-            "created_at": self.created_at.isoformat() if self.created_at else None
-        }
+
+class PredictionOutcome(Base):
+    """One tradable outcome: the market snapshot, the council's number and the decision."""
+
+    __tablename__ = "prediction_outcomes"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    prediction_id: Mapped[int] = mapped_column(ForeignKey("predictions.id"), index=True)
+    market_ticker: Mapped[str] = mapped_column(String, index=True)
+    name: Mapped[str] = mapped_column(String)
+    yes_bid: Mapped[float] = mapped_column(Float)
+    yes_ask: Mapped[float] = mapped_column(Float)
+    no_ask: Mapped[float] = mapped_column(Float)
+    volume: Mapped[float] = mapped_column(Float)
+    open_interest: Mapped[float] = mapped_column(Float)
+    probability: Mapped[float | None] = mapped_column(Float)
+    recommendation: Mapped[str | None] = mapped_column(String)
+    edge: Mapped[float | None] = mapped_column(Float)
+    expected_value: Mapped[float | None] = mapped_column(Float)
+    reason: Mapped[str | None] = mapped_column(Text)
+
+    prediction: Mapped[Prediction] = relationship(back_populates="outcomes")
+    order: Mapped["OrderRow | None"] = relationship(back_populates="outcome", cascade="all, delete-orphan")
+    result: Mapped["Result | None"] = relationship(back_populates="outcome", cascade="all, delete-orphan")
+
 
 class CouncilAnalysis(Base):
     __tablename__ = "council_analyses"
 
-    id = Column(Integer, primary_key=True, index=True)
-    prediction_id = Column(Integer, ForeignKey("predictions.id"), nullable=False)
-    member_name = Column(String, nullable=False)
-    model_id = Column(String)
-    probability = Column(Float)
-    confidence = Column(String)
-    factors_for = Column(JSON)
-    factors_against = Column(JSON)
-    reasoning = Column(String)
-    created_at = Column(DateTime, default=datetime.utcnow)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    prediction_id: Mapped[int] = mapped_column(ForeignKey("predictions.id"), index=True)
+    persona: Mapped[str] = mapped_column(String)
+    model_id: Mapped[str] = mapped_column(String, index=True)
+    status: Mapped[str] = mapped_column(String)
+    probabilities: Mapped[dict] = mapped_column(JSON, default=dict)
+    confidence: Mapped[str | None] = mapped_column(String)
+    key_factors: Mapped[list] = mapped_column(JSON, default=list)
+    risks: Mapped[list] = mapped_column(JSON, default=list)
+    reasoning: Mapped[str] = mapped_column(Text, default="")
+    error: Mapped[str | None] = mapped_column(Text)
+    prompt_tokens: Mapped[int] = mapped_column(Integer, default=0)
+    completion_tokens: Mapped[int] = mapped_column(Integer, default=0)
+    cost_usd: Mapped[float] = mapped_column(Float, default=0)
 
-    prediction = relationship("Prediction", back_populates="analyses")
+    prediction: Mapped[Prediction] = relationship(back_populates="analyses")
 
-    def to_dict(self):
-        return {
-            "id": self.id,
-            "prediction_id": self.prediction_id,
-            "member_name": self.member_name,
-            "model_id": self.model_id,
-            "probability": self.probability,
-            "confidence": self.confidence,
-            "factors_for": self.factors_for,
-            "factors_against": self.factors_against,
-            "reasoning": self.reasoning,
-            "created_at": self.created_at.isoformat() if self.created_at else None
-        }
 
-class MarketSnapshot(Base):
-    __tablename__ = "market_snapshots"
+class OrderRow(Base):
+    __tablename__ = "orders"
 
-    id = Column(Integer, primary_key=True, index=True)
-    prediction_id = Column(Integer, ForeignKey("predictions.id"), nullable=False)
-    yes_price = Column(Float)
-    no_price = Column(Float)
-    volume = Column(Integer)
-    open_interest = Column(Integer)
-    close_time = Column(DateTime)
-    snapshot_at = Column(DateTime, default=datetime.utcnow)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    outcome_id: Mapped[int] = mapped_column(ForeignKey("prediction_outcomes.id"), unique=True)
+    side: Mapped[str] = mapped_column(String)
+    contracts: Mapped[int] = mapped_column(Integer)
+    price: Mapped[float] = mapped_column(Float)
+    fee: Mapped[float] = mapped_column(Float)
+    cost: Mapped[float] = mapped_column(Float)
+    broker: Mapped[str] = mapped_column(String)
 
-    prediction = relationship("Prediction", back_populates="snapshots")
+    outcome: Mapped[PredictionOutcome] = relationship(back_populates="order")
 
-    def to_dict(self):
-        return {
-            "id": self.id,
-            "prediction_id": self.prediction_id,
-            "yes_price": self.yes_price,
-            "no_price": self.no_price,
-            "volume": self.volume,
-            "open_interest": self.open_interest,
-            "close_time": self.close_time.isoformat() if self.close_time else None,
-            "snapshot_at": self.snapshot_at.isoformat() if self.snapshot_at else None
-        }
 
 class Result(Base):
     __tablename__ = "results"
 
-    id = Column(Integer, primary_key=True, index=True)
-    prediction_id = Column(Integer, ForeignKey("predictions.id"), nullable=False)
-    resolved_outcome = Column(String) # YES/NO/null
-    pnl = Column(Float)
-    resolved_at = Column(DateTime, default=datetime.utcnow)
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    outcome_id: Mapped[int] = mapped_column(ForeignKey("prediction_outcomes.id"), unique=True)
+    settlement_value: Mapped[float] = mapped_column(Float)
+    pnl: Mapped[float] = mapped_column(Float)
+    resolved_at: Mapped[datetime] = mapped_column(UTCDateTime)
 
-    prediction = relationship("Prediction", back_populates="results")
-
-    def to_dict(self):
-        return {
-            "id": self.id,
-            "prediction_id": self.prediction_id,
-            "resolved_outcome": self.resolved_outcome,
-            "pnl": self.pnl,
-            "resolved_at": self.resolved_at.isoformat() if self.resolved_at else None
-        }
-
-# Indexes for performance
-Index("ix_council_analyses_prediction_id", CouncilAnalysis.prediction_id)
-Index("ix_market_snapshots_prediction_id", MarketSnapshot.prediction_id)
-Index("ix_results_prediction_id", Result.prediction_id)
+    outcome: Mapped[PredictionOutcome] = relationship(back_populates="result")

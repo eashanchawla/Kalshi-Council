@@ -1,86 +1,95 @@
+"""OpenRouter chat completions client."""
+
+import time
+from typing import Any
+
 import requests
-from typing import List, Dict, Any, Optional
-from pydantic import BaseModel
-from backend.config import settings
 
-class TokenUsage(BaseModel):
-    prompt_tokens: int
-    completion_tokens: int
-    total_tokens: int
+from backend.config import get_settings
+from backend.schemas import Source
+from backend.services.interfaces import LLMResponse
 
-class ChatResponse(BaseModel):
-    content: str
-    model: str
-    usage: TokenUsage
-    raw_response: Dict[str, Any]
+URL = "https://openrouter.ai/api/v1/chat/completions"
+RETRY_STATUSES = {408, 429, 500, 502, 503, 504}
+
+
+class LLMError(RuntimeError):
+    pass
+
 
 class OpenRouterClient:
-    def __init__(self, api_key: Optional[str] = None):
-        self.api_key = api_key or settings.OPENROUTER_API_KEY
-        self.base_url = "https://openrouter.ai/api/v1"
+    def __init__(self, api_key: str | None = None, timeout: float = 300, retries: int = 2, sleep=time.sleep):
+        self.api_key = api_key or get_settings().openrouter_api_key
+        self.timeout, self.retries, self.sleep = timeout, retries, sleep
 
     def chat(
         self,
-        messages: List[Dict[str, str]],
-        model: Optional[str] = None,
-        system: Optional[str] = None,
-        max_tokens: Optional[int] = None,
-        tools: Optional[List[Dict[str, Any]]] = None,
-        temperature: float = 1.0
-    ) -> ChatResponse:
-        """
-        Calls OpenRouter's /api/v1/chat/completions endpoint.
-        """
-        target_model = model or settings.OPENROUTER_DEFAULT_MODEL
+        model: str,
+        messages: list[dict[str, Any]],
+        *,
+        max_tokens: int = 8000,
+        json_schema: dict[str, Any] | None = None,
+        web_search: bool = False,
+    ) -> LLMResponse:
+        if not self.api_key:
+            raise LLMError("OPENROUTER_API_KEY is not set")
+        payload: dict[str, Any] = {"model": model, "messages": messages, "max_tokens": max_tokens}
+        if json_schema:
+            payload["response_format"] = {
+                "type": "json_schema",
+                "json_schema": {"name": "answer", "strict": True, "schema": json_schema},
+            }
+            payload["provider"] = {"require_parameters": True}
+        if web_search:
+            payload["tools"] = [
+                {"type": "openrouter:web_search", "parameters": {"max_uses": 4, "max_results": 5}}
+            ]
+        return self._parse(self._post(payload), model)
 
-        headers = {
-            "Authorization": f"Bearer {self.api_key}",
-            "Content-Type": "application/json",
-            "HTTP-Referer": "https://github.com/kalshi-council", # Site name for OpenRouter rankings
-            "X-Title": "Kalshi Council"
-        }
+    def _post(self, payload: dict) -> dict:
+        for attempt in range(self.retries + 1):
+            last = attempt == self.retries
+            try:
+                response = requests.post(
+                    URL, headers={"Authorization": f"Bearer {self.api_key}"}, json=payload, timeout=self.timeout
+                )
+            except (requests.ConnectionError, requests.Timeout) as exc:
+                if last:
+                    raise LLMError(f"OpenRouter unreachable: {exc}") from exc
+            else:
+                if response.status_code == 200:
+                    return response.json()
+                if last or response.status_code not in RETRY_STATUSES:
+                    raise LLMError(f"OpenRouter HTTP {response.status_code}: {response.text[:300]}")
+            self.sleep(2 ** (attempt + 1))
+        raise AssertionError("unreachable")
 
-        # Prepare messages
-        formatted_messages = []
-        if system:
-            formatted_messages.append({"role": "system", "content": system})
-        formatted_messages.extend(messages)
-
-        payload = {
-            "model": target_model,
-            "messages": formatted_messages,
-            "temperature": temperature
-        }
-
-        if max_tokens:
-            payload["max_tokens"] = max_tokens
-        if tools:
-            payload["tools"] = tools
-
-        response = requests.post(
-            f"{self.base_url}/chat/completions",
-            headers=headers,
-            json=payload
-        )
-        response.raise_for_status()
-        data = response.json()
-
-        # Extract content and usage
+    @staticmethod
+    def _parse(data: dict, model: str) -> LLMResponse:
+        # Provider failures can arrive inside a 200 response.
+        error = data.get("error") or (data.get("choices") or [{}])[0].get("error")
+        if error:
+            raise LLMError(f"{model}: {error.get('message', error)}")
+        if not data.get("choices"):
+            raise LLMError(f"{model}: response had no choices")
         choice = data["choices"][0]
-        content = choice["message"].get("content", "")
-        usage_data = data.get("usage", {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0})
-
-        usage = TokenUsage(
-            prompt_tokens=usage_data.get("prompt_tokens", 0),
-            completion_tokens=usage_data.get("completion_tokens", 0),
-            total_tokens=usage_data.get("total_tokens", 0)
-        )
-
-        return ChatResponse(
+        content = choice["message"].get("content")
+        if choice.get("finish_reason") == "length":
+            raise LLMError(f"{model}: answer was cut off at max_tokens")
+        if not content:
+            raise LLMError(f"{model}: empty answer (finish_reason={choice.get('finish_reason')})")
+        cited = {
+            a["url_citation"]["url"]: a["url_citation"].get("title") or ""
+            for a in choice["message"].get("annotations") or []
+            if a.get("type") == "url_citation"
+        }
+        usage = data.get("usage") or {}
+        return LLMResponse(
             content=content,
-            model=data.get("model", target_model),
-            usage=usage,
-            raw_response=data
+            model=data.get("model", model),
+            sources=[Source(url=u, title=t) for u, t in cited.items()],
+            web_searches=(usage.get("server_tool_use_details") or {}).get("web_search_requests") or 0,
+            prompt_tokens=usage.get("prompt_tokens", 0),
+            completion_tokens=usage.get("completion_tokens", 0),
+            cost_usd=usage.get("cost") or 0,
         )
-
-openrouter_client = OpenRouterClient()
