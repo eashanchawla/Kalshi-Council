@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Matchday hypothesis report</title>
+<meta name="claude:search" content="Football preview and betting-budget report for ten Premier League matches on 29 and 30 December 2026. Pick a match to see both line-ups on a green pitch, how each team plays, the key battle, score probabilities and how the forecasts compare with Kalshi prices. Also a fee and profit calculator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600;700&display=swap">
+<style>/*CSS*/
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:clamp(24px,5vw,72px);align-items:start}
+.split{display:flex;gap:2px;height:64px;margin:22px 0 10px;font-weight:700}.split div{display:flex;align-items:center;padding:0 14px;border-radius:4px;background:var(--lime);color:#14200a;overflow:hidden}
+.hero .btn{background:transparent;color:#fff;border-color:#6fa384;font-size:15px}.hero .btn[aria-current=true]{background:var(--lime);color:#14200a}
+.pick b{display:block;width:100%;font-size:14px;font-weight:600;color:#cfe3d5}
+#pitch{border-radius:4px}#pitch text{fill:#fff}
+.dot{position:relative;height:34px;border-bottom:1px solid var(--line)}.dot::before{content:"";position:absolute;left:0;right:0;top:17px;border-top:1px solid var(--line)}
+.dot i{position:absolute;top:10px;width:14px;height:14px;margin-left:-7px;border-radius:50%;box-shadow:0 0 0 2px var(--bg)}
+.dots{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:0 12px;align-items:center}
+.ax{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:28px repeat(6,minmax(0,1fr));gap:2px;font-size:13px;text-align:center;font-variant-numeric:tabular-nums}.grid div{padding:10px 0;border-radius:3px}
+.fact{border-top:2px solid var(--ink);padding-top:14px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}#pitch{max-width:520px;margin:auto}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])'))c.dataset.l=c.closest('table').rows[0].cells[c.cellIndex]?.textContent||''}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header class="band pitchy"><div class="hero"><div>
+<h1>Keep the $10. None of the ten matches offers a bet I can show is profitable.</h1>
+<p>I tested the forecasts against 553 past matches and Kalshi’s own prices. They did not beat those prices, so there is no evidence that betting on them makes money after fees.</p>
+<div class="split" role="img" aria-label="Recommended: 0 dollars on bets, 10 dollars kept"><div style="flex:1">$10.00 kept, $0.00 bet</div></div>
+<p class="mute">My recommendation. If you want one small bet for fun, <a href="#money">the least bad choice costs $1.99</a> and closes at 19:30 UTC on 29 December.</p>
+<nav class="pick" aria-label="Choose a match"><div id="picks"></div></nav></div>
+<div><h2 id="ptitle"></h2><svg id="pitch" role="img" aria-label="Both predicted line-ups on a pitch"></svg>
+<p class="small mute" style="margin-top:10px">Predicted line-ups from media previews, not official teams. The lime lane marks the key battle, drawn by third of the pitch.</p></div></div></header>
+
+<main>
+<section class="band" id="match"><h2 id="mtitle"></h2><p id="mwhen" class="mute"></p>
+<div class="two" id="teams"></div>
+<div class="two" style="margin-top:36px"><div class="fact"><h3 id="btitle"></h3><p id="bexp"></p></div><div class="fact"><h3>What the game should look like</h3><p id="expect"></p></div></div></section>
+
+<section class="band soft"><div class="two"><div><h2>Forecasts next to Kalshi’s price</h2>
+<div class="key"><span><i style="background:var(--s1)"></i>Kalshi price</span><span><i style="background:var(--s2)"></i>AI council</span><span><i style="background:var(--s3)"></i>Goals model</span></div>
+<div id="dots"></div><p class="small mute" style="margin-top:12px">The council’s average includes the goals model as one of four equal votes. It was not asked about total goals or both teams scoring.</p></div>
+<div><h2>Chance of each score</h2><p class="small mute" id="gridcap"></p><div class="grid" id="grid"></div>
+<p style="margin-top:18px" id="verdict"></p></div></div></section>
+
+<section class="band" id="all"><h2>All ten matches at a glance</h2><p>The gap is the council’s chance minus Kalshi’s mid price for the outcome where they differ most. Bigger gaps are not better bets: in past matches where the goals model and Kalshi were at least 10 points apart, Kalshi’s number was closer to what happened.</p>
+<table class="stack"><thead><tr><th>Match</th><th>Kick-off (UTC)</th><th>Biggest gap</th><th>Council</th><th>Kalshi</th><th>App’s signal</th><th>My advice</th></tr></thead><tbody id="tb"></tbody></table></section>
+
+<section class="band soft" id="money"><h2>Where the $10 goes</h2><div class="two"><div>
+<h3>Recommended: $0 bet, $10 kept</h3>
+<p>Every betting rule I tried on past matches had a result that could be luck. Without a proven edge, each bet just pays Kalshi’s fee and the gap between buying and selling prices.</p>
+<h3>Only if you want a bet for fun: $1.99</h3>
+<table><tbody>
+<tr><th>Match</th><td>Hull City vs Leeds United, 29 December, 19:30 UTC</td></tr>
+<tr><th>Buy</th><td>“No” on Leeds to win. It pays if Hull win or it is a draw.</td></tr>
+<tr><th>Highest price</th><td>48¢ per contract. If it costs more, skip it.</td></tr>
+<tr><th>Amount</th><td>4 contracts: $1.92 plus about $0.07 in fees</td></tr>
+<tr><th>If right</th><td>You get $4.00 back, a profit of $2.01</td></tr>
+<tr><th>If wrong</th><td>You lose the full $1.99</td></tr>
+<tr><th>Left over</th><td>$8.01 stays unspent</td></tr></tbody></table></div>
+<div><h3>Why this one, and why so little</h3>
+<ul><li>It is the only bet the app’s rules picked. All four forecasters put Leeds at 38% to 43%, while Kalshi says about 52%.</li>
+<li>The football case is real: Leeds failed to score in five of their last six away league games, and Hull are unbeaten in nine home league games.</li>
+<li>The warning is real too. Hull are missing many players, including top scorer McBurnie. Kalshi traders know that and still make Leeds favourites.</li>
+<li>In 85 past cases where the goals model was at least 10 points below Kalshi, betting “No” returned +0.2% per dollar. The plausible range was −27% to +27%. That is break-even, not an edge.</li></ul>
+<p>Do not spread the rest over other matches. More bets without an edge means more fees, not less risk of losing overall.</p></div></div></section>
+
+<section class="band"><h2>Check any price yourself</h2><div class="two"><div>
+<label for="pr">Price per contract: <output id="pro"></output></label><input type="range" id="pr" min="2" max="98" value="48">
+<label for="ch">Your honest chance of winning: <output id="cho"></output></label><input type="range" id="ch" min="1" max="99" value="52">
+<label for="usd">Most you want to spend: <output id="usdo"></output></label><input type="range" id="usd" min="1" max="10" value="2"></div>
+<div aria-live="polite"><p class="big" id="ev"></p><p id="evt"></p><p class="small mute">Fee formula: 7% × contracts × price × (1 − price), rounded up to the cent.</p></div></div></section>
+
+<section class="band soft"><h2>What to know before trusting this</h2><ul>
+<li>Prices were read at <span id="read"></span> and will move, especially when official line-ups come out about an hour before kick-off.</li>
+<li>Player and tactics information comes from web previews that sometimes contradict each other. “Not found” means I could not find a source.</li>
+<li>The researchers were told not to report odds, but some of the pages they read were betting previews, so the council’s forecasts may not be fully independent of the market.</li>
+<li>The council itself has no track record yet. These ten matches are its first real test.</li>
+<li>No bets have been placed. Kalshi says whether you can trade in your location.</li></ul>
+<details><summary id="srcs"></summary><ul id="src" class="small"></ul></details></section></main>
+<div id="tip" role="status"></div>
+<script>{
+const D=/*DATA*/null,$=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),pc=x=>Math.round(x*100)+'%';
+const M=D.matches.sort((a,b)=>a.starts_at<b.starts_at?-1:a.starts_at>b.starts_at?1:0),id=m=>(m.home+'-'+m.away).toLowerCase(),tm=m=>m.starts_at.slice(11,16),day=m=>+m.starts_at.slice(8,10)+' December';
+const mid=k=>(k.bid+k.ask)/2,T=m=>m.title.split(' vs '),lab=(m,k)=>k.name===m.home?T(m)[0]+' win':k.name===m.away?T(m)[1]+' win':k.name==='Tie'?'Draw':k.name==='Over 2.5'?'3+ goals':'Both score';
+let cur=M[0];
+$('picks').innerHTML=['29','30'].map(d=>`<div class="row"><b>${d} December</b>${M.filter(m=>m.starts_at.slice(8,10)===d).map(m=>`<a class="btn" href="#${id(m)}">${e(m.title)}</a>`).join('')}</div>`).join('');
+const last=n=>{const f={'Reinildo Mandava':'Reinildo','Florentino Luís':'Florentino','Gabriel Magalhães':'Gabriel','Jair Cunha':'Jair Cunha','Jørgen Strand Larsen':'Strand Larsen'}[n];if(f)return f;const w=n.split(' ');let i=w.length-1;while(i>1&&/^(van|de|den|der|De)$/.test(w[i-1]))i--;return w.slice(i).join(' ')};
+function pitch(){const s=$('pitch'),W=s.clientWidth||340,H=Math.max(560,W*1.34),t=cur.t;s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';
+const L='fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.5"',x3=W/3,k={left:0,centre:1,right:2}[t.battle.where]??1;let o='';
+for(let i=0;i<8;i++)o+=`<rect y="${i*H/8}" width="${W}" height="${H/8}" fill="var(--grass${i%2?'2':''})"/>`;
+o+=`<rect x="${k*x3+4}" y="${H*.22}" width="${x3-8}" height="${H*.56}" rx="8" fill="#d9f24b" fill-opacity=".2" stroke="#d9f24b"/>`;
+o+=`<rect x="6" y="6" width="${W-12}" height="${H-12}" ${L}/><path d="M6 ${H/2}H${W-6}" ${L}/><circle cx="${W/2}" cy="${H/2}" r="${W*.13}" ${L}/><rect x="${W*.22}" y="6" width="${W*.56}" height="${H*.13}" ${L}/><rect x="${W*.22}" y="${H*.87-6}" width="${W*.56}" height="${H*.13}" ${L}/>`;
+const team=(q,home)=>{const f=[1,...q.formation.split('-').map(Number)];let i=0;f.forEach((n,r)=>{const d=r?.14+(r-1)*(.31/(f.length-2)):.045;for(let j=0;j<n;j++){let x=(j+.5)/n;if(n===1)x=.5;let y=home?1-d:d;if(!home)x=1-x;const off=n>=5&&j%2?(home?-15:15):0,X=x*W,Y=y*H+off-6;
+o+=`<circle cx="${X}" cy="${Y}" r="8" fill="${home?'#fff':'#14200a'}" stroke="${home?'#14200a':'#fff'}" stroke-width="2"/><text x="${X}" y="${Y+21}" text-anchor="middle" font-size="13" font-weight="600">${e(last(q.xi[i++]||''))}</text>`}})};
+team(t.away,0);team(t.home,1);
+o+=`<text x="14" y="24" font-size="14" font-weight="700">${e(T(cur)[1])} ${e(t.away.formation)}</text><text x="14" y="${H-14}" font-size="14" font-weight="700">${e(T(cur)[0])} ${e(t.home.formation)}</text>`;s.innerHTML=o}
+const known=x=>!x||/^unknown/.test(x)?'not found':x;
+function show(){cur=M.find(m=>'#'+id(m)===location.hash)||cur;const m=cur,t=m.t;
+document.querySelectorAll('#picks a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+id(m)));
+$('ptitle').textContent=$('mtitle').textContent=m.title;$('mwhen').textContent=`${day(m)}, ${tm(m)} UTC`;
+$('teams').innerHTML=['home','away'].map((s,i)=>{const q=t[s];return`<div><h3>${e(T(m)[i])}</h3><p class="small mute">${e(q.shape_note)}. Manager: ${e(t.managers[s])}</p><p>${e(q.style)}</p><p><b>Works because:</b> ${e(q.strength)}</p><p><b>Can be hurt by:</b> ${e(q.weakness)}</p><p class="small"><b>Pressing height:</b> ${e(known(q.press))}. <b>Attacks mostly down:</b> ${e(known(q.attack_side))}.</p><details><summary>Key players and numbers</summary><ul>${q.key_players.map(p=>`<li><b>${e(p.name)}</b>, ${e(p.role)}. ${e(p.why)}</li>`).join('')}${q.stats.map(x=>`<li>${e(x)}</li>`).join('')}</ul></details></div>`}).join('');
+$('btitle').textContent='Key battle: '+t.battle.title;$('bexp').textContent=t.battle.explain;$('expect').textContent=t.expect;
+$('dots').innerHTML=`<div class="dots">${m.markets.map(k=>{const v=[['Kalshi price',mid(k),1],['Council',k.council,2],['Goals model',k.model,3]].filter(x=>x[1]!=null);return`<span>${e(lab(m,k))}</span><div class="dot" tabindex="0" data-t="${e(lab(m,k)+': '+v.map(x=>x[0]+' '+pc(x[1])).join(', '))}">${v.map(x=>`<i style="left:${x[1]/.8*100}%;background:var(--s${x[2]})"></i>`).join('')}</div>`}).join('')}<span></span><div class="ax"><span>0%</span><span>20%</span><span>40%</span><span>60%</span><span>80%</span></div></div>
+<details><summary>Show the numbers</summary><table><tr><th>Outcome</th><th>Kalshi</th><th>Council</th><th>Model</th></tr>${m.markets.map(k=>`<tr><td>${e(lab(m,k))}</td><td>${Math.round(k.bid*100)}–${Math.round(k.ask*100)}¢</td><td>${k.council==null?'not asked':pc(k.council)}</td><td>${pc(k.model)}</td></tr>`).join('')}</table>${m.markets.slice(0,3).map(k=>`<p class="small">${e(lab(m,k))}: ${k.members.map((p,i)=>e(m.names[i])+' '+pc(p)).join(', ')}</p>`).join('')}</details>`;
+const mx=Math.max(...m.scores.flat());$('gridcap').textContent=`Goals model only. ${T(m)[0]} goals down the side, ${T(m)[1]} goals along the top. Expected goals: ${m.xg[0].toFixed(2)} to ${m.xg[1].toFixed(2)}.`;
+$('grid').innerHTML='<div></div>'+[0,1,2,3,4,5].map(i=>`<div><b>${i}</b></div>`).join('')+m.scores.map((r,i)=>`<div><b>${i}</b></div>`+r.map((p,j)=>`<div tabindex="0" data-t="${e(`${T(m)[0]} ${i}, ${T(m)[1]} ${j}: ${(p*100).toFixed(1)}%`)}" style="background:color-mix(in oklab,var(--s1) ${Math.round(p/mx*100)}%,var(--bg));${p/mx>.8?'color:#fff':''}">${p<.005?'':Math.round(p*100)}</div>`).join('')).join('');
+$('verdict').innerHTML=m.signal.length?'<b>Advice: no bet, or the $1.99 bet for fun.</b> The app’s rules picked “No” on Leeds, but gaps this large have only broken even in past matches.':'<b>Advice: no bet.</b> The council’s disagreement with Kalshi is too small to cover fees and the app’s 5-point safety margin.';
+$('srcs').textContent=`Sources for ${m.title} (${m.sources.length})`;$('src').innerHTML=m.sources.map(s=>`<li><a href="${/^https?:/.test(s[0])?e(s[0]):'#'}">${e(s[1])}</a></li>`).join('');pitch()}
+$('tb').innerHTML=M.map(m=>{const k=m.markets.slice(0,3).reduce((a,b)=>Math.abs(b.council-mid(b))>Math.abs(a.council-mid(a))?b:a),g=Math.round((k.council-mid(k))*100),s=m.signal.length;return`<tr><td><a href="#${id(m)}">${e(m.title)}</a></td><td>${+m.starts_at.slice(8,10)} Dec, ${tm(m)}</td><td>${e(lab(m,k))}, ${g>0?'+':'−'}${Math.abs(g)} points</td><td>${pc(k.council)}</td><td>${Math.round(k.bid*100)}–${Math.round(k.ask*100)}¢</td><td>${s?'Buy “No” on Leeds':'None'}</td><td>${s?'No bet, or $1.99 for fun':'No bet'}</td></tr>`}).join('');
+$('read').textContent=D.read_at.slice(11,16)+' UTC on '+(+D.read_at.slice(8,10))+' December';
+function calc(){const p=$('pr').value/100,c=$('ch').value/100,u=+$('usd').value,fee=n=>Math.ceil(7*n*p*(1-p)-1e-9)/100;let n=Math.floor(u/p);while(n>0&&n*p+fee(n)>u+1e-9)n--;$('pro').textContent=$('pr').value+'¢';$('cho').textContent=$('ch').value+'%';$('usdo').textContent='$'+u;
+const cost=n*p+fee(n),v=n*c-cost;$('ev').textContent=(v<0?'−':'+')+'$'+Math.abs(v).toFixed(2);$('evt').textContent=n?`Average result per bet if your chance is right. You would buy ${n} contracts for $${cost.toFixed(2)} including $${fee(n).toFixed(2)} in fees, and get $${n.toFixed(2)} back if you win. You need to win more than ${(cost/n*100).toFixed(1)}% of the time to profit.`:'That budget does not buy one contract.'}
+for(const i of['pr','ch','usd'])$(i).addEventListener('input',calc);
+const tip=ev=>{const t=ev.target.closest?.('[data-t]'),b=$('tip');if(!t){b.style.opacity=0;return}b.textContent=t.dataset.t;const r=t.getBoundingClientRect();b.style.opacity=1;b.style.left=Math.max(8,Math.min(innerWidth-b.offsetWidth-8,r.left+r.width/2-b.offsetWidth/2))+'px';b.style.top=Math.max(8,r.top-b.offsetHeight-6)+'px'};
+addEventListener('pointerover',tip);addEventListener('focusin',tip);addEventListener('scroll',()=>$('tip').style.opacity=0,{passive:true});
+addEventListener('hashchange',()=>{const y=M.some(m=>'#'+id(m)===location.hash);show();if(y)$('ptitle').scrollIntoView({block:'nearest'})});
+const ro=new ResizeObserver(pitch);show();calc();ro.observe($('pitch').parentNode)}</script>
+/*HOT*/
+</body></html>

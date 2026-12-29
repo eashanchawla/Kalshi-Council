@@ -1,0 +1,1459 @@
+[
+ {
+  "home": {
+   "formation": "3-5-2 (5-3-2 without the ball; the main shape in recent league games, though some sources list 5-4-1 or 4-3-3)",
+   "style": "Jakirovic's side give up the ball more than anyone else in the league, guard the middle in a compact block and go direct when they win it. Their goals tend to come from quick breaks and dead balls rather than long spells of pressure.",
+   "press": "low",
+   "attack_side": "unknown",
+   "strength": "Home resilience: nine league visitors have left the MKM Stadium without a win, and four of them did not score.",
+   "weakness": "Full-back cover: bans and injuries may force wingers Thomas and Belloumi to play as wing-backs.",
+   "key_players": [
+    {
+     "name": "Konstantinos Tzolakis",
+     "role": "Goalkeeper",
+     "why": "No Premier League keeper has been busier: his 73 saves put him at least 15 clear of the rest."
+    },
+    {
+     "name": "Sorba Thomas",
+     "role": "Left wing-back (expected)",
+     "why": "Hull can use his delivery, as Egan's Boxing Day equaliser against Liverpool started with his cross."
+    },
+    {
+     "name": "Mohamed Belloumi",
+     "role": "Right wing-back (expected), normally an attacker",
+     "why": "With McBurnie injured he carries much of the threat, having reached seven goal involvements in 14 appearances by 18 December."
+    }
+   ],
+   "xi": [
+    "Konstantinos Tzolakis",
+    "Lucas Herrington",
+    "Semi Ajayi",
+    "John Egan",
+    "Sorba Thomas",
+    "Jens Hjerto-Dahl",
+    "Regan Slater",
+    "Matt Crooks",
+    "Mohamed Belloumi",
+    "Mohamed-Ali Cho",
+    "Ilyas Ansah"
+   ],
+   "stats": [
+    "After Gameweek 17 (TheLines, 28 Dec 2026): 31.5% average possession, the league's lowest",
+    "After Gameweek 17 (TheLines, 28 Dec 2026): set pieces account for 6 of 23 league goals, and 20 fast breaks have brought 4",
+    "To 19 Dec 2026 (Statz): 1.07 xG per league game, bottom of the 20 clubs"
+   ]
+  },
+  "away": {
+   "formation": "3-4-2-1 (most used in recent league games; 5-4-1 or 5-3-2 without the ball)",
+   "style": "Farke's team defend with a back five, but centre-backs step out and midfielders hunt the ball further up to start breaks. In attack, wide deliveries towards Calvert-Lewin in the box are a main route to goal.",
+   "press": "mid",
+   "attack_side": "balanced",
+   "strength": "Chance prevention: just two clubs, Arsenal and Manchester City, had allowed less xG by 17 December.",
+   "weakness": "Away attack: five of their last six league trips have ended without a Leeds goal.",
+   "key_players": [
+    {
+     "name": "Dominic Calvert-Lewin",
+     "role": "Centre-forward",
+     "why": "Leeds' crossing is built around him, and ten league goals from 39 shots make him their top scorer."
+    },
+    {
+     "name": "Ethan Ampadu",
+     "role": "Central midfielder and captain",
+     "why": "Back from a ban, he should hold a higher screening position and let Tanaka get forward."
+    },
+    {
+     "name": "Jayden Bogle",
+     "role": "Right wing-back",
+     "why": "His running gives Leeds width, and the attack lacked bite at Manchester City when he and Gudmundsson were absent."
+    }
+   ],
+   "xi": [
+    "James Trafford",
+    "Tarik Muharemovic",
+    "Nico Elvedi",
+    "James Justin",
+    "Melvin Bard",
+    "Ao Tanaka",
+    "Ethan Ampadu",
+    "Jayden Bogle",
+    "Noah Okafor",
+    "Sean Longstaff",
+    "Dominic Calvert-Lewin"
+   ],
+   "stats": [
+    "To 17 Dec 2026 (Fulham FC, Cottage Tactico): 298 crosses attempted, ranking fourth in the league",
+    "After 16 league games, to 19 Dec 2026 (Winonbetonline): 22 goals for, 12 against",
+    "26 Dec 2026, Aston Villa 2-0 Leeds (Sports Mole): 0.74 xG for Leeds"
+   ]
+  },
+  "managers": {
+   "home": "Sergej Jakirovic",
+   "away": "Daniel Farke"
+  },
+  "battle": {
+   "where": "left",
+   "title": "Thomas vs Bogle",
+   "explain": "Leeds' wing-back width, with Bogle on their right, meets a Hull left side where Thomas, a winger, may have to fill in as a defender. If Bogle pins him back, Leeds should get crosses in for Calvert-Lewin, although Hull's three centre-backs give them numbers in the box. If Hull win the ball while Bogle is high, the space behind him gives Thomas room to break and cross."
+  },
+  "expect": "Leeds should have most of the ball and work it wide, while Hull stay deep and wait for counter-attacks and set pieces. Hull's low chance creation and Leeds' poor away scoring record point to a tight game with few clear openings.",
+  "sources": [
+   {
+    "url": "https://www.thelines.com/uk/news/premier-league/how-hull-city-continue-to-confound-their-critics-tactical-analysis/",
+    "title": "How Hull City Continue to Confound their Critics | Tactical Analysis"
+   },
+   {
+    "url": "https://thefootballxtra.com/man-city-vs-hull-city-tactical-preview/",
+    "title": "Man City vs Hull City: Kick-off and Tactical Preview"
+   },
+   {
+    "url": "https://thefalse9.com/2026/12/hull-city-vs-leeds-united-lineups-team-news-ampadu-norton-cuffy-29-december.html",
+    "title": "Hull City vs Leeds United Lineups and Team News: Ampadu Back, Two Hull Bans"
+   },
+   {
+    "url": "https://www.compare.bet/news/hull-city-vs-leeds-united",
+    "title": "Hull vs Leeds: Team News & Predictions - Compare.bet\u00ae"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+    "title": "Preview: Hull City vs Leeds United - prediction, team news, lineups - Sports Mole"
+   },
+   {
+    "url": "https://www.espn.com/soccer/match/_/gameId/401878733",
+    "title": "Hull 1-1 Liverpool (Dec 26, 2026) Final Score - ESPN"
+   },
+   {
+    "url": "https://thehardtackle.com/round-up/2026/12/18/manchester-city-vs-hull-city-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+    "title": "Manchester City vs Hull City Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats"
+   },
+   {
+    "url": "https://statz.ai/team/hull-city/expected-goals",
+    "title": "Hull xG Stats 2026/2027: Expected Goals For and Against"
+   },
+   {
+    "url": "https://www.fulhamfc.com/news/2026/december/17/cottage-tactico-defensively-dominant-leeds",
+    "title": "Cottage Tactico: Defensively dominant Leeds - Fulham FC"
+   },
+   {
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-leeds-29-12-26-premier-league/",
+    "title": "Hull City vs Leeds Prediction: Stats & Lineups"
+   },
+   {
+    "url": "https://sports.yahoo.com/articles/leeds-transformed-daniel-farke-tactical-182527357.html",
+    "title": "Leeds have been transformed by Daniel Farke 'tactical change' - ex-coach - Yahoo Sports"
+   },
+   {
+    "url": "https://www.winonbetonline.com/leeds-united-team-analysis-december-2026/",
+    "title": "Leeds United Team Analysis: Fifth in December 2026"
+   }
+  ],
+  "cost": 0.369432,
+  "event": "KXEPLGAME-26DEC29HULLEE",
+  "title": "Hull City vs Leeds United"
+ },
+ {
+  "home": {
+   "formation": "4-2-3-1",
+   "style": "Deep, narrow build-up from the defenders and two holding midfielders is meant to lure opponents forward, so that Spurs can play into the gaps behind them. Counter-attacks were a real threat against Arsenal, and De Zerbi was content to let Bournemouth have more of the ball after half-time on Boxing Day.",
+   "press": "mid",
+   "attack_side": "centre",
+   "strength": "Maddison's Boxing Day winner showed how well Spurs can use the space behind a midfield that steps up to press.",
+   "weakness": "Attacking full-backs leave room behind them for counters, which Bournemouth planned to target.",
+   "key_players": [
+    {
+     "name": "James Maddison",
+     "role": "Attacking midfielder",
+     "why": "Five league goals make him the main scorer, and he found the net against both Liverpool and Bournemouth."
+    },
+    {
+     "name": "Dominic Solanke",
+     "role": "Striker",
+     "why": "Holding the ball up under man-to-man pressure gave Spurs a way out against Bournemouth."
+    },
+    {
+     "name": "Micky van de Ven",
+     "role": "Centre-back",
+     "why": "Bournemouth found no answer to his pace when covering behind the defence."
+    }
+   ],
+   "xi": [
+    "Anton\u00edn Kinsk\u00fd",
+    "Andy Robertson",
+    "Micky van de Ven",
+    "Jan Paul van Hecke",
+    "Pedro Porro",
+    "Mateus Fernandes",
+    "Sandro Tonali",
+    "Luc\u00e1 Williams-Barnett",
+    "James Maddison",
+    "Mohammed Kudus",
+    "Dominic Solanke"
+   ],
+   "stats": [
+    "League goals: 18 in 17 matches (Sports Mole, 27 Dec 2026)",
+    "Last six home league games: four wins, two draws, no defeats (Opta Analyst, 28 Dec 2026)",
+    "Possession in the 1-0 win over Bournemouth on 26 Dec 2026: 49% (Sportsgambler)"
+   ]
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "style": "Attacks begin with short passing from Verbruggen and a central midfield pair, then spread wide so the wingers can take on full-backs. Without the ball they push many players into the opposition half and close down aggressively, as seen at Panathinaikos on 17 December.",
+   "press": "high",
+   "attack_side": "balanced",
+   "strength": "No side in the league has scored more or conceded fewer than H\u00fcrzeler's team after 17 games.",
+   "weakness": "Committing so many players to the press can leave them open once it is beaten, as Panathinaikos showed.",
+   "key_players": [
+    {
+     "name": "Pascal Gro\u00df",
+     "role": "Central midfielder",
+     "why": "Six goals and four assists in the league before Boxing Day are a rare return from deep midfield."
+    },
+    {
+     "name": "Diego G\u00f3mez",
+     "role": "Right-sided attacking midfielder",
+     "why": "Nobody at Brighton has set up more chances than his 30, and he adds four goals and four assists."
+    },
+    {
+     "name": "Jack Hinshelwood",
+     "role": "Attacking midfielder",
+     "why": "A double at Fulham on 26 December took him to five league goals despite early-season injuries."
+    }
+   ],
+   "xi": [
+    "Bart Verbruggen",
+    "Olivier Boscagli",
+    "Pascal Struijk",
+    "Luka Vu\u0161kovi\u0107",
+    "Ferdi Kad\u0131o\u011flu",
+    "Chema Andr\u00e9s",
+    "Pascal Gro\u00df",
+    "Maxim De Cuyper",
+    "Jack Hinshelwood",
+    "Diego G\u00f3mez",
+    "Charalampos Kostoulas"
+   ],
+   "stats": [
+    "League goals after 17 games: 36 for, 11 against (The False 9, 28 Dec 2026)",
+    "League wins by four or more goals: five, twice the next-best total (Opta Analyst, 28 Dec 2026)",
+    "Average league possession: 59%, third-highest (xG Stat, 2026-27 season to date, page undated)"
+   ]
+  },
+  "managers": {
+   "home": "Roberto De Zerbi",
+   "away": "Fabian H\u00fcrzeler"
+  },
+  "battle": {
+   "where": "centre",
+   "title": "Maddison behind Brighton's press",
+   "explain": "Tottenham's deep passing invites pressure, and Brighton are a side that naturally pushes up to apply it. If Gro\u00df or Andr\u00e9s steps out to Tonali and Fernandes, Maddison, or Bergvall if Maddison is rested, could receive between the lines and create chances. If Brighton hold their midfield shape or win the ball early, they can cut off that route and attack the space behind the Spurs full-backs."
+  },
+  "expect": "Brighton are likely to have more of the ball and press high, while Spurs try to play through them or counter from a compact shape. An early Spurs escape through the middle could open the game up, but if Brighton sit off, Spurs may struggle to create, as they did once Bournemouth dropped deeper.",
+  "sources": [
+   {
+    "url": "https://www.goal.com/en-gb/news/tottenham-vs-bournemouth-tactics-board-roberto-de-zerbi-james-maddison/blt5637a2fecb5f5e01",
+    "title": "Tottenham vs Bournemouth: The tactics board - Roberto De Zerbi baiting the press as James Maddison finds the pockets | Goal.com UK"
+   },
+   {
+    "url": "https://tacticalfootball.substack.com/p/tottenham-vs-arsenal-1-1-premier",
+    "title": "Tottenham Vs Arsenal [1-1] Premier League 2026/2027: How Roberto De Zerbi Tactics Made Spurs Dangerous In Transition - Tactical Analysis"
+   },
+   {
+    "url": "https://theanalyst.com/articles/tottenham-vs-brighton-prediction-premier-league-preview-12-2026",
+    "title": "Tottenham vs Brighton Prediction: Premier League Preview | Opta Analyst"
+   },
+   {
+    "url": "https://thefalse9.com/2026/12/tottenham-vs-brighton-lineups-team-news-solanke-marmoush-dunk-29-december.html",
+    "title": "Tottenham vs Brighton Lineups and Team News: Solanke Over Marmoush, Dunk Out"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html",
+    "title": "Preview: Tottenham Hotspur vs Brighton & Hove Albion - prediction, team news, lineups - Sports Mole"
+   },
+   {
+    "url": "https://www.sportsgambler.com/betting-tips/football/tottenham-vs-brighton-prediction-lineups-odds-2026-12-29/",
+    "title": "Tottenham vs Brighton Prediction, Betting Tips, Lineups & Odds | 29 Dec 2026"
+   },
+   {
+    "url": "https://www.winonbetonline.com/brighton-team-analysis-december-2026/",
+    "title": "Brighton Team Analysis: Third in December 2026"
+   },
+   {
+    "url": "https://tacticalfootballanalysis.com/panathinaikos-brighton-conference-league-2026-2027-tactical-analysis-tactics/",
+    "title": "Panathinaikos Vs Brighton [1-1] Conference League 26/27 - Analysis"
+   },
+   {
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-tottenham-vs-brighton-29-12-26-premier-league/",
+    "title": "Tottenham vs Brighton Prediction: Stats & Lineups"
+   },
+   {
+    "url": "https://www.xgstat.com/competitions/premier-league/teams/scouting/style",
+    "title": "Premier League possession and pressing stats 2026/27 | xG Stat"
+   }
+  ],
+  "cost": 0.36818,
+  "event": "KXEPLGAME-26DEC29TOTBRI",
+  "title": "Tottenham vs Brighton"
+ },
+ {
+  "home": {
+   "formation": "4-2-3-1 (Moyes chose it for the 20 December trip to Nottingham Forest; season-long count unknown)",
+   "style": "Moyes keeps a double pivot close to his centre-backs, with Dewsbury-Hall expected to link play to lone striker Barry. Losing Grealish probably means less of the ball and more reliance on George's running at the break.",
+   "press": "unknown",
+   "attack_side": "unknown",
+   "strength": "Home results: visiting teams have won just twice at Hill Dickinson Stadium in 2026-27.",
+   "weakness": "Leaky defence and poor finishing: opponents have scored twice in five straight games, and nobody in the league has wasted more big chances than Barry, with 22.",
+   "key_players": [
+    {
+     "name": "Thierno Barry",
+     "role": "Lone striker",
+     "why": "He tops the club's scoring chart with seven league goals and has added two assists."
+    },
+    {
+     "name": "Kiernan Dewsbury-Hall",
+     "role": "Attacking midfielder",
+     "why": "Team-mates have had 34 chances from his passes, and he has four goals himself."
+    },
+    {
+     "name": "James Garner",
+     "role": "Central midfielder",
+     "why": "With his ban served, Moyes can push Dewsbury-Hall higher up the pitch."
+    }
+   ],
+   "xi": [
+    "Jordan Pickford",
+    "Vitaliy Mykolenko",
+    "Jarrad Branthwaite",
+    "James Tarkowski",
+    "Merlin R\u00f6hl",
+    "James Garner",
+    "Hayden Hackney",
+    "Tyrique George",
+    "Kiernan Dewsbury-Hall",
+    "Tyler Dibling",
+    "Thierno Barry"
+   ],
+   "stats": [
+    "29 Dec 2026, The Football Faithful: seven league games have passed since Everton's last win, bringing two points.",
+    "29 Dec 2026, RotoWire: Everton's last league clean sheet came more than eight matches ago.",
+    "28 Dec 2026, Sports Mole: five of Barry's seven goals were scored on Merseyside."
+   ]
+  },
+  "away": {
+   "formation": "4-2-3-1 (chosen in all but one of the 16 games tracked by xGStat)",
+   "style": "City dominate the ball more than any other side in the league, averaging 62% possession. Pre-season analysis expected Maresca to tuck one full-back into midfield, leaving five players to attack, but no recent source confirms how often that happens now.",
+   "press": "high",
+   "attack_side": "unknown",
+   "strength": "Haaland's finishing: he accounts for almost half of City's 34 league goals, with 16.",
+   "weakness": "Goalkeeping mistakes: four Donnarumma errors have ended in goals, the worst total in the division.",
+   "key_players": [
+    {
+     "name": "Erling Haaland",
+     "role": "Lone striker",
+     "why": "Six past games against Everton have brought him seven goals."
+    },
+    {
+     "name": "J\u00e9r\u00e9my Doku",
+     "role": "Left winger",
+     "why": "His dribble inside and curled finish settled the Newcastle game, and he struck twice on City's last visit here."
+    },
+    {
+     "name": "Jo\u0161ko Gvardiol",
+     "role": "Left-back",
+     "why": "Six assists put him top of City's list; O'Reilly is the alternative in some predicted line-ups."
+    }
+   ],
+   "xi": [
+    "Gianluigi Donnarumma",
+    "Jo\u0161ko Gvardiol",
+    "Marc Gu\u00e9hi",
+    "R\u00faben Dias",
+    "Abdukodir Khusanov",
+    "Elliot Anderson",
+    "Enzo Fern\u00e1ndez",
+    "J\u00e9r\u00e9my Doku",
+    "Rayan Cherki",
+    "Iliman Ndiaye",
+    "Erling Haaland"
+   ],
+   "stats": [
+    "29 Dec 2026, The Football Faithful: half of City's eight away league games have been won.",
+    "28 Dec 2026, Yahoo Sports: seven consecutive league games have featured a Haaland goal (The Football Faithful says six).",
+    "29 Dec 2026, Ratingbet: matches involving City average two goals for them and 1.31 against."
+   ]
+  },
+  "managers": {
+   "home": "David Moyes",
+   "away": "Enzo Maresca"
+  },
+  "battle": {
+   "where": "right",
+   "title": "Doku against Everton's right-back",
+   "explain": "Doku's one-on-one dribbling from City's left meets an Everton right-back spot where previews disagree between R\u00f6hl and O'Brien. Sending a second defender across may stop him getting to the byline, but it risks freeing Haaland in the box. That dilemma should create City chances unless Dibling tracks back and the double pivot covers the inside channel."
+  },
+  "expect": "City should have most of the ball and work it towards Doku and Haaland, while Everton defend in numbers and look for George and Barry on the counter. Everton's best route may be crowding the box, because City's defence looked shaky in May whenever Barry had support close to goal.",
+  "sources": [
+   {
+    "url": "https://www.winonbetonline.com/everton-team-analysis-december-2026/",
+    "title": "Everton Team Analysis: Fourteenth in December 2026"
+   },
+   {
+    "url": "https://efcforum.co.uk/",
+    "title": "EFC Forum \u2014 Everton Forum & Message Board | Independent Everton FC Fan Site"
+   },
+   {
+    "url": "https://www.rotowire.com/soccer/article/everton-vs-manchester-city-prediction-predicted-lineups-team-news-154489",
+    "title": "Everton vs Manchester City Prediction, Lineups & Odds | RotoWire"
+   },
+   {
+    "url": "https://thefootballfaithful.com/everton-vs-manchester-city/",
+    "title": "Everton vs Manchester City \u2013 Match preview and team news"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
+    "title": "Preview: Everton vs. Manchester City - prediction, team news, lineups - Sports Mole"
+   },
+   {
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-everton-vs-manchester-city-29-12-26-premier-league/",
+    "title": "Everton vs Manchester City Prediction: Stats & Lineups"
+   },
+   {
+    "url": "https://dave.sport/news/everton-vs-man-city-injury-news-29-dec-2026/",
+    "title": "Everton vs Man City injury news: 2 big decisions"
+   },
+   {
+    "url": "https://www.xgstat.com/teams/manchester-city/scouting/shape",
+    "title": "Manchester City formation 2026-27: shape and pass networks"
+   },
+   {
+    "url": "https://www.squawka.com/en/news/man-city-premier-league-2026-27-preview/",
+    "title": "Man City 2026/27 Premier League: Opening fixtures, key players and predicted lineup | Squawka | EN"
+   },
+   {
+    "url": "https://onefootball.com/en/news/everton-vs-manchester-city-premier-league-match-preview-team-news-stats-head-to-head-how-to-watch-44034290",
+    "title": "Everton vs Manchester City (Premier League): Match Preview, Team News, Stats, Head to Head, How to Watch | OneFootball"
+   },
+   {
+    "url": "https://www.101greatgoals.com/match-previews/premier-league-matches/everton-v-manchester-city-preview-expected-line-ups-stats-and-where-to-watch/",
+    "title": "Everton v Manchester City: Preview, expected line-ups, stats and where to watch"
+   },
+   {
+    "url": "https://www.sportsgambler.com/betting-tips/football/everton-vs-manchester-city-prediction-lineups-odds-2026-12-29/",
+    "title": "Everton vs Manchester City Prediction, Betting Tips, Lineups & Odds | 29 Dec 2026"
+   },
+   {
+    "url": "https://sports.yahoo.com/soccer/articles/everton-vs-manchester-city-premier-083024194.html",
+    "title": "Everton vs Manchester City (Premier League): Match Preview, Team News, Stats, Head to Head, How to Watch - Yahoo Sports"
+   },
+   {
+    "url": "https://ratingbet.com/predictions/everton-vs-manchester-city-prediction-team-news-lineups-expert-analysis/",
+    "title": "Everton vs Manchester City prediction: team news, lineups, expert analysis \u2013 Ratingbet.com"
+   },
+   {
+    "url": "https://dave.sport/news/everton-vs-man-city-preview-29-dec-2026/",
+    "title": "Everton vs Man City preview: 2 big decisions"
+   }
+  ],
+  "cost": 0.364852,
+  "event": "KXEPLGAME-26DEC29EVEMCI",
+  "title": "Everton vs Manchester City"
+ },
+ {
+  "home": {
+   "formation": "3-4-2-1 (used in the last two league games; 4-2-3-1 is still the most used shape across the season)",
+   "style": "Coventry see little of the ball, with about 40 per cent possession on average, and rely on quick, direct attacks. A back three arrived for the Bournemouth draw, and Lampard kept it against Chelsea.",
+   "press": "high",
+   "attack_side": "unknown",
+   "strength": "Protecting a lead: taking the lead has brought five wins from six league games.",
+   "weakness": "Open-play defending, especially at home: no top-flight team has a worse record for home goals against (20) or open-play goals against (30).",
+   "key_players": [
+    {
+     "name": "Jack Rudoni",
+     "role": "Attacking midfielder (doubtful, shoulder)",
+     "why": "His output is four goals and three assists, but bone bruising leaves him a doubt for this game, so he is not in the expected XI."
+    },
+    {
+     "name": "Milan van Ewijk",
+     "role": "Right wing-back",
+     "why": "He is the main outlet on the right; ten league assists made him the club's top provider in 2025-26."
+    },
+    {
+     "name": "Brandon Thomas-Asante",
+     "role": "Striker, competing with Sidiki Ch\u00e9rif to start",
+     "why": "He offers a regular shooting threat: 28 attempts have produced two goals, alongside three assists."
+    }
+   ],
+   "xi": [
+    "Carl Rushworth",
+    "Ethan Pinnock",
+    "Bobby Thomas",
+    "Aur\u00e8le Amenda",
+    "Stephen Mfuni",
+    "Gustavo Hamer",
+    "Victor Torp",
+    "Milan van Ewijk",
+    "Yann Gboho",
+    "Tatsuhiro Sakamoto",
+    "Sidiki Ch\u00e9rif"
+   ],
+   "stats": [
+    "After 17 league games (28 Dec 2026, Statz): 16th place, 18 goals for and 37 against.",
+    "After 17 league games (29 Dec 2026, Sports Mole): opponents have scored at least three times in eight of them.",
+    "After nine home league games (29 Dec 2026, Brentford FC): four wins, five defeats, and 3.7 goals per match."
+   ]
+  },
+  "away": {
+   "formation": "4-2-3-1 (most used in recent league games)",
+   "style": "Without the ball, Brentford sit in a tight mid-block and leave little room between the lines. With it, they go forward early and attack in transition more than most teams.",
+   "press": "mid",
+   "attack_side": "balanced",
+   "strength": "Set pieces and long throws: Fulham's analyst ranks them as the league's biggest dead-ball threat, and Michael Kayode's throw adds another route to goal.",
+   "weakness": "Turning games around: going behind has produced no wins in eight league games, only five draws.",
+   "key_players": [
+    {
+     "name": "Keane Lewis-Potter",
+     "role": "Attacking left-back",
+     "why": "A converted winger, he is the club's top scorer with five goals."
+    },
+    {
+     "name": "Mikkel Damsgaard",
+     "role": "Number 10",
+     "why": "His skill in tight spaces could matter if Coventry defend in a deep, compact block."
+    },
+    {
+     "name": "Jaidon Anthony",
+     "role": "Left winger",
+     "why": "Four assists make him the squad's leading provider, and he plays ahead of Lewis-Potter."
+    }
+   ],
+   "xi": [
+    "Caoimh\u00edn Kelleher",
+    "Keane Lewis-Potter",
+    "Sepp van den Berg",
+    "Kristoffer Ajer",
+    "Michael Kayode",
+    "Vitaly Janelt",
+    "Yehor Yarmoliuk",
+    "Jaidon Anthony",
+    "Mikkel Damsgaard",
+    "Dango Ouattara",
+    "Igor Thiago"
+   ],
+   "stats": [
+    "After 17 league games (28 Dec 2026, Statz): seventh place, 29 goals for and 17 against.",
+    "After 17 league games (29 Dec 2026, Brentford FC): seven clean sheets, a total only Brighton can beat.",
+    "At Ipswich (26 Dec 2026, FreeTips): 13 shots worth 1.05 xG brought no goal in a 0-0 draw."
+   ]
+  },
+  "managers": {
+   "home": "Frank Lampard",
+   "away": "Keith Andrews"
+  },
+  "battle": {
+   "where": "right",
+   "title": "Van Ewijk against Lewis-Potter and Anthony",
+   "explain": "Coventry's attacking right wing-back, Milan van Ewijk, meets Brentford's most productive flank, where Lewis-Potter runs from left-back behind Anthony. If van Ewijk goes forward and Coventry lose the ball, Brentford's fast transitions can attack the space outside Amenda. If he pins Lewis-Potter back instead, Coventry gain a crossing outlet and Brentford lose their top scorer's forward runs."
+  },
+  "expect": "Brentford should have more of the ball, while Coventry defend in a compact shape and look to break quickly. An early Brentford goal would force Coventry to open up, but a Coventry lead would test a visiting side that has not yet won from behind.",
+  "sources": [
+   {
+    "url": "https://www.brentfordfc.com/en/news/match-previews-coventry-city-v-brentford-premier-league-30-12-2026",
+    "title": "Coventry City v Brentford - Match Preview, Kick-off time & More - Brentford FC"
+   },
+   {
+    "url": "https://www.si.com/soccer/coventry-vs-chelsea-predicted-lineups-premier-league-12-27-26",
+    "title": "Coventry vs. Chelsea Predicted Lineups: Pedro, Palmer Back for Post-Xmas Showdown"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+    "title": "Preview: Coventry City vs. Brentford - prediction, team news, lineups - Sports Mole"
+   },
+   {
+    "url": "https://www.coventrytelegraph.net/sport/football/football-news/coventry-city-chelsea-frank-lampard-35108843",
+    "title": "Frank Lampard issues Jack Rudoni injury update as Coventry City handed Brentford worry | Coventry Live"
+   },
+   {
+    "url": "https://www.squawka.com/en/news/coventry-city-premier-league-2026-27-preview/",
+    "title": "Coventry City 2026/27 Premier League: Opening fixtures, key players and predicted lineup | Squawka | EN"
+   },
+   {
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-brentford-30-12-26-premier-league/",
+    "title": "Coventry City vs Brentford Prediction: Stats & Lineups"
+   },
+   {
+    "url": "https://statz.ai/news/19722032-coventry-vs-brentford-predictions-betting-tips",
+    "title": "Coventry vs Brentford Predictions and Betting Tips"
+   },
+   {
+    "url": "https://extratimetalk.com/brentford-form-nightmare-premier-leagues-elite/",
+    "title": "Brentford Form: How The Bees Have Become A Nightmare For Premier League\u2019s Elite"
+   },
+   {
+    "url": "https://www.fulhamfc.com/news/2026/december/10/cottage-tactico-brentfords-set-piece-prowess",
+    "title": "Cottage Tactico: Brentford's set-piece prowess - Fulham FC"
+   },
+   {
+    "url": "https://www.soccernews.com/prediction-coventry-city-vs-brentford/410834/",
+    "title": "Prediction: Coventry City vs Brentford - SoccerNews"
+   },
+   {
+    "url": "https://www.freetips.com/football/english-premier-league/coventry-vs-brentford-tips-predictions-20261229-0005/",
+    "title": "Coventry vs Brentford Tips & Predictions - BTTS & Over 2.5 Goals in the Premier League on December 30, 2026"
+   }
+  ],
+  "cost": 0.625712,
+  "event": "KXEPLGAME-26DEC30COVBRE",
+  "title": "Coventry vs Brentford"
+ },
+ {
+  "home": {
+   "formation": "3-4-2-1 (most used in recent league games)",
+   "style": "Wing-backs stretch the pitch while two No 10s support a lone striker, and a 5-4-1 is the likely shape off the ball. Sitting back paid off against Arsenal, after late collapses earlier in December.",
+   "press": "low",
+   "attack_side": "unknown",
+   "strength": "Set-piece delivery and heading: Kamada's dead ball gave Disasi the header that levelled the Arsenal game.",
+   "weakness": "Goals conceded: no opponent has been shut out by Palace so far this season, and Sunderland got both their goals against them with headers.",
+   "key_players": [
+    {
+     "name": "Y\u00e9remy Pino",
+     "role": "Left-sided attacking midfielder",
+     "why": "Team-mates have had 20 chances from him this season."
+    },
+    {
+     "name": "Daichi Kamada",
+     "role": "Central midfielder",
+     "why": "He has four assists and takes dangerous free kicks."
+    },
+    {
+     "name": "J\u00f8rgen Strand Larsen",
+     "role": "Centre-forward",
+     "why": "With Mateta injured he is the likely starter, and eight league starts have brought him five goal involvements."
+    }
+   ],
+   "xi": [
+    "Dean Henderson",
+    "Jaydee Canvot",
+    "Axel Disasi",
+    "Chris Richards",
+    "Tyrick Mitchell",
+    "Daichi Kamada",
+    "Adam Wharton",
+    "Anan Khalaili",
+    "Y\u00e9remy Pino",
+    "Dar\u00edo Osorio",
+    "J\u00f8rgen Strand Larsen"
+   ],
+   "stats": [
+    "As of 29 Dec 2026 (The False 9): 39 league goals let in across 17 matches",
+    "27 Dec 2026 v Arsenal (Sofascore): Henderson finished with six saves",
+    "27 Dec 2026 v Arsenal (VAVEL): Palace had about 31% of first-half possession"
+   ]
+  },
+  "away": {
+   "formation": "4-2-3-1 (most used in recent league games)",
+   "style": "At Tottenham, Rose's side mostly held a crowded middle block and stepped up man-to-man when play went wide. Full-backs supplied the width in possession, and regained balls were meant to go quickly and diagonally to the wingers.",
+   "press": "mid",
+   "attack_side": "balanced",
+   "strength": "Attacking from wide areas: Tottenham faced 20 crosses from them on Boxing Day and sent in only nine.",
+   "weakness": "Recent lack of goals: three of their last five league games finished without a Bournemouth goal.",
+   "key_players": [
+    {
+     "name": "Marcus Tavernier",
+     "role": "Wide attacking midfielder",
+     "why": "Nobody at the club creates more: 32 chances, plus six goals."
+    },
+    {
+     "name": "Evanilson",
+     "role": "Centre-forward",
+     "why": "Eleven goal contributions (six scored, five set up) make a recall likely after he was benched at Tottenham."
+    },
+    {
+     "name": "Julio Soler",
+     "role": "Left-back",
+     "why": "He is the expected stand-in for the suspended Truffert, yet his league season amounts to a quarter of an hour."
+    }
+   ],
+   "xi": [
+    "Djordje Petrovic",
+    "Julio Soler",
+    "Ant\u00f3nio Silva",
+    "James Hill",
+    "Adam Smith",
+    "Alex Scott",
+    "Tyler Adams",
+    "Marcus Tavernier",
+    "Justin Kluivert",
+    "Rayan",
+    "Evanilson"
+   ],
+   "stats": [
+    "As of 29 Dec 2026 (The Football Faithful): 22 league goals for and 23 against after 17 matches",
+    "26 Dec 2026 v Tottenham (Goal): Bournemouth lost despite the higher xG, 1.16 to 1.09",
+    "As of 28 Dec 2026 (Sports Mole): the last five league games have yielded two points"
+   ]
+  },
+  "managers": {
+   "home": "Thomas Frank",
+   "away": "Marco Rose"
+  },
+  "battle": {
+   "where": "right",
+   "title": "Khalaili and Osorio v Soler",
+   "explain": "Palace's 3-4-2-1 can put wing-back Khalaili and right-sided No 10 Osorio against Bournemouth's left-back. Truffert's ban follows a fifth league booking, so that job should fall to Soler, who has barely played in the league. This should create chances if Palace attack quickly in pairs, but Bournemouth's wide man-to-man pressure could stop it if Tavernier tracks back to help."
+  },
+  "expect": "Bournemouth should have more of the ball and look for crosses, while Palace defend deep in a back five and break towards Soler's side. Palace's set pieces and Bournemouth's wide deliveries look the likeliest sources of chances.",
+  "sources": [
+   {
+    "url": "https://soaboutfootball.substack.com/p/crystal-palace-vs-arsenal-preview-december-2026",
+    "title": "So, about Crystal Palace\u2026 Clipped wings?"
+   },
+   {
+    "url": "https://thefalse9.com/2026/12/crystal-palace-vs-bournemouth-lineups-team-news-truffert-evanilson-30-december.html",
+    "title": "Crystal Palace vs Bournemouth Lineups and Team News: Truffert Ban, Mateta Out"
+   },
+   {
+    "url": "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27?cid=nbcnews",
+    "title": "Crystal Palace 1-1 Arsenal: Final score, goals, highlights, reaction - NBC Sports"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html",
+    "title": "Preview: Crystal Palace vs. Bournemouth - prediction, team news, lineups - Sports Mole"
+   },
+   {
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/",
+    "title": "Crystal Palace vs Bournemouth Prediction: Stats & Lineups"
+   },
+   {
+    "url": "https://www.sofascore.com/football/match/arsenal-crystal-palace/hsR",
+    "title": "Crystal Palace vs Arsenal live score, H2H and lineups | Sofascore"
+   },
+   {
+    "url": "https://www.vavel.com/en-us/soccer/2026/12/27/1285200-crystal-palace-vs-arsenal-live-score-premier-league.html",
+    "title": "Crystal Palace 1-1 Arsenal, Goals and Highlights in Premier League - VAVEL USA"
+   },
+   {
+    "url": "https://news.7msport.com/news/newsdata/20261227/279319.shtml",
+    "title": "Tottenham vs Bournemouth: Tactical analysis of Spurs' win as Maddison finds the pockets - 7msport"
+   },
+   {
+    "url": "https://www.goal.com/en-gb/news/tottenham-vs-bournemouth-tactics-board-roberto-de-zerbi-james-maddison/blt5637a2fecb5f5e01",
+    "title": "Tottenham vs Bournemouth: The tactics board - Roberto De Zerbi baiting the press as James Maddison finds the pockets | Goal.com UK"
+   },
+   {
+    "url": "https://footballgroundguide.com/mrfixitstips/football/previews/crystal-palace-vs-bournemouth-prediction-betting-tips.html",
+    "title": "Crystal Palace vs Bournemouth Prediction & Betting Tips"
+   },
+   {
+    "url": "https://thefootballfaithful.com/crystal-palace-vs-afc-bournemouth-prediction-odds-30-12-2026/",
+    "title": "Crystal Palace vs AFC Bournemouth Prediction & Odds (30 Dec)"
+   }
+  ],
+  "cost": 0.369836,
+  "event": "KXEPLGAME-26DEC30CRYBOU",
+  "title": "Crystal Palace vs Bournemouth"
+ },
+ {
+  "home": {
+   "formation": "4-2-3-1",
+   "style": "Build-up leans on centre-back Affengruber, who features in about a quarter of the team's passes, and a double pivot screens the back line. Arbeloa can also switch to a back three, as one report had him doing at Leeds after a back four against Everton and Brentford.",
+   "press": "unknown",
+   "attack_side": "unknown",
+   "strength": "Playing without the ball: every one of the four league matches with a possession share under 45% has ended level.",
+   "weakness": "Slow starts at home: early goals have hurt them in each of their last three matches at Craven Cottage.",
+   "key_players": [
+    {
+     "name": "Rodrigo Muniz",
+     "role": "Striker",
+     "why": "His four league goals are a team high, and two earned points away to Manchester City and Tottenham."
+    },
+    {
+     "name": "Alex Iwobi",
+     "role": "Left-sided attacking midfielder",
+     "why": "Main supply line: team-mates have had 29 chances from him."
+    },
+    {
+     "name": "Antonee Robinson",
+     "role": "Left-back",
+     "why": "Back from a ban, he should give the left side a natural full-back again in place of Castagne."
+    }
+   ],
+   "xi": [
+    "Bernd Leno",
+    "Antonee Robinson",
+    "Calvin Bassey",
+    "David Affengruber",
+    "Kenny Tete",
+    "Shea Charles",
+    "Sander Berge",
+    "Alex Iwobi",
+    "Tom Cairney",
+    "Cesar Palacios",
+    "Rodrigo Muniz"
+   ],
+   "stats": [
+    "After 17 league games (to 26 Dec 2026): 15 goals from 21.92 xG (Premier League site)",
+    "26 Dec 2026, Brighton at home: xG finished 0.45 to 3.69 in a 0-4 loss (xGstat)",
+    "To 26 Dec 2026: opponents scored 17 times in the latest nine league matches, against 10 in the first eight (Sports Mole)"
+   ]
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "style": "Long spells of possession turn the base shape into a 3-2-5 near goal, which stretches narrow defences. Off the ball they close up into a tight 4-4-2, with a high line and a counter-press behind their attacks.",
+   "press": "high",
+   "attack_side": "right",
+   "strength": "Right-sided runs in behind: Ben White repeatedly got beyond Manchester United's defence on the flank Arsenal used most.",
+   "weakness": "Defending set-piece deliveries: Crystal Palace's equaliser was the third league goal they have let in from a dead-ball header, and their last clean sheet was more than nine games ago.",
+   "key_players": [
+    {
+     "name": "Ben White",
+     "role": "Right-back",
+     "why": "His cutback made Hincapi\u00e9's goal against Manchester United after Guimar\u00e3es released him."
+    },
+    {
+     "name": "Kai Havertz",
+     "role": "Striker",
+     "why": "Seven goals have come from only 25 attempts, and he struck first at Crystal Palace."
+    },
+    {
+     "name": "Declan Rice",
+     "role": "Central midfielder",
+     "why": "Six league assists top the squad, and his crosses and set-piece deliveries could open up a deep defence."
+    }
+   ],
+   "xi": [
+    "David Raya",
+    "Riccardo Calafiori",
+    "Gabriel Magalh\u00e3es",
+    "William Saliba",
+    "Ben White",
+    "Declan Rice",
+    "Bruno Guimar\u00e3es",
+    "Christos Tzolis",
+    "Martin \u00d8degaard",
+    "Noni Madueke",
+    "Kai Havertz"
+   ],
+   "stats": [
+    "To 27 Dec 2026: nine away league games have produced ten goals, compared with 19 from eight at home (Arsenal Core)",
+    "27 Dec 2026, Crystal Palace away: 65% of the ball and seven efforts on target brought only a 1-1 draw (Sportsgambler)",
+    "20 Dec 2026, Manchester United at home: the visitors out-created them by 2.62 xG to 1.14, although Arsenal won 3-2 (7msport)"
+   ]
+  },
+  "managers": {
+   "home": "\u00c1lvaro Arbeloa",
+   "away": "Mikel Arteta"
+  },
+  "battle": {
+   "where": "left",
+   "title": "Robinson and Iwobi vs White and Madueke",
+   "explain": "Arsenal's favoured right side, with White running beyond the winger, meets Fulham's left, where Robinson is expected to return from suspension. If Iwobi loses White, Robinson could face two attackers at once, and Manchester United's Mount had the same trouble tracking those runs. That should create cutback chances for Arsenal, but it could also leave space behind White for Iwobi and Robinson to counter into."
+  },
+  "expect": "Arsenal should have most of the ball and work it to their right, while Fulham defend deeper and look for Muniz on counters and set pieces. An early Arsenal goal would expose Fulham's fragile home form, but a long goalless spell would suit a side that has drawn its low-possession games against opponents whose last four league trips have all finished level.",
+  "sources": [
+   {
+    "url": "https://www.xgstat.com/teams/fulham",
+    "title": "Fulham stats and xG 2026-27: -3.7 xGD, 11th on xPts"
+   },
+   {
+    "url": "https://www.winonbetonline.com/fulham-team-analysis-december-2026/",
+    "title": "Fulham Team Analysis: 17th in December 2026"
+   },
+   {
+    "url": "https://og.com/learn/fulham-vs-arsenal-prediction-dec-30-2026",
+    "title": "Fulham vs Arsenal Prediction, Odds & Lineups (Dec. 30, 2026) - OG.com"
+   },
+   {
+    "url": "https://arsenalcore.com/fulham-arsenal-preview-team-news-lineups/",
+    "title": "Fulham vs Arsenal preview, team news, tactics and lineups"
+   },
+   {
+    "url": "https://www.tntsports.co.uk/betting/tips/fulham-vs-arsenal-prediction-tips-and-odds-30-12-26/",
+    "title": "Fulham vs Arsenal Prediction, Tips and Odds | Premier League"
+   },
+   {
+    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-fulham-vs-arsenal-30-12-26-premier-league/",
+    "title": "Fulham vs Arsenal Betting Tips: Prediction & Lineups"
+   },
+   {
+    "url": "https://www.premierleague.com/en/clubs/54/fulham/stats",
+    "title": "Premierleague"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html",
+    "title": "Preview: Fulham vs Arsenal - prediction, team news, lineups - Sports Mole"
+   },
+   {
+    "url": "https://news.7msport.com/news/newsdata/20261221/278337.shtml",
+    "title": "The tactics board: How Arteta outsmarted Pochettino despite Fernandes' brilliance - 7msport"
+   },
+   {
+    "url": "https://learning.coachesvoice.com/cv/arsenal-man-utd-tactics-december-2026/",
+    "title": "Tactical analysis: Arsenal 3 Manchester United 2 - Coaches' Voice"
+   },
+   {
+    "url": "https://www.sportsgambler.com/betting-tips/football/fulham-vs-arsenal-prediction-lineups-odds-2026-12-30/",
+    "title": "Fulham vs Arsenal Prediction, Betting Tips, Lineups & Odds | 30 Dec 2026"
+   }
+  ],
+  "cost": 0.371884,
+  "event": "KXEPLGAME-26DEC30FULARS",
+  "title": "Fulham vs Arsenal"
+ },
+ {
+  "home": {
+   "formation": "4-2-3-1 (consistently predicted for this game; a back three was tried in the second half at Arsenal on 20 December)",
+   "style": "Five attackers can push high because a midfielder, Santos at Arsenal, slots into the back line during build-up. Much of the play goes through Fernandes as the No 10, and Mount leaves the left wing to join him inside.",
+   "press": "unknown",
+   "attack_side": "unknown",
+   "strength": "Chance creation: only finishing has held the attack back, with 21 goals from almost 30 xG in 16 league games.",
+   "weakness": "Defending after losing the ball: counter-attacks have hurt them all season, and opponents have 35 goals in 17 league matches.",
+   "key_players": [
+    {
+     "name": "Bruno Fernandes",
+     "role": "No 10 and captain",
+     "why": "He leads United's scoring with seven goals, and one more assist would take him to 20 for 2026, level with \u00d6zil's calendar-year record."
+    },
+    {
+     "name": "Marcus Rashford",
+     "role": "Centre-forward",
+     "why": "Three goal involvements in three league games make him the in-form forward, and he offers runs in behind."
+    },
+    {
+     "name": "Bryan Mbeumo",
+     "role": "Right winger",
+     "why": "Five goals this season put him behind only Fernandes among the expected attackers. By 20 November, nobody in the league had taken more shots in the box."
+    }
+   ],
+   "xi": [
+    "Senne Lammens",
+    "Diogo Dalot",
+    "Luke Shaw",
+    "Harry Maguire",
+    "Noussair Mazraoui",
+    "Kobbie Mainoo",
+    "Youri Tielemans",
+    "Mason Mount",
+    "Bruno Fernandes",
+    "Bryan Mbeumo",
+    "Marcus Rashford"
+   ],
+   "stats": [
+    "After 17 league games (28-29 Dec 2026): 23 scored, 35 conceded, three wins (Scores24)",
+    "27 Dec 2026: it took until game 17, against Forest, to record a league shut-out (Football Ground Guide)",
+    "20 Dec 2026: 2.60 xG from 16 shots in the 3-2 loss at Arsenal (Scores24)"
+   ]
+  },
+  "away": {
+   "formation": "3-4-2-1 (used against Forest on 13 December; 5-3-2 at Everton on 26 December, and 4-2-3-1 earlier)",
+   "style": "Three centre-backs protect the box, leaving Hume and Reinildo to cover the flanks as wing-backs. At Everton they were happy to go without the ball, and their danger came from fast breaks and long throws.",
+   "press": "mid",
+   "attack_side": "right",
+   "strength": "Away defending: only one of their last four league trips has seen them concede.",
+   "weakness": "Lack of goals: just one team in the division has scored fewer than their 16.",
+   "key_players": [
+    {
+     "name": "Trai Hume",
+     "role": "Right wing-back",
+     "why": "He has four assists and a goal this season, and both goals in the 2-2 draw with Palace came from his passes."
+    },
+    {
+     "name": "Wilson Isidor",
+     "role": "Centre-forward",
+     "why": "He shares top spot in the club's league scoring on three goals and is expected to lead the line with Brobbey injured."
+    },
+    {
+     "name": "Nordi Mukiele",
+     "role": "Right centre-back",
+     "why": "He is a threat when he goes forward: Palace conceded to him on 20 December, and Pickford needed a sharp save to deny his header at Everton."
+    }
+   ],
+   "xi": [
+    "Robin Roefs",
+    "Luke O'Nien",
+    "Kevin Danso",
+    "Nordi Mukiele",
+    "Reinildo Mandava",
+    "Jules Ahoka",
+    "Noah Sadiki",
+    "Trai Hume",
+    "Malick Fofana",
+    "Habib Diarra",
+    "Wilson Isidor"
+   ],
+   "stats": [
+    "After 17 league games (28-29 Dec 2026): 16 scored, 25 conceded (Winonbetonline)",
+    "As of 28-29 Dec 2026: six league clean sheets (Winonbetonline)",
+    "26 Dec 2026: five shots on target to Everton's two, from 37.3% possession (VAVEL)"
+   ]
+  },
+  "managers": {
+   "home": "Mauricio Pochettino",
+   "away": "R\u00e9gis Le Bris"
+  },
+  "battle": {
+   "where": "centre",
+   "title": "Fernandes against Sunderland's central block",
+   "explain": "United want Fernandes to receive between the lines, with Mount moving inside to give him a partner near the box. Sunderland can meet that with three centre-backs behind two central midfielders, which leaves little room in the middle. Cutting off his supply there could stall United's attack, but if Mount's movement pulls a midfielder away, Fernandes should have time to play Rashford in behind."
+  },
+  "expect": "United should have more of the ball and look for Fernandes, while Sunderland defend with five at the back and break through Hume and Isidor. Set pieces could matter at both ends, as United needed two corners to beat Forest and Danso's late equaliser against Palace followed a dead ball.",
+  "sources": [
+   {
+    "url": "https://learning.coachesvoice.com/cv/arsenal-man-utd-tactics-december-2026/",
+    "title": "Tactical analysis: Arsenal 3 Manchester United 2 - Coaches' Voice"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/predicted-lineups/fernandes-history-mount-call-how-man-utd-could-line-up-against-sunderland_612001.html",
+    "title": "Man United predicted lineup vs. Sunderland: Mason Mount keeps left-wing role as Bruno Fernandes chases assist landmark - Sports Mole"
+   },
+   {
+    "url": "https://ats.io/soccer/epl/manchester-united-vs-nottingham-forest-expert-preview-12-27-2026/",
+    "title": "Manchester United vs Nottingham Forest Prediction | Dec. 27"
+   },
+   {
+    "url": "https://scores24.live/en/soccer/m-30-12-2026-manchester-united-sunderland-prediction",
+    "title": "Manchester United vs Sunderland Prediction 30/12/2026 \u2013 H2H Stats, Trends, Odds & Tips - Football"
+   },
+   {
+    "url": "https://www.squawka.com/ca/news/premier-league/match-preview-manchester-united-vs-sunderland-30-12-26-premier-league/",
+    "title": "Manchester United vs Sunderland Betting Tips: Prediction & Lineups"
+   },
+   {
+    "url": "https://premierleaguenewsnow.com/2026/12/29/man-united-predicted-lineup-sunderland-dalot/",
+    "title": "Man United predicted lineup vs Sunderland, Dalot to start"
+   },
+   {
+    "url": "https://tacticalfootball.substack.com/p/manchester-united-20262027-why-changing",
+    "title": "Manchester United 2026/2027: Why Changing Managers Does Not Fix The Deeper Problems - Data Analysis"
+   },
+   {
+    "url": "https://footballgroundguide.com/mrfixitstips/football/previews/manchester-united-vs-sunderland-prediction-betting-tips.html",
+    "title": "Manchester United vs Sunderland Prediction & Betting Tips"
+   },
+   {
+    "url": "https://www.winonbetonline.com/sunderland-team-analysis-december-2026/",
+    "title": "Sunderland Team Analysis: 15th in December 2026"
+   },
+   {
+    "url": "https://statz.ai/news/19722026-man-utd-vs-sunderland-predictions-betting-tips",
+    "title": "Manchester United vs Sunderland Predictions and Betting Tips"
+   },
+   {
+    "url": "https://hoofoot.net/full-matches/premier-league/sunderland-vs-crystal-palace-highlights-december-20-2026/",
+    "title": "Sunderland vs Crystal Palace Highlights - December 20, 2026"
+   },
+   {
+    "url": "https://mysportstab.com/football/premier-league/everton-v-sunderland-match-report-2026-12-26/",
+    "title": "Everton 0\u20132 Sunderland: Angulo and Sadiki strike to extend Toffees' losing run - MySportsTab News"
+   },
+   {
+    "url": "https://www.vavel.com/en/football/2026/12/26/1285151-everton-vs-sunderland-live-latest-score-goals-and-premier-league-updates.html",
+    "title": "Everton 0-2 Sunderland, Nilson Angulo and Noah Sadiki seal clinical away victory - VAVEL International"
+   },
+   {
+    "url": "https://www.cpfc.co.uk/match/2645354/men/premier-league/2026-27/sunderland-vs-crystal-palace-2026-12-20/",
+    "title": "Sunderland vs Crystal Palace | Crystal Palace F.C."
+   }
+  ],
+  "cost": 0.408028,
+  "event": "KXEPLGAME-26DEC30MUNSUN",
+  "title": "Manchester United vs Sunderland"
+ },
+ {
+  "home": {
+   "formation": "4-2-3-1 (most used in recent league games)",
+   "style": "Jaissle's side drop into two banks of four without the ball and go forward quickly once they win it. Long passing spells are rare: only 13 clubs average more passes per game.",
+   "press": "mid",
+   "attack_side": "left",
+   "strength": "Fast starts: before Boxing Day, no side in the division had more goals than their seven in the opening quarter-hour.",
+   "weakness": "Space behind a high back line: City's quick breaks and wing play hurt them there on 26 December.",
+   "key_players": [
+    {
+     "name": "Harvey Barnes",
+     "role": "Left winger",
+     "why": "No team-mate is within five of his eight league goals, and he adds four assists."
+    },
+    {
+     "name": "Jacob Murphy",
+     "role": "Right winger",
+     "why": "Four goal involvements across three starts make him the form supply line on the right."
+    },
+    {
+     "name": "Mat\u00edas Fern\u00e1ndez-Pardo",
+     "role": "Striker",
+     "why": "A burst of three goals in two games before Boxing Day has made him the likely starter up front."
+    }
+   ],
+   "xi": [
+    "Luk\u00e1\u0161 Horn\u00ed\u010dek",
+    "Lewis Hall",
+    "Dan Burn",
+    "Malick Thiaw",
+    "Lewis Miley",
+    "Jacob Ramsey",
+    "Nico Gonz\u00e1lez",
+    "Harvey Barnes",
+    "Joelinton",
+    "Jacob Murphy",
+    "Mat\u00edas Fern\u00e1ndez-Pardo"
+   ],
+   "stats": [
+    "28 Dec 2026, Statz: 26 league goals from 17 matches",
+    "29 Dec 2026, Premier League News Now: 5 wins from 8 away, but only 2 from 9 at home",
+    "About 25 Dec 2026, mancity.com: 253 shots faced, a total that five clubs exceed"
+   ]
+  },
+  "away": {
+   "formation": "3-4-2-1 (most used in recent league games)",
+   "style": "Glasner's back three becomes a five when defending, with a tight line of four just in front. The November win over Manchester City showed the other side of the plan: regain the ball high or in midfield, then break.",
+   "press": "high",
+   "attack_side": "unknown",
+   "strength": "Compact defending that shuts down wide players: City's attackers kept meeting two markers and found little room in Forest's half in November.",
+   "weakness": "Defending set pieces: seven goals have gone in that way, and corners decided the Old Trafford defeat.",
+   "key_players": [
+    {
+     "name": "Morgan Gibbs-White",
+     "role": "Left-sided No 10",
+     "why": "Forest's main creator, with 47 chances made; he has also tested the goalkeeper in six straight games."
+    },
+    {
+     "name": "Liam Delap",
+     "role": "Striker",
+     "why": "Five goals this season make him the natural target when Forest break."
+    },
+    {
+     "name": "Daniel Mu\u00f1oz",
+     "role": "Right wing-back",
+     "why": "He would face Barnes directly, but his fitness needs watching after he lasted only one half on Sunday."
+    }
+   ],
+   "xi": [
+    "Matz Sels",
+    "Murillo",
+    "Ousmane Diomande",
+    "Jair Cunha",
+    "Neco Williams",
+    "Ibrahim Sangar\u00e9",
+    "Xaver Schlager",
+    "Daniel Mu\u00f1oz",
+    "Morgan Gibbs-White",
+    "Dan Ndoye",
+    "Liam Delap"
+   ],
+   "stats": [
+    "28 Dec 2026, Statz: 17 goals in 17 league games, six of them draws",
+    "28 Dec 2026, Sports Mole: 1 win in 9 away league matches, at Aston Villa on 12 September",
+    "28 Dec 2026, Football Ground Guide: no goal in 3 of the last 5 league away games"
+   ]
+  },
+  "managers": {
+   "home": "Matthias Jaissle",
+   "away": "Oliver Glasner"
+  },
+  "battle": {
+   "where": "left",
+   "title": "Barnes against Mu\u00f1oz and Jair Cunha",
+   "explain": "Newcastle's best route is Barnes on the left, where his well-timed sprints beyond the full-back troubled Manchester United. Forest's right side has Mu\u00f1oz pushing up from wing-back, so a lost ball could leave Jair Cunha alone against Barnes, and both Forest players picked up knocks on Sunday. If Forest settle into their 5-4-1 first, they can put two men on Barnes and close that space, so Newcastle's chances should depend on attacking before the block is set."
+  },
+  "expect": "Newcastle should try to start fast and attack early down the left, while Forest defend in a compact 5-4-1, press in spells and look to counter behind the home back line. If the first goal is slow to come, set pieces could matter most, as Forest have been weak there and Newcastle have often struggled to score at home.",
+  "sources": [
+   {
+    "url": "https://sports.yahoo.com/soccer/articles/newcastle-united-vs-manchester-united-232203694.html",
+    "title": "Newcastle United vs Manchester United: The tactics board - how Harvey Barnes exploited the Red Devils' structural fragility - Yahoo Sports"
+   },
+   {
+    "url": "https://www.mancity.com/news/mens/newcastle-united-premier-league-opta-analysis-december-2026-63933708",
+    "title": "Analysing Newcastle United ahead of Boxing Day clash"
+   },
+   {
+    "url": "https://tacticalfootballanalysis.com/newcastle-united-manchester-city-premier-league-2026-2027-tactical-analysis/",
+    "title": "Newcastle United Vs Man City [1-2] EPL 2026/27 - Analysis"
+   },
+   {
+    "url": "https://premierleaguenewsnow.com/2026/12/29/newcastle-predicted-lineup-nottingham-forest-wissa/",
+    "title": "Newcastle predicted lineup vs Nottingham Forest, Burn fit"
+   },
+   {
+    "url": "https://statz.ai/news/19722025-newcastle-vs-forest-predictions-betting-tips",
+    "title": "Newcastle vs Nottingham Forest Predictions and Betting Tips"
+   },
+   {
+    "url": "https://tacticalfootballanalysis.com/nottingham-forest-manchester-city-premier-league-2026-2027-tactical-analysis/",
+    "title": "Nottingham Forest Vs Man City [3\u20131] \u2013 EPL 2026/27 \u2013 Analysis"
+   },
+   {
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/",
+    "title": "Newcastle vs Nottingham Forest Prediction: Stats & Lineups"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html",
+    "title": "Preview: Newcastle United vs Nottingham Forest - prediction, team news, lineups - Sports Mole"
+   },
+   {
+    "url": "https://footballgroundguide.com/mrfixitstips/football/previews/newcastle-vs-nottingham-forest-prediction-betting-tips.html",
+    "title": "Newcastle vs Nottingham Forest Prediction & Betting Tips"
+   },
+   {
+    "url": "https://www.goal.com/en-us/news/newcastle-united-manchester-united-the-tactics-board-harvey-barnes-red-devils-structural-fragility-/blt6eb813c02653a23b",
+    "title": "Newcastle United vs Manchester United: The tactics board - how Harvey Barnes exploited the Red Devils' structural fragility | Goal.com US"
+   }
+  ],
+  "cost": 0.379244,
+  "event": "KXEPLGAME-26DEC30NEWNFO",
+  "title": "Newcastle vs Nottingham Forest"
+ },
+ {
+  "home": {
+   "formation": "4-2-3-1",
+   "style": "<cite index='12-6,12-21'>Without the ball at Chelsea on 21 December, Villa sat in a tight mid-block and then broke forward with early vertical passes.</cite> <cite index='6-8,12-26'>They can also take the initiative: their share of the ball rose from 32% in that game to 59% at home to Leeds five days later.</cite>",
+   "press": "mid",
+   "attack_side": "left",
+   "strength": "Fast breaks finished efficiently: <cite index='12-7,12-17'>three shots on target were enough for two goals at Chelsea.</cite>",
+   "weakness": "Home scoring: <cite index='11-42,11-47'>only 11 goals and two wins came from the first eight league games at Villa Park</cite>, before the 2-0 win over Leeds.",
+   "key_players": [
+    {
+     "name": "Nicolas Jackson",
+     "role": "Striker",
+     "why": "<cite index='1-9'>Ten goals make him Villa's main scoring threat</cite>, and <cite index='20-12'>his pass released Manzambi for the second goal at Chelsea.</cite>"
+    },
+    {
+     "name": "Johan Manzambi",
+     "role": "Left-sided attacking midfielder",
+     "why": "<cite index='37-15,37-19,36-12'>He set up both goals at Chelsea and Jackson's opener against Leeds.</cite>"
+    },
+    {
+     "name": "John McGinn",
+     "role": "Right-sided attacking midfielder",
+     "why": "<cite index='1-12'>His 39 chances created are a major source of supply for Jackson.</cite>"
+    }
+   ],
+   "xi": [
+    "Zion Suzuki",
+    "Ian Maatsen",
+    "Tyrone Mings",
+    "Taylor Harwood-Bellis",
+    "Matty Cash",
+    "Ross Barkley",
+    "Boubacar Kamara",
+    "Johan Manzambi",
+    "Emiliano Buend\u00eda",
+    "John McGinn",
+    "Nicolas Jackson"
+   ],
+   "stats": [
+    "<cite index='3-2'>Unbeaten league run: 13 games, with clean sheets in the latest three (WhoScored, after 26 December 2026)</cite>",
+    "<cite index='7-9'>xG against Leeds: 1.66 for, 0.76 against (FreeTips, match of 26 December 2026)</cite>",
+    "<cite index='12-26'>xG at Chelsea: 1.61 for, 1.30 against (7msport/Goal, match of 21 December 2026)</cite>"
+   ]
+  },
+  "away": {
+   "formation": "4-2-3-1",
+   "style": "<cite index='21-5'>With the ball against Tottenham on 19 December, the back four became a back three and five players attacked the last line, leaving Wirtz room in the middle.</cite> <cite index='21-8,27-25'>Iraola favours a high press and quick attacks, and set pressing triggers were a feature of that Tottenham win.</cite>",
+   "press": "high",
+   "attack_side": "unknown",
+   "strength": "Central creativity: <cite index='1-14'>Wirtz has 53 chances created this season.</cite>",
+   "weakness": "A reshuffled defence: <cite index='3-11,3-12'>Kerkez is banned and Van Dijk is doubtful with a knee problem, so Tsimikas is likely to start at left-back.</cite>",
+   "key_players": [
+    {
+     "name": "Florian Wirtz",
+     "role": "Number 10",
+     "why": "<cite index='2-19'>He is tipped to return in the central role</cite> after <cite index='9-21'>being used only as a substitute at Hull.</cite>"
+    },
+    {
+     "name": "Alexander Isak",
+     "role": "Striker",
+     "why": "<cite index='6-9'>Seven goals put him top of Liverpool's scoring list</cite>, although <cite index='9-17'>he hit the woodwork and missed from close range at Hull.</cite>"
+    },
+    {
+     "name": "Dominik Szoboszlai",
+     "role": "Central midfielder",
+     "why": "<cite index='2-20'>A deeper starting position is expected, with Nyoni rested</cite>, so he should share the job of protecting the defence against counters."
+    }
+   ],
+   "xi": [
+    "Alisson Becker",
+    "Kostas Tsimikas",
+    "J\u00e9r\u00e9my Jacquet",
+    "Ronald Ara\u00fajo",
+    "Jeremie Frimpong",
+    "Alexis Mac Allister",
+    "Dominik Szoboszlai",
+    "V\u00edctor Mu\u00f1oz",
+    "Florian Wirtz",
+    "Rio Ngumoha",
+    "Alexander Isak"
+   ],
+   "stats": [
+    "<cite index='1-4'>League record: W8 D6 L3, 30 points, goal difference +7 (Squawka, after 17 games, late December 2026)</cite>",
+    "<cite index='3-5'>Away league form: no win in the latest three (WhoScored, after 26 December 2026)</cite>",
+    "<cite index='10-3'>Points dropped: nine in the last six league games (Sports Mole, 29 December 2026)</cite>"
+   ]
+  },
+  "managers": {
+   "home": "Unai Emery",
+   "away": "Andoni Iraola"
+  },
+  "battle": {
+   "where": "left",
+   "title": "Manzambi and Jackson against the space behind Frimpong",
+   "explain": "<cite index='20-9,20-12,20-13'>Villa's two goals at Chelsea both came through Manzambi on the left, the second after Jackson led a break from a turnover.</cite> <cite index='21-5,9-10'>Liverpool commit five players to attack and defend a long way up the pitch</cite>, so Frimpong's side could be open when possession is lost. That should create chances for Villa if their first pass beats the press, but quick Liverpool pressure on the ball would stop the break before Manzambi can run."
+  },
+  "expect": "Liverpool are likely to have more of the ball and look for Wirtz between the lines, while Villa defend in a mid-block and counter through Manzambi and Jackson. An early Villa goal would suit that plan, whereas a long level spell would test their modest home scoring record.",
+  "sources": [],
+  "cost": 0.408472,
+  "event": "KXEPLGAME-26DEC30AVLLFC",
+  "title": "Aston Villa vs Liverpool"
+ },
+ {
+  "home": {
+   "formation": "4-2-3-1 (most used in recent matches; 3-4-2-1 at Brighton before Aluko changed it)",
+   "style": "Under Aluko, Ipswich put solidity first, with Florentino as a third central midfielder in the number 10 position. They can live without much of the ball and look to their wide players and dribblers to move them forward, as when Brentford had 59% possession but Ipswich beat their man 11 times.",
+   "press": "unknown",
+   "attack_side": "left",
+   "strength": "Ball-winning in one-on-one contests: Ipswich came out ahead in 53% of duels against Brentford.",
+   "weakness": "Scoring: one goal in their last five matches.",
+   "key_players": [
+    {
+     "name": "Leif Davis",
+     "role": "Left-back",
+     "why": "He is a real attacking outlet from defence, with 3 goals and 13 chances created this season."
+    },
+    {
+     "name": "Jack Clarke",
+     "role": "Left winger",
+     "why": "His dribbling and cutting inside set up openings against Brentford, including a Florentino shot that narrowly missed."
+    },
+    {
+     "name": "Abdoul Ouattara",
+     "role": "Right-back",
+     "why": "Likely to face Pedro Neto, he arrives in form after five tackles and seven duel wins against Brentford."
+    }
+   ],
+   "xi": [
+    "Christian Walton",
+    "Leif Davis",
+    "Dara O'Shea",
+    "Issa Diop",
+    "Abdoul Ouattara",
+    "Sa\u0161a Luki\u0107",
+    "Azor Matusiwa",
+    "Jack Clarke",
+    "Florentino Lu\u00eds",
+    "Abdul Fatawu",
+    "Zian Flemming"
+   ],
+   "stats": [
+    "26 Dec 2026, v Brentford (Sofascore): 1.37 xG for Ipswich, 1.23 against",
+    "29 Dec 2026, league season (Premier League News Now): 35 goals conceded in 17 games",
+    "26 Dec 2026, v Brentford (Sofascore): only 1 of 12 Ipswich crosses reached a teammate"
+   ]
+  },
+  "away": {
+   "formation": "4-2-3-1 (expected, and used at Manchester City; 3-4-2-1 in the early December wins)",
+   "style": "Alonso changes the plan by opponent: Chelsea hunted Liverpool high up the pitch but sat in a compact mid-block at Manchester City and countered. Their attacks use wide runners to make room for Palmer and Rogers between the lines.",
+   "press": "high",
+   "attack_side": "balanced",
+   "strength": "Goals from several sources: 11 in their last five matches.",
+   "weakness": "Keeping opponents out: a single clean sheet in eight league matches.",
+   "key_players": [
+    {
+     "name": "Cole Palmer",
+     "role": "Right-sided attacking midfielder",
+     "why": "He is a leading supplier, with 33 chances created and six assists."
+    },
+    {
+     "name": "Morgan Rogers",
+     "role": "Number 10",
+     "why": "An ever-present starter, he offers six goals and passes that release the striker."
+    },
+    {
+     "name": "Pedro Neto",
+     "role": "Left winger",
+     "why": "He supplies width and pace on the left, plus five assists."
+    }
+   ],
+   "xi": [
+    "Emiliano Mart\u00ednez",
+    "Pep Chavarr\u00eda",
+    "Levi Colwill",
+    "Josh Acheampong",
+    "Malo Gusto",
+    "Mois\u00e9s Caicedo",
+    "Jordan Henderson",
+    "Pedro Neto",
+    "Morgan Rogers",
+    "Cole Palmer",
+    "Danny Welbeck"
+   ],
+   "stats": [
+    "28 Dec 2026, league season (Ratingbet): 1.94 goals scored and 1.76 conceded per game",
+    "29 Dec 2026, league season (Premier League News Now): 16 points from Jo\u00e3o Pedro's seven starts, 10 from the other ten games; he is a knee doubt",
+    "5 Dec 2026, report on the 3-0 win over Liverpool (Last Word on Sports): one defensive action for every seven opposition passes"
+   ]
+  },
+  "managers": {
+   "home": "Sone Aluko (interim, with Carlos Corber\u00e1n in talks)",
+   "away": "Xabi Alonso"
+  },
+  "battle": {
+   "where": "left",
+   "title": "Davis and Clarke v Gusto and Palmer",
+   "explain": "Ipswich's left side pairs Clarke's dribbling with Davis's frequent runs from full-back into the box, and it meets a Chelsea right side without the injured Reece James. If Palmer stays high or drifts inside, Gusto could face two attackers alone, which should give Ipswich crossing and cut-back chances. The risk is that a lost ball leaves space behind Davis, where Palmer and Gusto could launch Chelsea's counter-attacks."
+  },
+  "expect": "Chelsea should have more of the ball and probe for Palmer and Rogers between the lines, while Ipswich stay compact with three central midfielders and break mainly down the left. An early Chelsea goal would force Ipswich to open up, but a long goalless spell would suit the hosts and could bring Julio Enciso off the bench.",
+  "sources": [
+   {
+    "url": "https://tips.gg/article/ipswich-town-vs-chelsea-predicted-lineups-team-news-2026/",
+    "title": "Predicted Lineups: Ipswich Town vs Chelsea | Tips.GG"
+   },
+   {
+    "url": "https://thefalse9.com/2026/12/ipswich-town-vs-chelsea-lineups-team-news-joao-pedro-colwill-30-december.html",
+    "title": "Ipswich vs Chelsea Lineups: Jo\u00e3o Pedro Knee, Colwill Back"
+   },
+   {
+    "url": "https://soccernet.ng/2026/12/sone-aluko-ipswich-brentford-clean-sheet-interim.html",
+    "title": "Sone Aluko: How Ipswich's caretaker ended a two-year clean-sheet wait - Soccernet NG"
+   },
+   {
+    "url": "https://www.sofascore.com/news/ipswich-town-0-0-brentford-ouattara-stands-out-as-the-points-are-shared",
+    "title": "Ipswich Town 0-0 Brentford: Ouattara stands out"
+   },
+   {
+    "url": "https://statz.ai/h2h/ipswich-vs-chelsea/19722027/lineups",
+    "title": "Ipswich vs Chelsea Predicted Lineups & Team News"
+   },
+   {
+    "url": "https://www.squawka.com/us/news/premier-league/match-preview-ipswich-town-vs-chelsea-30-12-26-premier-league/",
+    "title": "Ipswich Town vs Chelsea Prediction: Stats & Lineups"
+   },
+   {
+    "url": "https://www.suffolknews.co.uk/ipswich/sport/report-managerless-town-dig-in-to-record-first-clean-sheet-9497162/",
+    "title": "Ipswich Town 0-0 Brentford Premier League match report: Caretaker boss Sone Aluko oversees first clean sheet of season as Tractor Boys halt four-game losing streak"
+   },
+   {
+    "url": "https://premierleaguenewsnow.com/2026/12/29/chelsea-predicted-lineup-ipswich-town/",
+    "title": "Chelsea predicted lineup vs Ipswich Town, Welbeck starts"
+   },
+   {
+    "url": "https://www.goal.com/en-us/news/man-city-vs-chelsea-match-analysis/blt7d8449363c5d1587",
+    "title": "Man City vs Chelsea: The tactics board - late drama at the Etihad as tactical flexibility salvages a point | Goal.com US"
+   },
+   {
+    "url": "https://lastwordonsports.com/football/2026/12/05/chelsea-vs-liverpool-3-reasons-blues/",
+    "title": "Chelsea vs Liverpool Tactical Analysis: 3 Key Takeaways"
+   },
+   {
+    "url": "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+    "title": "Preview: Ipswich Town vs. Chelsea - prediction, team news, lineups - Sports Mole"
+   },
+   {
+    "url": "https://ratingbet.com/predictions/ipswich-town-vs-chelsea-prediction-expert-analysis-possible-lineups-december-30-2026/",
+    "title": "Ipswich Town vs Chelsea prediction: expert analysis, possible lineups, December 30, 2026 \u2013 Ratingbet.com"
+   },
+   {
+    "url": "https://www.rotowire.com/soccer/headlines/leif-davis-news-threat-going-forward-in-clean-sheet-555423",
+    "title": "Leif Davis News: Threat going forward in clean sheet | RotoWire"
+   }
+  ],
+  "cost": 0.599844,
+  "event": "KXEPLGAME-26DEC30IPSCFC",
+  "title": "Ipswich Town vs Chelsea"
+ }
+]
