@@ -1,11 +1,10 @@
 """Walk-forward backtest: each matchday is predicted from earlier matches only.
 
 Settings are picked on 2025-26; 2026-27 is the untouched test.
-Usage: python -m scripts.backtest_goals_model [CACHE_DIR]
+Usage: python -m scripts.backtest_goals_model
 """
 
 import os
-import sys
 from concurrent.futures import ProcessPoolExecutor
 from multiprocessing import get_context
 from pathlib import Path
@@ -16,9 +15,7 @@ os.environ.setdefault("OMP_NUM_THREADS", "1")
 
 import numpy as np  # noqa: E402
 
-from backend.services.epl import load_results  # noqa: E402
-from backend.services.football_model import HALF_LIFE_DAYS, RIDGE, GoalsModel  # noqa: E402
-from backend.services.market_fetcher import KalshiClient  # noqa: E402
+from backend.services.football_model import HALF_LIFE_DAYS, RIDGE, GoalsModel, read_matches  # noqa: E402
 
 TUNE, TEST = "2025-26", "2026-27"
 GRID = [(h, r) for h in (90, 180, 365) for r in (0.5, 1, 2, 4)]
@@ -45,7 +42,7 @@ def score(probs, outcomes) -> str:
 
 
 def main():
-    matches = load_results(KalshiClient(), Path(sys.argv[1]) if len(sys.argv) > 1 else None)
+    matches = read_matches(Path(__file__).parent.parent / "data/matches.csv")
     prior = [m for m in matches if m.tier == 1 and m.season < TUNE]
     sign = np.array([np.sign(m.home_goals - m.away_goals) for m in prior])
     base = np.array([np.mean(sign == s) for s in (1, 0, -1)])

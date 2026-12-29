@@ -1,0 +1,790 @@
+[
+ {
+  "status": "complete",
+  "error": null,
+  "created_at": "2026-12-29T08:18:03.119270Z",
+  "event": {
+   "event_ticker": "KXEPLGAME-26DEC29HULLEE",
+   "series_ticker": "KXEPLGAME",
+   "title": "Hull City vs Leeds United",
+   "category": "Sports",
+   "rules": "If Hull City wins the Hull City vs Leeds United professional EPL soccer game originally scheduled for Dec 29, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Leeds United wins the Hull City vs Leeds United professional EPL soccer game originally scheduled for Dec 29, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Tie is the result of the Hull City vs Leeds United professional EPL soccer game originally scheduled for Dec 29, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.",
+   "starts_at": "2026-12-29T19:30:00Z",
+   "close_time": "2026-12-31T19:30:00Z",
+   "fee_multiplier": 1.0,
+   "mutually_exclusive": true,
+   "outcomes": [
+    {
+     "ticker": "KXEPLGAME-26DEC29HULLEE-HUL",
+     "name": "Hull City",
+     "yes_bid": 0.19,
+     "yes_ask": 0.2,
+     "no_ask": 0.81,
+     "volume": 216628.69,
+     "open_interest": 205424.69
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC29HULLEE-LEE",
+     "name": "Leeds United",
+     "yes_bid": 0.52,
+     "yes_ask": 0.53,
+     "no_ask": 0.48,
+     "volume": 29661.97,
+     "open_interest": 20954.6
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC29HULLEE-TIE",
+     "name": "Tie",
+     "yes_bid": 0.26,
+     "yes_ask": 0.27,
+     "no_ask": 0.74,
+     "volume": 8063.99,
+     "open_interest": 7861.03
+    }
+   ]
+  },
+  "research": {
+   "summary": "# Hull City vs Leeds United: briefing (29 Dec 2026, 08:18 UTC)\n\n**Resolution:** As written, a Hull win, a Leeds win and a tie each resolve \"Yes\". This looks like a three-outcome market, so confirm which outcome is being forecast. Only 90 minutes plus stoppage time count.\n\n## Confirmed facts\n\n**Fixture:** MKM Stadium, 19:30 GMT. Thomas Bramall has the whistle.\n\n**Table:** Two points split sixth-placed Leeds (27) from ninth-placed Hull (25).\n\n**Last two league results**\n\n| Date | Hull | Leeds |\n|---|---|---|\n| 26 Dec | 1-1 Liverpool (H) | 0-2 Aston Villa (A) |\n| 19 Dec | 1-2 Man City (A) | 3-0 Fulham (H) |\n\n**Venue form**\n- Hull at home: W3 D6 L0.\n- Leeds away: one victory in eight league trips, with blanks in five of the latest six.\n\n**Boxing Day detail**\n- Possession for Hull was just 31.5%, and goalkeeper Tzolakis needed seven saves.\n- Expected goals at Villa Park: Villa 1.66, Leeds 0.74. A Gruev own goal supplied Villa's second.\n\n**Suspensions**\n- Hull: bans rule out Gourna-Douath and Norton-Cuffy.\n- Leeds: captain Ampadu is eligible again.\n\n**Injuries (reports of 27\u201329 Dec)**\n- Hull out: McBurnie, Morita, Matazo, Iroegbunam, Targett, Stroud. McBurnie's seven league goals lead the club.\n- Leeds out: Aaronson, Joseph.\n- Leeds returning: Okafor got substitute minutes at Villa after groin trouble.\n\n**Rest:** Both sides last played on Saturday. Hull kicked off five hours later (17:30 vs 12:30), so they have slightly less recovery time. Next up, Leeds host Everton on 1 January and Hull visit Sunderland on 2 January.\n\n**Last meeting:** 3-3 at Hull, 4 January 2025 (Championship). Hull's most recent home league win in this fixture dates from December 2012.\n\n## Manager comments\n- Dean Holden (Hull assistant), after the Liverpool game: \"we're short, and we will have to find a way without any full-backs.\"\n- Daniel Farke (Leeds): the trip \"will be a very difficult task\". Stach faces a late fitness check.\n- Sergej Jakirovic (Hull): illness took him off the touchline for part of Saturday's first half. I found no later health update.\n\n## Uncertain or unconfirmed\n- **Mendy (Hull):** a scan was pending on his suspected hamstring injury; Holden was unsure whether it was only cramp.\n- **Giles (Hull, calf):** a doubt who had not rejoined group training when Holden spoke.\n- **Coyle (Hull, concussion):** sources conflict. Most list him out, but one cites a league return date that would make him available.\n- **Stach and Gudmundsson (Leeds):** each carried a 50% fantasy-game availability flag on 27 December.\n- **Predicted Hull XI (media, 3-5-2):** Tzolakis; Egan, Ajayi, Herrington; Thomas, Crooks, Slater, Hjerto-Dahl, Belloumi; Cho, Ansah. This would put attackers at wing-back.\n- **Predicted Leeds XI (media, incomplete in results):** Trafford; Justin, Muharemovic, Elvedi; Bogle and Ampadu ahead of them.\n\n## Not found\n- Official line-ups, which are normally released shortly before kick-off.\n- Mendy's scan result, or the outcome of Hull's Monday fitness count.\n- The full text of Farke's latest five-player update.\n- Season-long expected-goals figures, or a full head-to-head record.\n\nMy search allowance ran out before a dedicated Leeds line-up search, so recheck team news before kick-off.",
+   "sources": [
+    {
+     "url": "https://thefootballfaithful.com/hull-city-vs-leeds-united/",
+     "title": "Hull City vs Leeds United \u2013 Match preview and team news"
+    },
+    {
+     "url": "https://thefalse9.com/2026/12/hull-city-vs-leeds-united-lineups-team-news-ampadu-norton-cuffy-29-december.html",
+     "title": "Hull City vs Leeds United Lineups and Team News: Ampadu Back, Two Hull Bans"
+    },
+    {
+     "url": "https://www.eplsite.net/match/hull-vs-leeds-2026-12-29",
+     "title": "Hull vs Leeds: team news, lineups & H2H | EPLsite"
+    },
+    {
+     "url": "https://theanalyst.com/articles/hull-city-vs-liverpool-stats-premier-league-boxing-day-2026",
+     "title": "Hull City 1-1 Liverpool Stats: Egan Equaliser Keeps Tigers Unbeaten at Home | Opta Analyst"
+    },
+    {
+     "url": "https://time.news/hull-city-held-liverpool-1-1-draw-boxing/",
+     "title": "Hull City Held Liverpool to 1-1 Draw on Boxing Day - Time News"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878737/leeds-united-aston-villa",
+     "title": "Aston Villa 2-0 Leeds (Dec 26, 2026) Final Score - ESPN"
+    },
+    {
+     "url": "https://www.theleedspress.com/hull-city-vs-leeds-united-team-news-as-11-out-4-doubts-55097",
+     "title": "Hull City vs Leeds United team news as 11 out & 4 doubts"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/hull-city/injury-news/team-news/hull-vs-leeds-injury-suspension-list-predicted-xis_611881.html",
+     "title": "Team News: Hull vs. Leeds injury, suspension list, predicted XIs - Sports Mole"
+    },
+    {
+     "url": "https://www.mojkraj.hr/en/sports/jakirovic-s-hull-remain-unbeaten-but-face-11-absentees-ahead-of-leeds-derby",
+     "title": "Jakirovi\u0107's Hull remain unbeaten, but face 11 absentees ahead of Leeds derby"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+     "title": "Preview: Hull City vs Leeds United - prediction, team news, lineups - Sports Mole"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/hull-city-facing-major-shortage-140300868.html",
+     "title": "Hull City facing major shortage for Leeds clash amid injury and suspension issues - Yahoo Sports"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/hull-city-vs-leeds-united-043000519.html",
+     "title": "Hull City vs Leeds United \u2013 Predicted lineup and team news - Yahoo Sports"
+    },
+    {
+     "url": "https://www.foxsports.com/soccer/premier-league-hull-city-vs-leeds-united-dec-29-2026-game-boxscore-891241",
+     "title": "Hull City vs. Leeds United - Live Score - December 29, 2026 | FOX Sports"
+    },
+    {
+     "url": "https://www.theleedspress.com/hull-city-hit-with-3-blows-as-leeds-get-good-news-55096",
+     "title": "Hull City hit with 3 blows as Leeds get good news"
+    },
+    {
+     "url": "https://thefalse9.com/2026/12/leeds-news-today-27-december-2026.html",
+     "title": "Leeds United News Today: Villa Defeat, Gruev Own Goal and Hull Trip (27 December)"
+    },
+    {
+     "url": "https://thefootballfaithful.com/hull-city-vs-leeds-united-2/",
+     "title": "Hull City vs Leeds United \u2013 Predicted lineup and team news"
+    }
+   ],
+   "model_id": "anthropic/claude-opus-5.6",
+   "cost_usd": 0.35088
+  },
+  "analyses": [
+   {
+    "persona": "Alex the Analyst",
+    "model_id": "anthropic/claude-opus-5.6",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29HULLEE-HUL": 0.27,
+     "KXEPLGAME-26DEC29HULLEE-LEE": 0.43,
+     "KXEPLGAME-26DEC29HULLEE-TIE": 0.3
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Hull unbeaten at home (W3 D6), but with a high draw rate",
+     "Hull severely depleted: top scorer McBurnie out and few or no fit full-backs",
+     "Leeds have one win in eight away league games and blanked in five of the last six",
+     "Leeds likely have the stronger available squad, with Ampadu back"
+    ],
+    "risks": [
+     "Line-ups unconfirmed; Mendy, Giles, Coyle, Stach and Gudmundsson are doubtful",
+     "No season-long expected-goals data to test either side's true strength",
+     "Hull's home resilience may persist despite the absences",
+     "Leeds' away scoring problems may be real rather than variance"
+    ],
+    "reasoning": "An evenly placed Premier League fixture would normally favour the home side slightly, and the table separates these teams by only two points. Hull's extensive absences, especially McBurnie and the full-backs, together with a likely Leeds squad-quality edge, move Leeds to moderate favourites. Leeds' poor away scoring and Hull's six home draws in nine limit that shift and support an above-average tie probability.",
+    "error": null,
+    "prompt_tokens": 2481,
+    "completion_tokens": 402,
+    "cost_usd": 0.017964
+   },
+   {
+    "persona": "Jordan the Journalist",
+    "model_id": "openai/gpt-6.3-astra",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29HULLEE-HUL": 0.29,
+     "KXEPLGAME-26DEC29HULLEE-LEE": 0.39,
+     "KXEPLGAME-26DEC29HULLEE-TIE": 0.32
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Hull are unbeaten at home (W3 D6 L0), with a pronounced tendency to draw.",
+     "Leeds have won just one of eight away games and failed to score in five of their last six.",
+     "Hull's extensive absences include leading scorer McBurnie and multiple defensive players.",
+     "Leeds regain captain Ampadu and have a comparatively healthier squad."
+    ],
+    "risks": [
+     "Official starting line-ups remain unavailable.",
+     "Several Hull defenders face unresolved fitness questions.",
+     "Leeds' poor away attacking form could outweigh their personnel advantage.",
+     "Season-long expected-goals data is unavailable."
+    ],
+    "reasoning": "Leeds are slight favourites because Hull's injury and suspension crisis substantially weakens both their attack and defensive structure. However, Hull's unbeaten home record and Leeds' persistent away scoring difficulties make a draw particularly plausible. The narrow gap in league standings and uncertainty surrounding team selection limit confidence in either side winning.",
+    "error": null,
+    "prompt_tokens": 1298,
+    "completion_tokens": 218,
+    "cost_usd": 0.021694
+   },
+   {
+    "persona": "Casey the Contrarian",
+    "model_id": "google/gemini-4-carbon",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29HULLEE-HUL": 0.31,
+     "KXEPLGAME-26DEC29HULLEE-LEE": 0.38,
+     "KXEPLGAME-26DEC29HULLEE-TIE": 0.31
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Hull face a severe selection crisis with zero natural full-backs fit, four central midfielders unavailable, and top scorer McBurnie injured.",
+     "Hull are unbeaten at home (W3 D6 L0) with an unusually high draw rate, while Leeds have failed to score in five of their last six away matches.",
+     "Leeds welcome back captain Ethan Ampadu from suspension and hold a five-hour recovery advantage after Hull's exhausting low-possession draw against Liverpool.",
+     "Only two points separate sixth-placed Leeds and ninth-placed Hull, indicating similar baseline squad quality before accounting for absences."
+    ],
+    "risks": [
+     "Late fitness recoveries for Hull defenders Giles, Coyle, or Mendy could ease their makeshift wing-back vulnerability.",
+     "Leeds' persistent away goal drought could neutralize their tactical edge against a deep Hull block.",
+     "Heavy festive-period rotation by either manager ahead of New Year fixtures remains unknown prior to official line-ups."
+    ],
+    "reasoning": "While surface-level venue form strongly favors unbeaten hosts Hull over travel-sick Leeds, that obvious view misses Hull's acute personnel crisis across full-back, central midfield, and striker positions. Having expended heavy energy defending with 31.5% possession against Liverpool on slightly shorter rest, a patched-up Hull side with attackers at wing-back is vulnerable to a Leeds team regaining captain Ethan Ampadu. Even so, Hull's six home draws in nine games and Leeds' poor away finishing keep the draw probability elevated and prevent Leeds from becoming a heavy favorite.",
+    "error": null,
+    "prompt_tokens": 1705,
+    "completion_tokens": 1227,
+    "cost_usd": 0.03136
+   },
+   {
+    "persona": "Goals model",
+    "model_id": "stats/dixon-coles-v1",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29HULLEE-HUL": 0.2624939964581048,
+     "KXEPLGAME-26DEC29HULLEE-LEE": 0.41362044531273445,
+     "KXEPLGAME-26DEC29HULLEE-TIE": 0.3238855582291607
+    },
+    "confidence": null,
+    "key_factors": [],
+    "risks": [],
+    "reasoning": "Expected goals Hull City 0.90, Leeds United 1.19, from results up to 2026-12-27. Knows nothing about injuries, line-ups or rest.",
+    "error": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "cost_usd": 0.0
+   }
+  ],
+  "consensus": {
+   "probabilities": {
+    "KXEPLGAME-26DEC29HULLEE-HUL": 0.28312349911452617,
+    "KXEPLGAME-26DEC29HULLEE-LEE": 0.40340511132818363,
+    "KXEPLGAME-26DEC29HULLEE-TIE": 0.31347138955729015
+   },
+   "confidence": 0.8333333333333334,
+   "spread": 0.04999999999999999,
+   "summary": "All four make Leeds modest favourites, between 38% and 43%, with an elevated draw chance of 30% to 32%. The three analysts share the reasoning: Hull's absences outweigh home advantage, while Leeds' weak away scoring and Hull's frequent home draws limit confidence. The largest gap, five points, is over Leeds' win probability. Alex adds a squad-quality edge for Leeds, whereas Casey, despite stressing Hull's personnel crisis and fatigue, gives more weight to Hull's unbeaten home record. The goals model reaches similar numbers without injury information."
+  },
+  "decisions": [
+   {
+    "ticker": "KXEPLGAME-26DEC29HULLEE-HUL",
+    "recommendation": "PASS",
+    "edge": 0.07192349911452615,
+    "expected_value": 0.0,
+    "reason": "A better bet exists on this event"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC29HULLEE-LEE",
+    "recommendation": "BUY_NO",
+    "edge": 0.09909488867181644,
+    "expected_value": 0.9911488867181646,
+    "reason": "Council 60% for NO, price 48%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC29HULLEE-TIE",
+    "recommendation": "PASS",
+    "edge": 0.02967138955729013,
+    "expected_value": 0.0,
+    "reason": "Edge +3.0% after fees is below 5%"
+   }
+  ],
+  "orders": [
+   {
+    "ticker": "KXEPLGAME-26DEC29HULLEE-LEE",
+    "side": "NO",
+    "contracts": 10,
+    "price": 0.48,
+    "fee": 0.1748,
+    "cost": 4.9748,
+    "broker": "dry_run"
+   }
+  ],
+  "results": [],
+  "cost_usd": 0.428762
+ },
+ {
+  "status": "complete",
+  "error": null,
+  "created_at": "2026-12-29T08:18:03.121530Z",
+  "event": {
+   "event_ticker": "KXEPLGAME-26DEC29TOTBRI",
+   "series_ticker": "KXEPLGAME",
+   "title": "Tottenham vs Brighton",
+   "category": "Sports",
+   "rules": "If Tottenham wins the Tottenham vs Brighton professional EPL soccer game originally scheduled for Dec 29, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Brighton wins the Tottenham vs Brighton professional EPL soccer game originally scheduled for Dec 29, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Tie is the result of the Tottenham vs Brighton professional EPL soccer game originally scheduled for Dec 29, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.",
+   "starts_at": "2026-12-29T19:30:00Z",
+   "close_time": "2026-12-31T19:30:00Z",
+   "fee_multiplier": 1.0,
+   "mutually_exclusive": true,
+   "outcomes": [
+    {
+     "ticker": "KXEPLGAME-26DEC29TOTBRI-TOT",
+     "name": "Tottenham",
+     "yes_bid": 0.29,
+     "yes_ask": 0.3,
+     "no_ask": 0.71,
+     "volume": 43680.46,
+     "open_interest": 41535.96
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC29TOTBRI-BRI",
+     "name": "Brighton",
+     "yes_bid": 0.43,
+     "yes_ask": 0.44,
+     "no_ask": 0.57,
+     "volume": 96798.57,
+     "open_interest": 95029.4
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC29TOTBRI-TIE",
+     "name": "Tie",
+     "yes_bid": 0.28,
+     "yes_ask": 0.29,
+     "no_ask": 0.72,
+     "volume": 8113.81,
+     "open_interest": 8039.72
+    }
+   ]
+  },
+  "research": {
+   "summary": "# Tottenham v Brighton: briefing as of 08:18 UTC, 29 December 2026\n\n**Resolution note:** The text lists all three results as \"Yes\", so each outcome is presumably its own contract. Only 90 minutes plus stoppage time counts.\n\n## Confirmed facts\n\n**Standings after 17 games**\n\n| | Position | Points | W-D-L | Goals |\n|---|---|---|---|---|\n| Tottenham | 11th | 23 | 6-5-6 | 18-17 |\n| Brighton | 3rd | 33 | 10-3-4 | 36-11 |\n\nThose are the division's best attack and best defence, both Brighton's.\n\n**Recent league form**\n- **Tottenham:** Bournemouth 1-0 (h, 26 Dec), Liverpool 1-2 (a, 19 Dec), Hull 0-2 (a), and 1-1 draws with Arsenal and Fulham.\n- **Brighton:** Fulham 4-0 (a, 26 Dec), Ipswich 4-0 (h, 20 Dec), Everton 2-1 (h), and 0-0 at Forest and Bournemouth.\n- **Venue splits:** Tottenham's last six home games produced four wins and two draws. Brighton have one win in five away matches, all competitions.\n\n**Rest and congestion**\n- Both sides last played on 26 December, so neither has a rest advantage.\n- Tottenham's next game is at Manchester City on 3 January, when loanee Omar Marmoush is ineligible.\n\n**Tottenham availability**\n- **Out:** Simons, Odobert, Mudryk, Savio, Tosin and Dubravka.\n- **Suspended:** nobody.\n- **Returning:** Marmoush rejoins the squad after being dropped on Boxing Day.\n\n**Brighton availability**\n- **Out:** Dunk, Mitoma, Ferguson, Yalcouye and Yohanna. Mitoma's training load is still restricted.\n- **Doubtful:** Tzimas has had under-21 minutes, but no first-team date is set.\n- **Suspension risk:** another yellow card would trigger bans for Gross and De Cuyper. This affects later games only.\n\n**Managers, 28 December**\n- De Zerbi had not settled his team: fitness checks on matchday will decide it. He said Marmoush's output so far is \"not enough\".\n- H\u00fcrzeler praised Tottenham's squad and wants Brighton to be \"a very annoying team\".\n\n**Recent meetings**\n- Both 2025-26 league games finished 2-2. In April's, at Tottenham, Rutter's 95th-minute goal denied the hosts.\n- Tottenham's most recent win in the fixture dates from February 2024, four meetings ago.\n- De Zerbi, Van Hecke (now Tottenham) and Vu\u0161kovi\u0107 (now Brighton) all face former clubs.\n\n**Officials:** Gillett referees, with Bankes on VAR.\n\n## Unconfirmed: media line-up predictions\n\n- **Tottenham:** Kinsky; Porro, Van Hecke, Van de Ven, Robertson or Udogie; Tonali, Fernandes or Bentancur; Kudus, a No 10, Tel or Williams-Barnett; Solanke.\n- **No 10 role:** Outlets disagree. The Standard thinks managed minutes make a Maddison start unlikely, while others include him. He has five goals and scored Saturday's winner.\n- **Rotation:** De Zerbi reportedly leads the league for line-up changes.\n- **Brighton:** Verbruggen; Kad\u0131o\u011flu, Vu\u0161kovi\u0107, Struijk, Boscagli; Gro\u00df, Andr\u00e9s; Hinshelwood, G\u00f3mez, De Cuyper; Kostoulas. H\u00fcrzeler kept an unchanged XI for the last two games. Ayari is considered the likeliest addition.\n\n## Conflicts and gaps\n\n- Sources differ on injury details for Dunk (hip or groin), Savio (thigh or calf) and Mudryk (ankle or calf). All agree they are out.\n- Official line-ups are not out; they are due around 18:15 GMT.\n- I did not find expected-goals data for either side, Brighton's next fixture, or full December cup schedules.\n- I found no explicit statement that Brighton have no suspensions; none was reported.",
+   "sources": [
+    {
+     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/tottenham-vs-brighton-injury-suspension-list-predicted-xis_611905.html",
+     "title": "Team News: Tottenham vs. Brighton injury, suspension list, predicted XIs - Sports Mole"
+    },
+    {
+     "url": "https://thefootballfaithful.com/tottenham-hotspur-vs-brighton/",
+     "title": "Tottenham Hotspur vs Brighton \u2013 Match preview and team news"
+    },
+    {
+     "url": "https://thefootballfaithful.com/brighton-xi-vs-tottenham/",
+     "title": "Brighton XI vs Tottenham Hotspur \u2013 Predicted lineup and team news"
+    },
+    {
+     "url": "https://football-talk.co.uk/241404/tottenham-vs-brighton-preview-team-news-h2h-score-prediction",
+     "title": "Tottenham vs Brighton: Preview, team news, H2H & score prediction"
+    },
+    {
+     "url": "https://footypulse.org/leagues/england/premier-league/results",
+     "title": "Premier League Results 2026/27: Every Score by Round"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html",
+     "title": "Preview: Tottenham Hotspur vs Brighton & Hove Albion - prediction, team news, lineups - Sports Mole"
+    },
+    {
+     "url": "https://dave.sport/news/tottenham-vs-brighton-injury-news-29-dec-2026/",
+     "title": "Tottenham vs Brighton injury news: 3 big fitness updates"
+    },
+    {
+     "url": "https://www.spurs-web.com/spurs-news/12-players-could-miss-tottenham-vs-brighton-in-last-match-of-2026/",
+     "title": "12 players could miss Tottenham vs Brighton in last match of 2026 - Spurs Web"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/marmoush-chances-savio-latest-tottenham-injury-suspension-list-vs-brighton_611852.html",
+     "title": "Tottenham injury, suspension list and return dates vs. Brighton: Omar Marmoush chances, Savio latest - Sports Mole"
+    },
+    {
+     "url": "https://uk.sports.yahoo.com/news/hurzeler-says-mitoma-must-adapt-105258266.html",
+     "title": "Hurzeler says Mitoma must adapt to Premier League intensity before return - Yahoo Sports"
+    },
+    {
+     "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-spurs-press-conference",
+     "title": "Every word from Fabian Hurzeler's pre-Spurs press conference"
+    },
+    {
+     "url": "https://www.tottenhamhotspur.com/news/1272309/spurs-vs-brighton-every-word-of-robertos-pre-match-press-conference",
+     "title": "Spurs vs Brighton | Every word of Roberto's pre-match press conference"
+    },
+    {
+     "url": "https://www.goal.com/en-my/news/brighton-fabian-hurzeler-relishes-tottenham-roberto-de-zerbi-battle/bltebcccbb629007e78",
+     "title": "'We have to be very annoying!' - Brighton's Fabian Hurzeler relishes Premier League touchline battle with 'incredible' Tottenham boss Roberto De Zerbi | Goal.com Malaysia"
+    },
+    {
+     "url": "https://thefootballfaithful.com/tottenham-hotspur-vs-brighton-2/",
+     "title": "Tottenham Hotspur vs Brighton \u2013 Predicted lineup and team news"
+    },
+    {
+     "url": "https://www.newsbreak.com/the-standard-2033851/5093571318955-tottenham-xi-vs-brighton-confirmed-team-news-predicted-lineup-injury-latest-for-premier-league",
+     "title": "Tottenham XI vs Brighton: Confirmed team news, predicted lineup, injury latest for Premier League - NewsBreak"
+    },
+    {
+     "url": "https://thefalse9.com/2026/12/tottenham-vs-brighton-lineups-team-news-solanke-marmoush-dunk-29-december.html",
+     "title": "Tottenham vs Brighton Lineups and Team News: Solanke Over Marmoush, Dunk Out"
+    },
+    {
+     "url": "https://dave.sport/news/tottenham-vs-brighton-preview-29-dec-2026/",
+     "title": "Tottenham vs Brighton: Can Spurs halt a superb 8-goal run?"
+    }
+   ],
+   "model_id": "anthropic/claude-opus-5.6",
+   "cost_usd": 0.342032
+  },
+  "analyses": [
+   {
+    "persona": "Alex the Analyst",
+    "model_id": "openai/gpt-6.3-astra",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29TOTBRI-TOT": 0.28,
+     "KXEPLGAME-26DEC29TOTBRI-BRI": 0.46,
+     "KXEPLGAME-26DEC29TOTBRI-TIE": 0.26
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Brighton's goal difference is +25 versus Tottenham's +1 after 17 matches.",
+     "Brighton have scored twice as many league goals and conceded six fewer.",
+     "Tottenham are unbeaten in their last six home matches.",
+     "Both teams have equal recovery time following Boxing Day fixtures."
+    ],
+    "risks": [
+     "Brighton's exceptional scoring and defensive rates may regress toward league averages.",
+     "Expected-goals data and opponent-adjusted performance metrics are unavailable.",
+     "Tottenham's starting lineup remains uncertain, particularly Maddison's involvement.",
+     "Brighton have won only one of their last five away matches across competitions."
+    ],
+    "reasoning": "Starting from typical Premier League home-advantage and draw rates, Brighton's substantially superior season-long performance warrants making them away favourites. Shrinking observed scoring rates toward league averages and accounting for Tottenham's home advantage suggests approximately 1.1 expected goals for Tottenham and 1.5 for Brighton. A Poisson-based estimate supports a 46% Brighton win probability, with considerable uncertainty from team selection and underlying performance quality.",
+    "error": null,
+    "prompt_tokens": 1331,
+    "completion_tokens": 290,
+    "cost_usd": 0.024904
+   },
+   {
+    "persona": "Jordan the Journalist",
+    "model_id": "google/gemini-4-carbon",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29TOTBRI-TOT": 0.32,
+     "KXEPLGAME-26DEC29TOTBRI-BRI": 0.41,
+     "KXEPLGAME-26DEC29TOTBRI-TIE": 0.27
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Brighton boast the league's best attack (36 goals) and defence (11 conceded), sitting 10 points ahead of 11th-placed Tottenham.",
+     "Brighton arrive in dominant form after consecutive 4-0 wins with a settled starting eleven.",
+     "Tottenham hold strong home form, going unbeaten across their last six home matches with four wins and two draws.",
+     "Brighton have just one win in their last five away games, while both league meetings last season ended 2-2."
+    ],
+    "risks": [
+     "Official line-ups are unconfirmed on a three-day turnaround, with conflicting reports on whether James Maddison will start.",
+     "Roberto De Zerbi rotates heavily and is awaiting matchday fitness checks before naming Tottenham's side.",
+     "Key absences affect both squads, notably Dunk and Mitoma for Brighton alongside multiple unavailable wingers for Tottenham.",
+     "Missing expected-goals data leaves some uncertainty around how much finishing variance drives Brighton's +25 goal difference."
+    ],
+    "reasoning": "Confirmed standings and goal difference (+25 versus +1 after 17 games) establish Brighton as the substantially stronger team this season, reinforced by back-to-back 4-0 victories. However, Tottenham's six-match unbeaten home streak and Brighton's record of just one win in five recent away outings narrow the gap and elevate the likelihood of a stalemate. Balancing Brighton's league-leading attack and defence against home advantage and Tottenham's rotation uncertainty makes the visitors modest favourites.",
+    "error": null,
+    "prompt_tokens": 1718,
+    "completion_tokens": 1777,
+    "cost_usd": 0.042412
+   },
+   {
+    "persona": "Casey the Contrarian",
+    "model_id": "anthropic/claude-opus-5.6",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29TOTBRI-TOT": 0.335,
+     "KXEPLGAME-26DEC29TOTBRI-BRI": 0.395,
+     "KXEPLGAME-26DEC29TOTBRI-TIE": 0.27
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Brighton are 3rd with a +25 goal difference, against +1 for 11th-placed Tottenham",
+     "Tottenham have four wins and two draws in their last six home games",
+     "Brighton have only one win in their last five away matches in all competitions",
+     "Both sides last played on 26 December, so neither has a rest edge"
+    ],
+    "risks": [
+     "Tottenham's line-up is unsettled, with matchday fitness checks and likely rotation",
+     "Brighton's 4-0 wins may inflate their goal difference relative to true strength",
+     "Maddison's managed minutes could reduce Tottenham's creativity",
+     "No expected-goals data was found to test either side's results"
+    ],
+    "reasoning": "The obvious view is that Brighton's far superior table position and back-to-back 4-0 wins make them clear favourites. Two concrete reasons temper that: Tottenham are unbeaten in six at home, and Brighton have won just one of five away, including goalless draws at Forest and Bournemouth. I therefore make Brighton only narrow favourites, with a slightly elevated draw chance given Tottenham's low-scoring games and both 2025-26 league meetings ending level.",
+    "error": null,
+    "prompt_tokens": 2541,
+    "completion_tokens": 420,
+    "cost_usd": 0.018564
+   },
+   {
+    "persona": "Goals model",
+    "model_id": "stats/dixon-coles-v1",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29TOTBRI-TOT": 0.22678106943536389,
+     "KXEPLGAME-26DEC29TOTBRI-BRI": 0.4771042556460641,
+     "KXEPLGAME-26DEC29TOTBRI-TIE": 0.296114674918572
+    },
+    "confidence": null,
+    "key_factors": [],
+    "risks": [],
+    "reasoning": "Expected goals Tottenham 0.91, Brighton 1.42, from results up to 2026-12-27. Knows nothing about injuries, line-ups or rest.",
+    "error": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "cost_usd": 0.0
+   }
+  ],
+  "consensus": {
+   "probabilities": {
+    "KXEPLGAME-26DEC29TOTBRI-TOT": 0.29044526735884096,
+    "KXEPLGAME-26DEC29TOTBRI-BRI": 0.43552606391151605,
+    "KXEPLGAME-26DEC29TOTBRI-TIE": 0.27402866872964304
+   },
+   "confidence": 0.6392702314512129,
+   "spread": 0.10821893056463613,
+   "summary": "All four make Brighton favourites, at 40% to 48%, with a draw between 26% and 30%, citing or reflecting Brighton's stronger season results. The largest gap is over Tottenham's chances: 23% from the goals model against 34% from Casey. The model relies on past results, giving Tottenham just 0.91 expected goals, while Casey, like Jordan, puts weight on Tottenham's six-match unbeaten home run and Brighton's one win in five away games. Alex sits between them, shrinking scoring rates toward league averages."
+  },
+  "decisions": [
+   {
+    "ticker": "KXEPLGAME-26DEC29TOTBRI-TOT",
+    "recommendation": "PASS",
+    "edge": -0.014945267358840874,
+    "expected_value": 0.0,
+    "reason": "Edge -1.5% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC29TOTBRI-BRI",
+    "recommendation": "PASS",
+    "edge": -0.021773936088483953,
+    "expected_value": 0.0,
+    "reason": "Edge -2.2% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC29TOTBRI-TIE",
+    "recommendation": "PASS",
+    "edge": -0.008228668729643018,
+    "expected_value": 0.0,
+    "reason": "Edge -0.8% after fees is below 5%"
+   }
+  ],
+  "orders": [],
+  "results": [],
+  "cost_usd": 0.43448800000000004
+ },
+ {
+  "status": "complete",
+  "error": null,
+  "created_at": "2026-12-29T08:18:03.135261Z",
+  "event": {
+   "event_ticker": "KXEPLGAME-26DEC29EVEMCI",
+   "series_ticker": "KXEPLGAME",
+   "title": "Everton vs Manchester City",
+   "category": "Sports",
+   "rules": "If Everton wins the Everton vs Manchester City professional EPL soccer game originally scheduled for Dec 29, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Manchester City wins the Everton vs Manchester City professional EPL soccer game originally scheduled for Dec 29, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Tie is the result of the Everton vs Manchester City professional EPL soccer game originally scheduled for Dec 29, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.",
+   "starts_at": "2026-12-29T20:15:00Z",
+   "close_time": "2026-12-31T20:15:00Z",
+   "fee_multiplier": 1.0,
+   "mutually_exclusive": true,
+   "outcomes": [
+    {
+     "ticker": "KXEPLGAME-26DEC29EVEMCI-EVE",
+     "name": "Everton",
+     "yes_bid": 0.17,
+     "yes_ask": 0.18,
+     "no_ask": 0.83,
+     "volume": 13330.46,
+     "open_interest": 11362.41
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC29EVEMCI-MCI",
+     "name": "Manchester City",
+     "yes_bid": 0.6,
+     "yes_ask": 0.61,
+     "no_ask": 0.4,
+     "volume": 216029.94,
+     "open_interest": 208288.66
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC29EVEMCI-TIE",
+     "name": "Tie",
+     "yes_bid": 0.21,
+     "yes_ask": 0.22,
+     "no_ask": 0.79,
+     "volume": 7105.4,
+     "open_interest": 6274.91
+    }
+   ]
+  },
+  "research": {
+   "summary": "# Briefing: Everton vs Manchester City, 29 December 2026, 20:15 UTC\n\n**Resolution:** As pasted, all three outcomes resolve \"Yes\". This looks like three separate markets merged, so check which outcome is being forecast.\n\n## Form\n**Everton**\n- Position: 14th, 18 points.\n- Last five league games, latest first: Sunderland (h) 0-2, Forest (a) 1-2, Brighton (a) 1-2, Fulham (h) 2-2, Villa (a) 1-2.\n- Winless league run: seven games (D2, L5).\n- Home league record: W3 D3 L2.\n- Against Sunderland on 26 December: 63% possession and 18 shots, two on target.\n\n**Manchester City**\n- Position: second on 34 points, four off the top.\n- 26 December: 2-1 at Newcastle, with xG of 2.07 to 0.90.\n- Earlier league games, latest first: Hull 2-1, Chelsea 3-3, Brentford 1-1, Leeds 2-0, Arsenal 2-2.\n- Unbeaten league run: seven (W3, D4).\n- Last five away league games: one win, two draws, two defeats.\n- Haaland: 16 goals in 17 games.\n\n## Availability\n**Everton**\n- Out: Grealish (ineligible against his parent club) and Norgaard (Achilles).\n- Back: Garner, after a one-match ban. A Squawka preview still lists him as suspended, which appears outdated.\n\n**Manchester City**\n- Kovacic is the only reported concern. Sources differ on whether he is doubtful or out.\n\n## Expected line-ups (media predictions, not confirmed)\n- **Everton:** Pickford; Rohl, Tarkowski, Branthwaite, Mykolenko; Hackney, Garner; Dibling, Dewsbury-Hall, George; Barry. Others pick O'Brien at right-back and Armstrong in midfield.\n- **City:** Rulli; Khusanov, Dias, Guehi, Gvardiol; Bouaddi, Anderson; Ndiaye, Cherki, Doku; Haaland. Others keep Donnarumma, with O'Reilly at left-back and Fern\u00e1ndez in midfield.\n\n## Rest and congestion\n- Both sides last played on 26 December. City kicked off at 20:00 that night, away. Everton played at home that afternoon, so they have had slightly longer to recover.\n- City made three substitutions at Newcastle; Everton made three against Sunderland.\n\n## Manager comments\n- **Maresca, 26 December, on Donnarumma:** \"we cannot continue to concede silly goals\". He floated a rest, but did not rule out selecting him. The goalkeeper has four errors leading to goals, a league high.\n- **Maresca, on the squad:** rotation may be needed.\n- **Moyes, 26 December:** \"We didn't perform well.\"\n- **Moyes, pre-match:** last season's display against City and the recent one against Liverpool are his reference points.\n- **Pressure on Moyes:** home fans took up sacking chants on 26 December. I found no report that his dismissal is imminent.\n\n## Recent meetings\n- 4 May 2026, same stadium: 3-3, with Everton 3-1 up ten minutes from time.\n- Everton's last win: January 2017, 4-0. City's record since: 15 wins, four draws.\n- Ndiaye moved from Everton to City in the summer.\n\n## Conflicts and gaps\n- One preview gives City 37 points from 18 games. Several others say 34, which fits the pre-Newcastle total of 31.\n- Everton's cushion above the relegation zone is given as five points or four. The reports may predate other results.\n- City have won three straight in all competitions, but I could not identify the non-league game or its date, which affects their workload.\n- I did not find official line-ups, full press-conference transcripts, a confirmed goalkeeper choice or a match-day weather forecast.",
+   "sources": [
+    {
+     "url": "https://thefootballfaithful.com/everton-vs-manchester-city/",
+     "title": "Everton vs Manchester City \u2013 Match preview and team news"
+    },
+    {
+     "url": "https://www.squawka.com/us/news/premier-league/match-preview-everton-vs-manchester-city-29-12-26-premier-league/",
+     "title": "Everton vs Manchester City Prediction: Stats & Lineups"
+    },
+    {
+     "url": "https://www.flashscore.com/match/football/everton-KluSTr9s/manchester-city-Wtn9Stg0/",
+     "title": "Everton v Manchester City LIVE 29/12/2026 | Football - Flashscore"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/everton-0-2-sunderland-match-171809095.html",
+     "title": "Everton 0-2 Sunderland: Match Report | Brutal Boxing Day - Yahoo Sports"
+    },
+    {
+     "url": "https://www.whoscored.com/matches/1983662/preview/england-premier-league-2026-2027-everton-manchester-city",
+     "title": "Everton-Manchester City - Premier League 2026/2027 Statistical Preview"
+    },
+    {
+     "url": "https://hoofoot.net/full-matches/premier-league/newcastle-united-vs-manchester-city-highlights-december-26-2026/",
+     "title": "Newcastle United vs Manchester City Highlights - December 26, 2026"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united",
+     "title": "Newcastle 1-2 Man City (Dec 26, 2026) Final Score - ESPN"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/everton-vs-manchester-city-premier-083024194.html",
+     "title": "Everton vs Manchester City (Premier League): Match Preview, Team News, Stats, Head to Head, How to Watch - Yahoo Sports"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/everton/injury-news/team-news/everton-vs-man-city-injury-suspension-list-predicted-xis_611920.html",
+     "title": "Team News: Everton vs. Manchester City injury, suspension list, predicted XIs - Sports Mole"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/man-city/title-race/predicted-lineups/donnarumma-axed-predicted-man-city-xi-vs-everton_611923.html",
+     "title": "Man City predicted lineup vs. Everton: Gianluigi Donnarumma dropped for Geronimo Rulli - Sports Mole"
+    },
+    {
+     "url": "https://www.si.com/soccer/everton-vs-man-city-predicted-lineups-premier-league-12-29-26",
+     "title": "Everton vs. Man City Predicted Lineups: Donnarumma Dilemma for Maresca"
+    },
+    {
+     "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
+     "title": "Newcastle 1 - 2 Man City - Match Report & Highlights"
+    },
+    {
+     "url": "https://soccerhighlightshd.com/newcastle-vs-manchester-city-highlights/2026/12/26/",
+     "title": "Newcastle vs Manchester City Highlights & Goals | Premier League"
+    },
+    {
+     "url": "https://www.toffeeweb.com/season/26-27/news/everton-vs-sunderland-match-report/",
+     "title": "Everton vs Sunderland \u2014 Match Report - ToffeeWeb"
+    },
+    {
+     "url": "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-match-preview-29-december-63933899",
+     "title": "Everton v City: Kick-off time and TV information"
+    },
+    {
+     "url": "https://www.evertonfc.com/news/2026/december/26/Moyes--Reaction-To-Sunderland-Loss/",
+     "title": "Moyes' Reaction To Sunderland Loss - Everton Football Club"
+    },
+    {
+     "url": "https://www.grandoldteam.com/2026/12/26/everton-0-2-sunderland-match-report/",
+     "title": "Everton 0-2 Sunderland | Pressure Mounts On David Moyes"
+    },
+    {
+     "url": "https://dave.sport/daily-talking-points/everton-talking-points-27-december-2026/",
+     "title": "Everton Talking Points: Moyes answers sack chants"
+    }
+   ],
+   "model_id": "anthropic/claude-opus-5.6",
+   "cost_usd": 0.36206
+  },
+  "analyses": [
+   {
+    "persona": "Alex the Analyst",
+    "model_id": "google/gemini-4-carbon",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29EVEMCI-EVE": 0.18,
+     "KXEPLGAME-26DEC29EVEMCI-MCI": 0.58,
+     "KXEPLGAME-26DEC29EVEMCI-TIE": 0.24
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Season-to-date strength gap of roughly 16 points (34 vs 18) strongly favors Manchester City even as the away side.",
+     "Everton are on a seven-match winless league run (D2, L5) and lose attacking depth with Grealish ineligible against his parent club.",
+     "City's high draw rate (four in seven league games) and modest recent away record (W1, D2, L2) temper their win ceiling.",
+     "Everton's respectable home record (W3, D3, L2) and slight recovery advantage from playing earlier on Boxing Day preserve draw equity."
+    ],
+    "risks": [
+     "Festive fixture congestion and Maresca's hinted squad rotation could weaken City's starting XI before official lineups drop.",
+     "Goalkeeper uncertainty and recent defensive errors at City increase variance against lower-xG opponents.",
+     "Single-match football carries high inherent randomness from red cards, penalties, or finishing variance."
+    ],
+    "reasoning": "Base rates for an EPL matchup with an approximately 0.9 points-per-game quality gap away from home place the stronger side near a 55% to 60% win probability. Everton's seven-game winless run and the absence of Grealish push the estimate toward Manchester City, while City's frequent recent draws, away stumbles, and shorter turnaround keep the draw and home upset viable. Balancing measurable season-long strength against short-term availability and rest dynamics yields 58% Manchester City, 24% tie, and 18% Everton.",
+    "error": null,
+    "prompt_tokens": 1720,
+    "completion_tokens": 1426,
+    "cost_usd": 0.0354
+   },
+   {
+    "persona": "Jordan the Journalist",
+    "model_id": "anthropic/claude-opus-5.6",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29EVEMCI-EVE": 0.18,
+     "KXEPLGAME-26DEC29EVEMCI-MCI": 0.6,
+     "KXEPLGAME-26DEC29EVEMCI-TIE": 0.22
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "City are second and unbeaten in seven league games; Everton are winless in seven",
+     "City have 15 wins and four draws since Everton's last win over them in January 2017",
+     "Haaland has 16 goals in 17 games, while Everton lack Grealish and Norgaard",
+     "City's 2-1 win at Newcastle was backed by a 2.07 to 0.90 xG edge"
+    ],
+    "risks": [
+     "City have drawn four of their last seven league games and won one of their last five away",
+     "City's goalkeeper choice is unsettled after four Donnarumma errors led to goals",
+     "City may rotate and have had slightly less recovery time",
+     "Everton have lost only two of eight home league games and drew 3-3 with City here in May"
+    ],
+    "reasoning": "The best-supported evidence, namely league position, current form and the long head-to-head record, clearly favours City, and Everton's home defeat to Sunderland reinforces that. City's modest away results, frequent draws and defensive errors, along with Everton's respectable home record, keep the price well short of overwhelming. Line-ups are only media predictions and no betting odds were supplied, so I treat each outcome as a separate market and hold confidence at medium.",
+    "error": null,
+    "prompt_tokens": 2406,
+    "completion_tokens": 426,
+    "cost_usd": 0.018144
+   },
+   {
+    "persona": "Casey the Contrarian",
+    "model_id": "openai/gpt-6.3-astra",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29EVEMCI-EVE": 0.17,
+     "KXEPLGAME-26DEC29EVEMCI-MCI": 0.6,
+     "KXEPLGAME-26DEC29EVEMCI-TIE": 0.23
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "City's superior squad quality and Haaland's 16 goals in 17 games.",
+     "Everton are winless in seven league matches, losing five.",
+     "City are unbeaten in seven and have dominated recent head-to-head meetings.",
+     "Everton's respectable home record and City's inconsistent away form narrow the gap."
+    ],
+    "risks": [
+     "City may rotate heavily during the congested festive schedule.",
+     "City's goalkeeper uncertainty and defensive errors increase upset potential.",
+     "Everton have a slight recovery advantage and regain Garner.",
+     "Predicted line-ups remain unconfirmed."
+    ],
+    "reasoning": "Manchester City are clear favourites given their attacking quality, stronger league performance and Everton's deteriorating form. However, City's single win in five recent away league matches and Everton's relatively resilient home record argue against an overwhelming favourite probability. Festive congestion and City's defensive vulnerabilities leave a meaningful 40% combined probability of a draw or Everton victory.",
+    "error": null,
+    "prompt_tokens": 1317,
+    "completion_tokens": 216,
+    "cost_usd": 0.021804
+   },
+   {
+    "persona": "Goals model",
+    "model_id": "stats/dixon-coles-v1",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC29EVEMCI-EVE": 0.2077351871490427,
+     "KXEPLGAME-26DEC29EVEMCI-MCI": 0.5355454098394454,
+     "KXEPLGAME-26DEC29EVEMCI-TIE": 0.25671940301151197
+    },
+    "confidence": null,
+    "key_factors": [],
+    "risks": [],
+    "reasoning": "Expected goals Everton 1.03, Manchester City 1.77, from results up to 2026-12-27. Knows nothing about injuries, line-ups or rest.",
+    "error": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "cost_usd": 0.0
+   }
+  ],
+  "consensus": {
+   "probabilities": {
+    "KXEPLGAME-26DEC29EVEMCI-EVE": 0.18443379678726068,
+    "KXEPLGAME-26DEC29EVEMCI-MCI": 0.5788863524598613,
+    "KXEPLGAME-26DEC29EVEMCI-TIE": 0.236679850752878
+   },
+   "confidence": 0.7851513661314848,
+   "spread": 0.06445459016055455,
+   "summary": "All four make Manchester City clear favourites, at 54% to 60%, with a draw at 22% to 26% and Everton least likely at 17% to 21%. The three analysts cite City's superior quality and Everton's poor form, tempered by City's draws and shaky away results. The largest gap is over City's win chance: the goals model is lowest at 54%, relying only on past results, while Jordan and Casey reach 60%. Only Alex explicitly cites Grealish's absence, which the model cannot see."
+  },
+  "decisions": [
+   {
+    "ticker": "KXEPLGAME-26DEC29EVEMCI-EVE",
+    "recommendation": "PASS",
+    "edge": -0.005966203212739309,
+    "expected_value": 0.0,
+    "reason": "Edge -0.6% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC29EVEMCI-MCI",
+    "recommendation": "PASS",
+    "edge": 0.00431364754013867,
+    "expected_value": 0.0,
+    "reason": "Edge +0.4% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC29EVEMCI-TIE",
+    "recommendation": "PASS",
+    "edge": 0.004579850752878006,
+    "expected_value": 0.0,
+    "reason": "Edge +0.5% after fees is below 5%"
+   }
+  ],
+  "orders": [],
+  "results": [],
+  "cost_usd": 0.44348000000000004
+ }
+]

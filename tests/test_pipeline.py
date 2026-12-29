@@ -153,3 +153,14 @@ def test_goals_model_never_sees_the_future():
     ]
     future = [Match(day, "A", "B", 9, 0, 1, "s")]
     assert GoalsModel().fit(past, day).forecast("A", "B") == GoalsModel().fit(past + future, day).forecast("A", "B")
+
+
+def test_goal_markets_come_from_the_same_scores():
+    from backend.services.football_model import GoalsModel, Match
+
+    day = date(2026, 10, 1)
+    past = [Match(day - timedelta(days=d), h, a, 2, 1, 1, "s") for d, h, a in ((9, "A", "B"), (5, "B", "A"))]
+    f = GoalsModel().fit(past, day).forecast("A", "B")
+    assert f.over(0.5) == pytest.approx(1 - f.scores[0, 0])
+    assert f.over(1.5) > f.over(2.5) > f.over(3.5)
+    assert f.both_score == pytest.approx(1 - f.scores[0].sum() - f.scores[:, 0].sum() + f.scores[0, 0])

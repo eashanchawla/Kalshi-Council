@@ -7,10 +7,11 @@ teams have a history; two league parameters measure the gap between divisions.
 
 from __future__ import annotations
 
+import csv
 import json
 import re
 import urllib.request
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
 
@@ -45,6 +46,16 @@ class Forecast:
     away: float
     home_goals: float
     away_goals: float
+    scores: np.ndarray = field(repr=False, compare=False)  # [home goals, away goals] -> probability
+
+    def over(self, line: float) -> float:
+        """Probability of more than `line` total goals."""
+        x, y = np.indices(self.scores.shape)
+        return float(self.scores[x + y > line].sum())
+
+    @property
+    def both_score(self) -> float:
+        return float(self.scores[1:, 1:].sum())
 
 
 def normalise(name: str) -> str:
@@ -97,6 +108,15 @@ def load_matches(seasons: list[str], cache_dir: Path | None = None) -> list[Matc
                     raw = json.load(response)
             matches += parse_season(raw, tier, season)
     return sorted(matches, key=lambda m: m.day)
+
+
+def read_matches(path: Path) -> list[Match]:
+    with path.open() as f:
+        return [
+            Match(date.fromisoformat(r["day"]), r["home"], r["away"], int(r["home_goals"]), int(r["away_goals"]),
+                  int(r["tier"]), r["season"])
+            for r in csv.DictReader(f)
+        ]
 
 
 class GoalsModel:
@@ -183,5 +203,5 @@ class GoalsModel:
         grid = np.outer(poisson.pmf(goals, lam), poisson.pmf(goals, mu)) * self._tau(x, y, lam, mu, self.rho)
         grid /= grid.sum()
         return Forecast(
-            float(np.tril(grid, -1).sum()), float(np.trace(grid)), float(np.triu(grid, 1).sum()), lam, mu
+            float(np.tril(grid, -1).sum()), float(np.trace(grid)), float(np.triu(grid, 1).sum()), lam, mu, grid
         )

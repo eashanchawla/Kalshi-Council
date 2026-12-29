@@ -84,7 +84,7 @@ class KalshiClient:
             series_ticker=series,
             title=raw["title"],
             category=raw["category"],
-            rules="\n".join(m["rules_primary"] for m in markets),
+            rules="\n".join(f"{m['yes_sub_title']}: {m['rules_primary']}" for m in markets),
             starts_at=_time(ends) - MATCH_LENGTH if is_match else None,
             close_time=_time(first["close_time"]),
             fee_multiplier=float(self._series[series]["fee_multiplier"]),

@@ -1,0 +1,1856 @@
+[
+ {
+  "status": "complete",
+  "error": null,
+  "created_at": "2026-12-29T08:18:03.164448Z",
+  "event": {
+   "event_ticker": "KXEPLGAME-26DEC30COVBRE",
+   "series_ticker": "KXEPLGAME",
+   "title": "Coventry vs Brentford",
+   "category": "Sports",
+   "rules": "If Coventry wins the Coventry vs Brentford professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Brentford wins the Coventry vs Brentford professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Tie is the result of the Coventry vs Brentford professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.",
+   "starts_at": "2026-12-30T19:30:00Z",
+   "close_time": "2027-01-01T19:30:00Z",
+   "fee_multiplier": 1.0,
+   "mutually_exclusive": true,
+   "outcomes": [
+    {
+     "ticker": "KXEPLGAME-26DEC30COVBRE-COV",
+     "name": "Coventry",
+     "yes_bid": 0.21,
+     "yes_ask": 0.22,
+     "no_ask": 0.79,
+     "volume": 217.41,
+     "open_interest": 208.36
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30COVBRE-BRE",
+     "name": "Brentford",
+     "yes_bid": 0.55,
+     "yes_ask": 0.56,
+     "no_ask": 0.45,
+     "volume": 2807.9,
+     "open_interest": 2748.32
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30COVBRE-TIE",
+     "name": "Tie",
+     "yes_bid": 0.23,
+     "yes_ask": 0.24,
+     "no_ask": 0.77,
+     "volume": 273.61,
+     "open_interest": 269.82
+    }
+   ]
+  },
+  "research": {
+   "summary": "# Coventry City v Brentford: briefing as of 29 Dec 2026\n\n**Resolution:** As pasted, all three outcomes (home win, away win, tie) resolve \"Yes\". This looks like merged text from three separate markets, so check which one applies.\n\n## Confirmed facts\n\n**Fixture:** CBS Arena, Wed 30 Dec, 19:30 GMT. Josh Smith has the whistle.\n\n**Table after 17 games**\n\n| | Position | Points | W-D-L | Goals |\n|---|---|---|---|---|\n| Coventry | 16th | 16 | 5-1-11 | 18-37 |\n| Brentford | 7th | 26 | 6-8-3 | 29-17 |\n\n**Venue form**\n- Coventry at home: 4 wins, 0 draws, 5 defeats. No top-flight defence has a worse home goals-against figure than their 20.\n- Brentford away: 2 wins, 5 draws, 1 defeat. The last three trips all brought clean sheets.\n\n**Last five league games (most recent first)**\n- Coventry: Chelsea (H) 1-3, 27 Dec; Bournemouth (A) 1-1; Aston Villa (H) 0-6; Man Utd (A) 1-3; Ipswich (H) 2-0.\n- Brentford: Ipswich (A) 0-0, 26 Dec; Newcastle (H) 1-4; Fulham (A) 2-0; Man City (H) 1-1; Arsenal (H) 1-1.\n- Context: Brentford played an hour with 10 men against Newcastle. Their Ipswich draw featured one shot on target.\n\n**Rest:** Coventry kicked off at 14:00 on 27 Dec and Brentford at 15:00 on 26 Dec, so Brentford have about one extra day. Liverpool away is Coventry's next assignment.\n\n**Coventry absences**\n- Caleb Yirenkyi: a fifth booking triggered his ban.\n- Taiwo Awoniyi (ankle tendon): February is his earliest return.\n- Josh Eccles: rehabilitating after ankle surgery.\n- Haji Wright (thigh): only in partial training, per Lampard on 23 Dec. Previews list him as out.\n- Jack Rudoni: a serious doubt. On 27 Dec Lampard cited \"bad bone bruising\" on his shoulder and voiced concern about this match.\n\n**Brentford absences**\n- Listed out before Ipswich: Schuster, Hickey, Collins, Henry and Wilson.\n- Goalkeeper Caoimh\u00edn Kelleher: eligible after his one-game ban.\n\n**Manager comments**\n- Lampard, 27 Dec: he said Coventry \"can definitely handle the goals better\", but drew encouragement from the reaction to an early goal.\n- Andrews, before Ipswich: nobody new was injured.\n\n**Recent meetings:** The 2020-21 Championship season produced two 2-0 home wins, one each. The clubs have no previous Premier League meeting.\n\n## Unconfirmed or conflicting\n\n- **Expected line-ups** (media projections):\n  - Coventry, 3-4-2-1: Rushworth; Amenda, Thomas, Pinnock; Van Ewijk, Torp, Hamer, Mfuni; Sakamoto, Gboho; Thomas-Asante. Another outlet has Ch\u00e9rif up front.\n  - Brentford: Kelleher; Kayode, Ajer, Van den Berg, Lewis-Potter; Sangare, Janelt; Ouattara, Damsgaard, Anthony; Thiago. Another outlet picks Yarmoliuk over Sangare.\n- **Mathias Jensen:** one preview calls him doubtful. I found no club confirmation.\n- **Rudoni:** one preview says he has recovered, which conflicts with Lampard's comments.\n- **Kelleher:** one preview still has him suspended, which conflicts with reports of a one-match ban.\n\n## Not found\n\n- Pre-match press-conference quotes from either manager specifically about this game.\n- Any injury update after the 26 and 27 Dec matches, beyond Rudoni and the unconfirmed Jensen report.\n- Official line-ups, which are not yet published.\n- A reliable all-time head-to-head record, as sources disagree.",
+   "sources": [
+    {
+     "url": "https://www.brentfordfc.com/en/news/match-previews-coventry-city-v-brentford-premier-league-30-12-2026",
+     "title": "Coventry City v Brentford - Match Preview, Kick-off time & More - Brentford FC"
+    },
+    {
+     "url": "https://easyodds.com/coventry-vs-brentford-betting-odds-tips-predictions-preview-30th-december-2026",
+     "title": "Coventry vs Brentford Betting Odds, Tips, Predictions, Preview 30th December 2026"
+    },
+    {
+     "url": "https://www.sportskeeda.com/football/coventry-city-vs-brentford-prediction-betting-tips-december-30th-2026",
+     "title": "Coventry City vs Brentford Prediction and Betting Tips | December 30th 2026"
+    },
+    {
+     "url": "https://www.mightytips.com/football-predictions/coventry-city-vs-brentford-prediction-30-12-2026/",
+     "title": "Coventry City vs Brentford Prediction, Odds & Betting Tips | 30.12.2026 | Premier League"
+    },
+    {
+     "url": "https://www.beinsports.com/en-asia/football/premier-league/articles/lampard-staying-positive-despite-gulf-between-coventry-and-chelsea-2026-12-27",
+     "title": "Lampard staying positive despite gulf between Coventry and Chelsea | beIN SPORTS"
+    },
+    {
+     "url": "https://www.premierleague.com/en/match/2645366/coventry-city-vs-brentford/overview",
+     "title": "Coventry City vs Brentford Match Preview & Report | 2026/2027 | Premier League"
+    },
+    {
+     "url": "https://maineventtimes.com/football/boxing-day/",
+     "title": "Boxing Day results: who won and the scores"
+    },
+    {
+     "url": "https://www.brentfordfc.com/en/news/first-team-ipswich-town-v-brentford-team-news-caoimhin-kelleher-hakon-valdimarsson",
+     "title": "Ipswich Town v Brentford team news: Keith Andrews on H\u00e1kon Valdimarsson and Caoimh\u00edn Kelleher's suspension | Brentford FC"
+    },
+    {
+     "url": "https://www.101greatgoals.com/match-reports/premier-league-results-today-reports-scores-watch-highlights-fulham-vs-brighton-tottenham-vs-bournemouth-everton-vs-sunderland-and-ipswich-vs-brentford/",
+     "title": "Premier League results today: Reports, full scores and watch latest highlights from Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford"
+    },
+    {
+     "url": "https://www.coventrytelegraph.net/sport/football/football-news/coventry-city-chelsea-frank-lampard-35108843",
+     "title": "Frank Lampard issues Jack Rudoni injury update as Coventry City handed Brentford worry | Coventry Live"
+    },
+    {
+     "url": "https://www.coventrytelegraph.net/sport/football/football-news/coventry-city-frank-lampard-injuries-35069564",
+     "title": "Frank Lampard delivers Taiwo Awoniyi and Haji Wright injury updates | Coventry Live"
+    },
+    {
+     "url": "https://www.coventrytelegraph.net/sport/football/football-news/coventry-city-frank-lampard-chelsea-35096567",
+     "title": "Coventry City boss Frank Lampard details Jack Rudoni blow as Haji Wright injury update issued | Coventry Live"
+    },
+    {
+     "url": "https://www.goal.com/en-ca/news/frank-lampard-coventry-city-chelsea-joao-pedro-hat-trick/blt54600edfe6dd9d67",
+     "title": "'The quality levels shone through' - Frank Lampard admits Coventry couldn't handle Chelsea firepower after Joao Pedro hat-trick | Goal.com Canada"
+    },
+    {
+     "url": "https://dave.sport/news/frank-lampard-coventry-chelsea-reaction/",
+     "title": "Frank Lampard\u2019s honest verdict on 3-1 Chelsea defeat"
+    },
+    {
+     "url": "https://www.freetips.com/football/english-premier-league/coventry-vs-brentford-tips-predictions-20261229-0005/",
+     "title": "Coventry vs Brentford Tips & Predictions - BTTS & Over 2.5 Goals in the Premier League on December 30, 2026"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/preview-coventry-city-vs-brentford-183000716.html",
+     "title": "PREVIEW | Coventry City vs Brentford: team news, lineups, predictions (Premier League 30/12) - Yahoo Sports"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html",
+     "title": "Preview: Coventry City vs. Brentford - prediction, team news, lineups - Sports Mole"
+    },
+    {
+     "url": "https://footballwhispers.com/blog/coventry-city-vs-brentford-prediction-30-12-2026/",
+     "title": "Coventry City vs Brentford prediction, preview & betting tips \u2013 30/12/2026"
+    },
+    {
+     "url": "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-brentford-30-12-26-premier-league/",
+     "title": "Coventry City vs Brentford Prediction: Stats & Lineups"
+    }
+   ],
+   "model_id": "anthropic/claude-opus-5.6",
+   "cost_usd": 0.326608
+  },
+  "analyses": [
+   {
+    "persona": "Alex the Analyst",
+    "model_id": "anthropic/claude-opus-5.6",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30COVBRE-COV": 0.22,
+     "KXEPLGAME-26DEC30COVBRE-BRE": 0.53,
+     "KXEPLGAME-26DEC30COVBRE-TIE": 0.25
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Large goal-difference gap after 17 games: Brentford +12, Coventry -19",
+     "Brentford have lost only once in 8 away games, with three straight away clean sheets",
+     "Coventry have conceded 20 in 9 home games but have also won 4 of them",
+     "Brentford have about one extra day of rest and Coventry have several absentees"
+    ],
+    "risks": [
+     "Brentford draw often: 8 of 17 overall and 5 of 8 away",
+     "Brentford's attack was blunt at Ipswich, with one shot on target",
+     "Seventeen games is a small sample and results may overstate the gap",
+     "Line-ups are unconfirmed, with Rudoni and Jensen uncertain"
+    ],
+    "reasoning": "Goal rates shrunk towards league average and adjusted for home advantage suggest roughly 1.1 expected goals for Coventry and 1.8 for Brentford, making the visitors clear but not overwhelming favourites. Brentford's high draw rate supports a tie probability around the league base rate, while Coventry's lack of home draws is probably mostly noise. Rest and absences lean slightly towards Brentford, but I adjust only modestly because no market odds or expected-goals data were supplied.",
+    "error": null,
+    "prompt_tokens": 2531,
+    "completion_tokens": 437,
+    "cost_usd": 0.018864
+   },
+   {
+    "persona": "Jordan the Journalist",
+    "model_id": "openai/gpt-6.3-astra",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30COVBRE-COV": 0.21,
+     "KXEPLGAME-26DEC30COVBRE-BRE": 0.52,
+     "KXEPLGAME-26DEC30COVBRE-TIE": 0.27
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Brentford have a +12 goal difference versus Coventry's -19 after 17 matches.",
+     "Coventry have conceded a league-worst 20 goals at home.",
+     "Brentford have lost only once away and kept three consecutive away clean sheets.",
+     "Coventry face significant absences, while Brentford have an extra day of rest."
+    ],
+    "risks": [
+     "Brentford have drawn five of eight away matches.",
+     "Coventry have won four of nine home matches.",
+     "Brentford managed just one shot on target against Ipswich.",
+     "Final line-ups and several injury statuses remain uncertain."
+    ],
+    "reasoning": "Brentford's superior season-long performance, defensive record and additional recovery time make them clear but not overwhelming favourites. Coventry's defensive vulnerability and personnel shortages outweigh their home advantage. Brentford's tendency to draw away matches and recent attacking inconsistency justify a substantial draw probability.",
+    "error": null,
+    "prompt_tokens": 1329,
+    "completion_tokens": 213,
+    "cost_usd": 0.021804
+   },
+   {
+    "persona": "Casey the Contrarian",
+    "model_id": "google/gemini-4-carbon",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30COVBRE-COV": 0.25,
+     "KXEPLGAME-26DEC30COVBRE-BRE": 0.48,
+     "KXEPLGAME-26DEC30COVBRE-TIE": 0.27
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Brentford hold a 31-goal superiority in league goal difference (+12 vs -19) through 17 matches.",
+     "Coventry have the worst home defensive record in the league alongside key attacking absences including Awoniyi, Wright, and likely Rudoni.",
+     "Brentford benefit from an extra day of festive-period rest and welcoming goalkeeper Caoimhin Kelleher back from suspension.",
+     "Brentford are tough to beat on the road (one loss in eight, three straight clean sheets) but draw frequently (five of eight away games)."
+    ],
+    "risks": [
+     "Brentford managed just one shot on target at Ipswich, suggesting low-margin away performances vulnerable to stalemates or variance.",
+     "Coventry still carry upset potential at home, having won four of their nine fixtures at the CBS Arena.",
+     "Festive squad rotation remain opaque without final pre-match press conferences or confirmed lineups.",
+     "Brentford carry notable defensive absences of their own, including Collins, Hickey, and Henry."
+    ],
+    "reasoning": "Brentford enter as clear favorites given a massive underlying quality gap (+12 vs -19 goal difference), an extra day of rest, and Coventry's depleted attack and league-worst home defense. However, the obvious pro-Brentford view must be tempered by their conservative away profile, which has produced five draws in eight road trips and just one shot on target against struggling Ipswich. Consequently, while Brentford win nearly half the time, the draw probability sits slightly elevated alongside a modest chance of a Coventry home upset.",
+    "error": null,
+    "prompt_tokens": 1715,
+    "completion_tokens": 897,
+    "cost_usd": 0.0248
+   },
+   {
+    "persona": "Goals model",
+    "model_id": "stats/dixon-coles-v1",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30COVBRE-COV": 0.19548209723607446,
+     "KXEPLGAME-26DEC30COVBRE-BRE": 0.57150884177523,
+     "KXEPLGAME-26DEC30COVBRE-TIE": 0.23300906098869553
+    },
+    "confidence": null,
+    "key_factors": [],
+    "risks": [],
+    "reasoning": "Expected goals Coventry 1.12, Brentford 2.02, from results up to 2026-12-27. Knows nothing about injuries, line-ups or rest.",
+    "error": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "cost_usd": 0.0
+   }
+  ],
+  "consensus": {
+   "probabilities": {
+    "KXEPLGAME-26DEC30COVBRE-COV": 0.2188705243090186,
+    "KXEPLGAME-26DEC30COVBRE-BRE": 0.5253772104438075,
+    "KXEPLGAME-26DEC30COVBRE-TIE": 0.25575226524717387
+   },
+   "confidence": 0.6949705274158999,
+   "spread": 0.09150884177523,
+   "summary": "All four make Brentford clear but not overwhelming favourites, with Coventry at 20\u201325% and the draw at 23\u201327%. The largest disagreement is over Brentford's win chance: 57% from the goals model versus 48% from Casey. The model relies only on past results, projecting 2.02 Brentford goals, and ignores injuries, line-ups and rest. Casey acknowledges the quality gap but discounts it for Brentford's conservative away profile, citing five draws in eight road trips and a weak attacking display against Ipswich."
+  },
+  "decisions": [
+   {
+    "ticker": "KXEPLGAME-26DEC30COVBRE-COV",
+    "recommendation": "PASS",
+    "edge": -0.013229475690981402,
+    "expected_value": 0.0,
+    "reason": "Edge -1.3% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30COVBRE-BRE",
+    "recommendation": "PASS",
+    "edge": 0.007222789556192516,
+    "expected_value": 0.0,
+    "reason": "Edge +0.7% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30COVBRE-TIE",
+    "recommendation": "PASS",
+    "edge": 0.0029522652471738794,
+    "expected_value": 0.0,
+    "reason": "Edge +0.3% after fees is below 5%"
+   }
+  ],
+  "orders": [],
+  "results": [],
+  "cost_usd": 0.39838799999999996
+ },
+ {
+  "status": "complete",
+  "error": null,
+  "created_at": "2026-12-29T08:18:03.167266Z",
+  "event": {
+   "event_ticker": "KXEPLGAME-26DEC30CRYBOU",
+   "series_ticker": "KXEPLGAME",
+   "title": "Crystal Palace vs Bournemouth",
+   "category": "Sports",
+   "rules": "If Crystal Palace wins the Crystal Palace vs Bournemouth professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Bournemouth wins the Crystal Palace vs Bournemouth professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Tie is the result of the Crystal Palace vs Bournemouth professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.",
+   "starts_at": "2026-12-30T19:30:00Z",
+   "close_time": "2027-01-01T19:30:00Z",
+   "fee_multiplier": 1.0,
+   "mutually_exclusive": true,
+   "outcomes": [
+    {
+     "ticker": "KXEPLGAME-26DEC30CRYBOU-CRY",
+     "name": "Crystal Palace",
+     "yes_bid": 0.26,
+     "yes_ask": 0.27,
+     "no_ask": 0.74,
+     "volume": 5875.25,
+     "open_interest": 4984.91
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30CRYBOU-BOU",
+     "name": "Bournemouth",
+     "yes_bid": 0.48,
+     "yes_ask": 0.49,
+     "no_ask": 0.52,
+     "volume": 3039.77,
+     "open_interest": 2584.61
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30CRYBOU-TIE",
+     "name": "Tie",
+     "yes_bid": 0.25,
+     "yes_ask": 0.26,
+     "no_ask": 0.75,
+     "volume": 908.08,
+     "open_interest": 895.25
+    }
+   ]
+  },
+  "research": {
+   "summary": "# Crystal Palace vs Bournemouth: Selhurst Park, 30 Dec 2026, 19:30 UTC\n\n**Resolution wording:** as supplied, all three outcomes resolve \"Yes\". This probably merges separate win/draw/win markets, so check which leg applies.\n\n## Confirmed facts\n\n**Table (17 games each)**\n- Palace: 19th, 13 points, with the league's worst defensive record (39 conceded).\n- Bournemouth: 12th, 23 points, goal difference -1.\n\n**Palace form (manager Thomas Frank)**\n- Unbeaten in six in all competitions, four of them league games.\n- 27 Dec: 1-1 v Arsenal. Expected goals (xG) favoured the visitors, 1.49 to 0.44.\n- Before that: a 1-0 win and a 2-2 draw, both against Sunderland.\n- 13 Dec: 2-1 v Manchester United, despite trailing 1.83 to 3.01 on xG.\n- No league clean sheet this season.\n\n**Bournemouth form (manager Marco Rose)**\n- Seven without a win, after 11 straight victories. Five of the seven were defeats.\n- 26 Dec: 0-1 at Tottenham. Bournemouth had the higher xG, 1.24 to 1.10.\n- 13 Dec: 1-4 at Arsenal.\n- 5 Dec: 0-2 v Hull at home.\n- 2 Dec: 0-0 v Brighton.\n- Also in December: a 4-2 Carabao Cup loss to Liverpool.\n\n**Absences: Palace**\n- Jean-Philippe Mateta: Frank hopes his hamstring problem costs only \"some weeks\". He is their top scorer with five.\n- Also listed out: Riad, Chilwell, Ahanor, Timber, Sarr and Doucour\u00e9.\n- Sarr was training by 23 Dec but has no return date.\n\n**Absences: Bournemouth**\n- Left-back Adrien Truffert is banned for one match after five bookings.\n- Juanlu S\u00e1nchez (ankle) and Alex T\u00f3th (thigh) are injured.\n\n**Rest and schedule**\n- Palace last played on 27 Dec and Bournemouth on 26 Dec, giving the visitors one extra day.\n- On 2 Jan, Palace visit Brentford and Bournemouth host Aston Villa.\n- One booking from a ban: Kamada and Khalaili for Palace; Smith, Silva, Christie, Adams and Tavernier for Bournemouth.\n\n**Manager comments**\n- Rose sees the game as a chance to \"turn our momentum\". He also praised Palace's \"good ballers\" and noted their tall defenders (reported 28 Dec).\n\n**Recent meetings**\n- The latest ended 3-0 to Bournemouth, apparently in early May 2026.\n- Palace's last two home games in the fixture were draws.\n- Both managers were appointed after those games, which limits their relevance.\n\n## Expected line-ups (media predictions, not confirmed)\n\n- **Palace:** Henderson; Khalaili, Richards, Disasi, Canvot, Mitchell; Wharton, Kamada; Pino, Osorio; Strand Larsen. Others pick Mingueza at wing-back or Nketiah up front. Strand Larsen had an ankle knock but came off the bench against Arsenal.\n- **Bournemouth:** Petrovic; Smith, Hill, Silva, Soler; Adams, Scott; Rayan, Kluivert, Tavernier; Evanilson.\n- Soler would be making his first Premier League start.\n- Evanilson, joint top scorer with six, was left out of the starting side at Tottenham. Kroupi is the alternative.\n\n## Conflicts and gaps\n\n- Goal.com lists no Bournemouth suspensions and includes Truffert in its XI. Other reports contradict this.\n- Mateta's injury is described as both \"thigh\" and \"hamstring\".\n- Not found: Frank's pre-Bournemouth press conference, any Palace fitness update from him since the Arsenal game, the referee, or a weather forecast.\n- I did not establish the details of Bournemouth's other two December matches.\n- I found no credible transfer or dressing-room rumours affecting selection, but did not search for them specifically.\n- Official line-ups were not yet available.",
+   "sources": [
+    {
+     "url": "https://thefalse9.com/2026/12/crystal-palace-vs-bournemouth-lineups-team-news-truffert-evanilson-30-december.html",
+     "title": "Crystal Palace vs Bournemouth Lineups and Team News: Truffert Ban, Mateta Out"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace",
+     "title": "C Palace 1-1 Arsenal (Dec 27, 2026) Final Score - ESPN"
+    },
+    {
+     "url": "https://easyodds.com/crystal-palace-vs-bournemouth-betting-odds-tips-predictions-preview-30th-december-2026",
+     "title": "Crystal Palace vs Bournemouth Betting Odds, Tips, Predictions, Preview 30th December 2026"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879207/manchester-united-crystal-palace",
+     "title": "C Palace 2-1 Man Utd (Dec 13, 2026) Final Score - ESPN"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html",
+     "title": "Preview: Crystal Palace vs. Bournemouth - prediction, team news, lineups - Sports Mole"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/bournemouth/news/bournemouth-dealt-early-blow-ahead-of-palace-clash-as-key-defender-receives-ban_611847.html",
+     "title": "Bournemouth dealt early blow ahead of Crystal Palace clash as key defender receives one-match suspension - Sports Mole"
+    },
+    {
+     "url": "https://www.freetips.com/football/english-premier-league/crystal-palace-vs-bournemouth-betting-tips-20261229-0006/",
+     "title": "Crystal Palace vs Bournemouth Betting Tips - Home Double Chance in the Premier League on December 30, 2026"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878731/afc-bournemouth-tottenham-hotspur",
+     "title": "Spurs 1-0 Bournemouth (Dec 26, 2026) Final Score - ESPN"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878746/afc-bournemouth-arsenal",
+     "title": "Arsenal 4-1 Bournemouth (Dec 13, 2026) Final Score - ESPN"
+    },
+    {
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879216",
+     "title": "Bournemouth 0-2 Hull (Dec 5, 2026) Game Analysis - ESPN"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879223",
+     "title": "Bournemouth 0-0 Brighton (Dec 2, 2026) Final Score - ESPN"
+    },
+    {
+     "url": "https://www.foxsports.com/soccer/premier-league-crystal-palace-vs-bournemouth-dec-30-2026-game-boxscore-891238",
+     "title": "Crystal Palace vs. Bournemouth - Live Score - December 30, 2026 | FOX Sports"
+    },
+    {
+     "url": "https://www.goal.com/en/news/crystal-palace-jean-philippe-mateta-injury-arsenal-clash/blt23bb6ef764621318",
+     "title": "Huge blow to Crystal Palace's survival hopes! Thomas Frank confirms in-form striker Jean-Philippe Mateta out for 'some weeks' ahead of Arsenal clash | Goal.com"
+    },
+    {
+     "url": "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-bournemouth-30-12-26-premier-league/",
+     "title": "Crystal Palace vs Bournemouth Prediction: Stats & Lineups"
+    },
+    {
+     "url": "https://www.goal.com/en-gb/news/crystal-palace-afc-bournemouth-watch-live-tv/blte9eddf7782856f7b",
+     "title": "Crystal Palace vs Bournemouth: Where to Watch, TV Channel, Live Stream and Kick-off Time | Goal.com UK"
+    },
+    {
+     "url": "https://www.newsminimalist.com/articles/bournemouths-marco-rose-targets-crystal-palace-win-to-end-winless-run-647de97b",
+     "title": "Bournemouth's Marco Rose targets Crystal Palace win to end winless run | News Minimalist"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/preview-crystal-palace-vs-bournemouth-183500090.html",
+     "title": "PREVIEW | Crystal Palace vs Bournemouth: team news, lineups, predictions (Premier League 30/12) - Yahoo Sports"
+    }
+   ],
+   "model_id": "anthropic/claude-opus-5.6",
+   "cost_usd": 0.347572
+  },
+  "analyses": [
+   {
+    "persona": "Alex the Analyst",
+    "model_id": "openai/gpt-6.3-astra",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30CRYBOU-CRY": 0.31,
+     "KXEPLGAME-26DEC30CRYBOU-BOU": 0.44,
+     "KXEPLGAME-26DEC30CRYBOU-TIE": 0.25
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Bournemouth have 10 more points from 17 league games.",
+     "Palace have conceded a league-worst 39 goals.",
+     "Palace are missing top scorer Mateta and several other players.",
+     "Palace's home advantage and Bournemouth's seven-game winless run narrow the strength gap."
+    ],
+    "risks": [
+     "Palace's recent improvement may represent a genuine turnaround.",
+     "Bournemouth's attacking form has deteriorated.",
+     "Starting line-ups and some injury statuses remain uncertain.",
+     "Festive fixture congestion increases rotation and fatigue uncertainty."
+    ],
+    "reasoning": "Starting from typical Premier League home-win, away-win and draw rates, Bournemouth's superior season-long performance and Palace's defensive weakness justify making the visitors favourites. Palace's recent unbeaten run is less persuasive because their expected-goal figures suggest some results flattered them. Home advantage and Bournemouth's poor recent form keep the away-win probability below 50%.",
+    "error": null,
+    "prompt_tokens": 1317,
+    "completion_tokens": 250,
+    "cost_usd": 0.023164
+   },
+   {
+    "persona": "Jordan the Journalist",
+    "model_id": "google/gemini-4-carbon",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30CRYBOU-CRY": 0.36,
+     "KXEPLGAME-26DEC30CRYBOU-BOU": 0.37,
+     "KXEPLGAME-26DEC30CRYBOU-TIE": 0.27
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Bournemouth holds a 10-point lead in the table with far superior season-long defensive metrics than 19th-placed Palace.",
+     "Crystal Palace has home advantage and a six-match unbeaten run under Thomas Frank, though recent league results heavily outperformed underlying xG.",
+     "Palace faces tighter festive turnaround with one fewer rest day and misses top scorer Jean-Philippe Mateta alongside several injured squad players.",
+     "Bournemouth enters on a seven-game winless skid despite competitive underlying xG in their Boxing Day defeat at Tottenham."
+    ],
+    "risks": [
+     "Lack of a post-Arsenal press conference from Thomas Frank leaves unconfirmed injury or rotation surprises for Palace.",
+     "Conflicting media reports over Adrien Truffert's suspension create uncertainty on Bournemouth's left side, potentially forcing a first league start for Soler.",
+     "Festive fixture congestion with matches again on January 2 could prompt unexpected squad rotation from either manager.",
+     "High variance in single-match soccer outcomes, amplified by Palace's league-worst defense failing to keep a clean sheet all season."
+    ],
+    "reasoning": "Bournemouth's superior season-long standing, healthier squad, and extra recovery day slightly outweigh Crystal Palace's Selhurst Park home advantage. While Palace carries momentum from a six-match unbeaten streak, severe xG underperformance against Arsenal and Manchester United alongside top scorer Mateta's absence temper their win probability. Conversely, Bournemouth's seven-match winless slump prevents them from being clear favorites, making a tightly balanced contest and a draw highly plausible.",
+    "error": null,
+    "prompt_tokens": 1720,
+    "completion_tokens": 1104,
+    "cost_usd": 0.02896
+   },
+   {
+    "persona": "Casey the Contrarian",
+    "model_id": "anthropic/claude-opus-5.6",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30CRYBOU-CRY": 0.31,
+     "KXEPLGAME-26DEC30CRYBOU-BOU": 0.42,
+     "KXEPLGAME-26DEC30CRYBOU-TIE": 0.27
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Bournemouth have the stronger season record: 23 points to 13, against the league's worst defence",
+     "Palace are unbeaten in six, but were well behind on xG against Arsenal and Manchester United",
+     "Palace miss top scorer Mateta and probably Sarr, which limits their attack",
+     "Bournemouth are winless in seven and lack suspended left-back Truffert"
+    ],
+    "risks": [
+     "Bournemouth's slump may reflect real decline rather than poor finishing",
+     "Palace's improvement under Frank and home advantage may be underrated",
+     "Soler may have to fill in at left-back on his first league start",
+     "Line-ups are unconfirmed and both sides face festive fatigue"
+    ],
+    "reasoning": "The obvious view is that momentum favours Palace, but their recent results have outrun their xG and they are without their leading scorer. Bournemouth have the better season-long record, had the higher xG at Tottenham and get an extra day of rest, though a seven-game winless run, a makeshift left side and playing away keep their edge modest. No betting odds were supplied, so this estimate rests on form and team news, with a draw close to its usual league rate.",
+    "error": null,
+    "prompt_tokens": 2589,
+    "completion_tokens": 419,
+    "cost_usd": 0.018736
+   },
+   {
+    "persona": "Goals model",
+    "model_id": "stats/dixon-coles-v1",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30CRYBOU-CRY": 0.3121415914256919,
+     "KXEPLGAME-26DEC30CRYBOU-BOU": 0.4223182711918822,
+     "KXEPLGAME-26DEC30CRYBOU-TIE": 0.26554013738242577
+    },
+    "confidence": null,
+    "key_factors": [],
+    "risks": [],
+    "reasoning": "Expected goals Crystal Palace 1.36, Bournemouth 1.61, from results up to 2026-12-27. Knows nothing about injuries, line-ups or rest.",
+    "error": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "cost_usd": 0.0
+   }
+  ],
+  "consensus": {
+   "probabilities": {
+    "KXEPLGAME-26DEC30CRYBOU-CRY": 0.323035397856423,
+    "KXEPLGAME-26DEC30CRYBOU-BOU": 0.41307956779797056,
+    "KXEPLGAME-26DEC30CRYBOU-TIE": 0.26388503434560645
+   },
+   "confidence": 0.7666666666666666,
+   "spread": 0.07,
+   "summary": "All four make Bournemouth favourites, though none above 50%, and put the draw at 25\u201327%. The three analysts agree that Bournemouth's stronger season outweighs Palace's unbeaten run, which expected goals suggest was flattering. The largest disagreement is over Bournemouth's margin: Alex gives them a 13-point lead, Jordan just one. Jordan puts more weight on Selhurst Park and Bournemouth's seven-match winless slump, while Alex stresses season-long quality and Palace's defensive weakness. Casey and the goals model sit closer to Alex."
+  },
+  "decisions": [
+   {
+    "ticker": "KXEPLGAME-26DEC30CRYBOU-CRY",
+    "recommendation": "PASS",
+    "edge": 0.03923539785642297,
+    "expected_value": 0.0,
+    "reason": "Edge +3.9% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30CRYBOU-BOU",
+    "recommendation": "PASS",
+    "edge": 0.049420432202029366,
+    "expected_value": 0.0,
+    "reason": "Edge +4.9% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30CRYBOU-TIE",
+    "recommendation": "PASS",
+    "edge": -0.009614965654393558,
+    "expected_value": 0.0,
+    "reason": "Edge -1.0% after fees is below 5%"
+   }
+  ],
+  "orders": [],
+  "results": [],
+  "cost_usd": 0.425236
+ },
+ {
+  "status": "complete",
+  "error": null,
+  "created_at": "2026-12-29T08:18:03.183213Z",
+  "event": {
+   "event_ticker": "KXEPLGAME-26DEC30FULARS",
+   "series_ticker": "KXEPLGAME",
+   "title": "Fulham vs Arsenal",
+   "category": "Sports",
+   "rules": "If Fulham wins the Fulham vs Arsenal professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Arsenal wins the Fulham vs Arsenal professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Tie is the result of the Fulham vs Arsenal professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.",
+   "starts_at": "2026-12-30T19:30:00Z",
+   "close_time": "2027-01-01T19:30:00Z",
+   "fee_multiplier": 1.0,
+   "mutually_exclusive": true,
+   "outcomes": [
+    {
+     "ticker": "KXEPLGAME-26DEC30FULARS-FUL",
+     "name": "Fulham",
+     "yes_bid": 0.13,
+     "yes_ask": 0.14,
+     "no_ask": 0.87,
+     "volume": 1443.4,
+     "open_interest": 1399.68
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30FULARS-ARS",
+     "name": "Arsenal",
+     "yes_bid": 0.65,
+     "yes_ask": 0.66,
+     "no_ask": 0.35,
+     "volume": 30829.32,
+     "open_interest": 28402.24
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30FULARS-TIE",
+     "name": "Tie",
+     "yes_bid": 0.21,
+     "yes_ask": 0.22,
+     "no_ask": 0.79,
+     "volume": 5515.82,
+     "open_interest": 542.3
+    }
+   ]
+  },
+  "research": {
+   "summary": "# Fulham v Arsenal: briefing as of 29 December 2026, 08:18 UTC\n\n**Resolution note:** as pasted, all three outcomes resolve \"Yes\". I read this as three separate win/draw/win contracts settled at 90 minutes plus stoppage time.\n\n## Confirmed facts\n\n**Standings (17 played)**\n- Arsenal: 1st, W11 D5 L1, goals 29-15, 38 points.\n- Fulham: 18th, W2 D7 L8, goals 15-27, 13 points.\n- Fulham's home league record is W1 D2 L5.\n- Manchester City, four points behind Arsenal, visit Everton on 29 December.\n\n**Fulham form**\n- The last league win was 1-0 over Coventry on 24 October.\n- December results: 2-2 at Everton, 0-2 Brentford (12th), 0-3 at Leeds (19th) and 0-4 Brighton (26th).\n\n**Arsenal form**\n- Last three: 4-1 Bournemouth (13th), 3-2 Manchester United (20th), 1-1 at Crystal Palace (27th).\n- They had a six-game winless run before Bournemouth, including a midweek loss to Real Madrid.\n- Away league games: four draws in a row.\n- Clean sheets: none in nine matches, all competitions.\n\n**Rest and congestion**\n- Fulham have just over four days between kick-offs, Arsenal about three.\n- Arsenal host Ipswich on 2 January.\n\n**Fulham availability**\n- Back from suspension: Antonee Robinson and Shea Charles. One preview still lists them as banned, contradicting reports of the official suspension list.\n- Out: Josh King (about six weeks) and Ryan Sessegnon (about eight), as reported on 11 December.\n- Also out: Oscar Bobb (groin surgery) and goalkeeper Benjamin Lecomte (Achilles, season over).\n- On 24 December, Arbeloa expected Emile Smith Rowe and Hugo Larsson to be available.\n\n**Arsenal availability**\n- Bukayo Saka (thigh) last played on 21 October. On 23 December, Arteta said he had not rejoined team training but was ahead of schedule.\n- Suspensions: none after Palace.\n- Kepa missed Palace for personal reasons.\n\n**Manager comments**\n- Arbeloa after Brighton: \"It was the worst game this season for us\".\n- Arteta on Saka, 23 December: \"We're not going to rush him back.\"\n\n**Recent meetings**\n- Arsenal won the latest 3-0.\n- They have won three of the last four in the league, including 1-0 on their last visit. At Craven Cottage they drew in December 2024 and lost in December 2023.\n\n## Unconfirmed or conflicting\n\n- **Saka:** the FPL app reportedly shows 0% for this match, with a 2 January return. Sports Mole gives him a small chance.\n- **Myles Lewis-Skelly:** some reports cite a back injury, but Arteta called his Palace omission tactical.\n- **Arbeloa's job:** the press describes it as under threat. I found no club statement.\n- **Predicted line-ups (media guesses):**\n  - Fulham: Leno; Tete, Affengruber, Bassey, Robinson; Charles, Berge, Palacios; Iwobi, Muniz, Garc\u00eda. A back three is possible, as used at Leeds.\n  - Arsenal: Raya; Timber, Saliba, Gabriel, Hincapi\u00e9; Rice, Guimar\u00e3es; Madueke, \u00d8degaard, Tzolis; Havertz. Others pick White, Konsa, Calafiori or Eze.\n\n## Not found\n\n- Pre-match press conference comments from either manager about this fixture.\n- Confirmation that Saka has resumed team training.\n- Any new injuries from the 26-27 December matches.\n- Expected-goals figures for either side.\n- Official line-ups, which normally come out shortly before kick-off.\n\n**Source quality:** several details, including the FPL dates and Arsenal's suspension status, come from smaller sites and were not checked against club statements.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+     "title": "2026\u201327 Premier League - Wikipedia"
+    },
+    {
+     "url": "https://www.skysports.com/premier-league-table",
+     "title": "Premier League Table | Sky Sports"
+    },
+    {
+     "url": "https://www.footballwebpages.co.uk/premier-league/league-table",
+     "title": "Premier League | League Table | Football Web Pages"
+    },
+    {
+     "url": "https://thefalse9.com/2026/12/fulham-vs-arsenal-lineups-team-news-saka-robinson-30-december.html",
+     "title": "Fulham vs Arsenal Lineups and Team News: Saka Set to Miss Out, Robinson Back"
+    },
+    {
+     "url": "https://og.com/learn/fulham-vs-arsenal-prediction-dec-30-2026",
+     "title": "Fulham vs Arsenal Prediction, Odds & Lineups (Dec. 30, 2026) - OG.com"
+    },
+    {
+     "url": "https://footypulse.org/leagues/england/premier-league/results",
+     "title": "Premier League Results 2026/27: Every Score by Round"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/preview-fulham-vs-arsenal-team-184000113.html",
+     "title": "PREVIEW | Fulham vs Arsenal: team news, lineups, predictions (Premier League 30/12) - Yahoo Sports"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/mikel-arteta-provides-positive-arsenal-195000036.html",
+     "title": "Mikel Arteta provides positive Arsenal injury update ahead of Bournemouth clash - Yahoo Sports"
+    },
+    {
+     "url": "https://dailycannon.com/2026/12/arteta-arsenal-injuries-bournemouth/",
+     "title": "Injured Arsenal player to return vs Bournemouth"
+    },
+    {
+     "url": "https://arsenalcore.com/fulham-arsenal-preview-team-news-lineups/",
+     "title": "Fulham vs Arsenal preview, team news, tactics and lineups"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html",
+     "title": "Preview: Fulham vs Arsenal - prediction, team news, lineups - Sports Mole"
+    },
+    {
+     "url": "https://dave.sport/news/fulham-injury-news-larsson-robinson-brighton/",
+     "title": "Fulham injury news as Alvaro Arbeloa receives Hugo Larsson boost despite double suspension"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/fulham-dealt-several-injury-blows-104700289.html",
+     "title": "Fulham dealt several injury blows with duo facing longer spells out - Yahoo Sports"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/fulham-star-set-months-injured-172000056.html",
+     "title": "Fulham Star Set For Months Out Injured After Surgery - Yahoo Sports"
+    },
+    {
+     "url": "https://www.newsnow.com/us/Sports/Soccer/Premier+League/Fulham/Injuries+and+Suspensions",
+     "title": "Fulham Injuries & Suspensions news | Breaking News"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html",
+     "title": "Fulham injury news: Alvaro Arbeloa provides Emile Smith Rowe, Hugo Larsson fitness updates ahead of Brighton clash - Sports Mole"
+    },
+    {
+     "url": "https://www.arsenal.com/news/arteta-offers-saka-injury-update-before-christmas-fixtures-ayfxA5V48pYD",
+     "title": "Arteta offers Saka injury update before Christmas fixtures - Arteta-offers-saka-injury-update-before-christmas-fixtures-ayfxA5V48pYD | Arsenal FC Official Website | Arsenal.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/mikel-arteta-issues-bukayo-saka-152707459.html",
+     "title": "Mikel Arteta issues Bukayo Saka update as Arsenal receive injury boost - Yahoo Sports"
+    },
+    {
+     "url": "https://andstiosis.com/article/fulham-vs-arsenal-predicted-lineup-team-news-saka-injury-update-premier-league",
+     "title": "Fulham vs Arsenal Predicted Lineup, Team News & Saka Injury Update | Premier League (2026)"
+    }
+   ],
+   "model_id": "anthropic/claude-opus-5.6",
+   "cost_usd": 0.350932
+  },
+  "analyses": [
+   {
+    "persona": "Alex the Analyst",
+    "model_id": "google/gemini-4-carbon",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30FULARS-FUL": 0.15,
+     "KXEPLGAME-26DEC30FULARS-ARS": 0.61,
+     "KXEPLGAME-26DEC30FULARS-TIE": 0.24
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Large baseline strength gap: Arsenal lead the league (38 points, +14 GD) while Fulham sit 18th (13 points, -12 GD).",
+     "Fulham have poor home performance (W1 D2 L5) and conceded nine goals without scoring across their last three matches.",
+     "High draw propensity: Fulham have drawn 7 of 17 league matches, and Arsenal have drawn four straight away league games.",
+     "Slight rest disadvantage for Arsenal (three days vs four) during congested festive fixtures without Bukayo Saka."
+    ],
+    "risks": [
+     "Unreported injuries or heavy squad rotation from the December 26-27 fixtures prior to official line-up announcements.",
+     "Arsenal's nine-match streak without a clean sheet increases vulnerability to variance in a low-margin game.",
+     "Conflicting reports regarding Fulham's suspended players (Robinson and Charles) could alter defensive stability."
+    ],
+    "reasoning": "Base rates for a Premier League leader visiting an 18th-placed side with a 1.53 per-game goal-difference gap point to an away win probability just above 60%, even accounting for home advantage. Fulham's severe recent scoring drought and poor Craven Cottage record reinforce Arsenal's clear superiority, though Saka's ongoing absence is already priced into Arsenal's recent results. However, Arsenal's four consecutive away draws, nine-game run without a clean sheet, and shorter turnaround justify nudging probability slightly away from an Arsenal rout toward the draw.",
+    "error": null,
+    "prompt_tokens": 1691,
+    "completion_tokens": 766,
+    "cost_usd": 0.022084
+   },
+   {
+    "persona": "Jordan the Journalist",
+    "model_id": "anthropic/claude-opus-5.6",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30FULARS-FUL": 0.145,
+     "KXEPLGAME-26DEC30FULARS-ARS": 0.635,
+     "KXEPLGAME-26DEC30FULARS-TIE": 0.22
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Arsenal are 1st with 38 points and one loss in 17; Fulham are 18th with 13 points",
+     "Fulham have only one home league win in eight and lost their last three by a combined 0-9",
+     "Arsenal have won three of the last four league meetings, including the latest 3-0",
+     "Arsenal have drawn four straight away league games and have no clean sheet in nine matches"
+    ],
+    "risks": [
+     "Arsenal have about a day less rest and host Ipswich on 2 January, so rotation is possible",
+     "Saka is likely absent, which reduces Arsenal's attacking edge",
+     "Fulham regain Robinson and Charles from suspension and may respond to pressure on their manager",
+     "Line-ups are unconfirmed and no expected-goals data was found to test underlying form"
+    ],
+    "reasoning": "The strongest confirmed evidence, the league table and Fulham's recent 0-9 run over three games, makes Arsenal clear favourites. Their four consecutive away draws, leaky recent defence, shorter rest and Saka's probable absence keep the draw a meaningful possibility and stop the estimate going higher. Reports on Arbeloa's job, predicted line-ups and Saka's exact return date are unconfirmed, so I gave them little weight.",
+    "error": null,
+    "prompt_tokens": 2464,
+    "completion_tokens": 453,
+    "cost_usd": 0.018916
+   },
+   {
+    "persona": "Casey the Contrarian",
+    "model_id": "openai/gpt-6.3-astra",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30FULARS-FUL": 0.14,
+     "KXEPLGAME-26DEC30FULARS-ARS": 0.63,
+     "KXEPLGAME-26DEC30FULARS-TIE": 0.23
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Arsenal lead the league with 38 points versus Fulham's 13.",
+     "Fulham have lost three consecutive matches by an aggregate 9-0.",
+     "Fulham have won only one of eight home league matches.",
+     "Arsenal have won three of the last four league meetings."
+    ],
+    "risks": [
+     "Arsenal have drawn four consecutive away league matches.",
+     "Arsenal have failed to keep a clean sheet in nine matches.",
+     "Saka remains unlikely to feature, limiting Arsenal's attacking options.",
+     "Fulham have an extra recovery day and two returning suspended players."
+    ],
+    "reasoning": "Arsenal's substantial underlying quality advantage and Fulham's deteriorating form make the visitors clear favorites. However, Arsenal's recent away draws, defensive vulnerability and shorter recovery period justify keeping their win probability below 70%. Fulham's attacking struggles make a draw more likely than an outright home upset.",
+    "error": null,
+    "prompt_tokens": 1319,
+    "completion_tokens": 244,
+    "cost_usd": 0.022944
+   },
+   {
+    "persona": "Goals model",
+    "model_id": "stats/dixon-coles-v1",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30FULARS-FUL": 0.15279685775013802,
+     "KXEPLGAME-26DEC30FULARS-ARS": 0.5807109550277116,
+     "KXEPLGAME-26DEC30FULARS-TIE": 0.26649218722215035
+    },
+    "confidence": null,
+    "key_factors": [],
+    "risks": [],
+    "reasoning": "Expected goals Fulham 0.73, Arsenal 1.65, from results up to 2026-12-27. Knows nothing about injuries, line-ups or rest.",
+    "error": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "cost_usd": 0.0
+   }
+  ],
+  "consensus": {
+   "probabilities": {
+    "KXEPLGAME-26DEC30FULARS-FUL": 0.1469492144375345,
+    "KXEPLGAME-26DEC30FULARS-ARS": 0.613927738756928,
+    "KXEPLGAME-26DEC30FULARS-TIE": 0.2391230468055376
+   },
+   "confidence": 0.8190365167590388,
+   "spread": 0.05428904497228837,
+   "summary": "All four make Arsenal clear favourites, at 58% to 64%, and put a Fulham win at 14% or 15%, with a draw the likelier alternative. The main disagreement is how to split probability between an Arsenal win and a draw. The goals model is most cautious, giving Arsenal 58% and the draw 27%, based on past results alone. Jordan is most confident, at 64% and 22%, leaning on the league table and Fulham's 0-9 run while still acknowledging Arsenal's away draws."
+  },
+  "decisions": [
+   {
+    "ticker": "KXEPLGAME-26DEC30FULARS-FUL",
+    "recommendation": "PASS",
+    "edge": -0.0015507855624655106,
+    "expected_value": 0.0,
+    "reason": "Edge -0.2% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30FULARS-ARS",
+    "recommendation": "PASS",
+    "edge": 0.020072261243072057,
+    "expected_value": 0.0,
+    "reason": "Edge +2.0% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30FULARS-TIE",
+    "recommendation": "PASS",
+    "edge": 0.007023046805537586,
+    "expected_value": 0.0,
+    "reason": "Edge +0.7% after fees is below 5%"
+   }
+  ],
+  "orders": [],
+  "results": [],
+  "cost_usd": 0.421088
+ },
+ {
+  "status": "complete",
+  "error": null,
+  "created_at": "2026-12-29T08:18:03.185856Z",
+  "event": {
+   "event_ticker": "KXEPLGAME-26DEC30MUNSUN",
+   "series_ticker": "KXEPLGAME",
+   "title": "Manchester United vs Sunderland",
+   "category": "Sports",
+   "rules": "If Manchester United wins the Manchester United vs Sunderland professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Sunderland wins the Manchester United vs Sunderland professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Tie is the result of the Manchester United vs Sunderland professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.",
+   "starts_at": "2026-12-30T19:30:00Z",
+   "close_time": "2027-01-01T19:30:00Z",
+   "fee_multiplier": 1.0,
+   "mutually_exclusive": true,
+   "outcomes": [
+    {
+     "ticker": "KXEPLGAME-26DEC30MUNSUN-MUN",
+     "name": "Manchester United",
+     "yes_bid": 0.61,
+     "yes_ask": 0.62,
+     "no_ask": 0.39,
+     "volume": 15709.91,
+     "open_interest": 14814.14
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30MUNSUN-SUN",
+     "name": "Sunderland",
+     "yes_bid": 0.16,
+     "yes_ask": 0.17,
+     "no_ask": 0.84,
+     "volume": 9380.79,
+     "open_interest": 8920.81
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30MUNSUN-TIE",
+     "name": "Tie",
+     "yes_bid": 0.21,
+     "yes_ask": 0.22,
+     "no_ask": 0.79,
+     "volume": 901.91,
+     "open_interest": 872.11
+    }
+   ]
+  },
+  "research": {
+   "summary": "**Briefing: Manchester United v Sunderland, Old Trafford, 30 Dec 2026, 19:30 UTC**\n\n**Resolution wording:** As written, all three results (home win, away win, draw) resolve \"Yes\". This looks like three separate outcome markets merged, so check which outcome is being forecast.\n\n**Table (after 17 games)**\n- United: 17th, 14 points, one above 18th-placed Fulham. Goals: 23 scored, 35 conceded.\n- Sunderland: 15th, 17 points (W4 D5 L8, goals 16-25).\n\n**Recent results**\n\n*United*\n- 27 Dec: Forest (H) 2-0; Tielemans, Rashford. This was their first league clean sheet this season.\n- 20 Dec: Arsenal (A) 2-3; xG 2.54 to 1.09 in United's favour.\n- 13 Dec: Palace (A) 1-2; xG 3.01 to 1.83 in United's favour.\n- 8 Dec: Leipzig (H, Champions League) 1-1; 5 Dec: Coventry (H) 3-1.\n- Consecutive league wins have eluded them all season.\n\n*Sunderland*\n- 26 Dec: Everton (A) 2-0; Angulo, Sadiki.\n- 20 Dec: Palace (H) 2-2, recovering from 2-0 down.\n- 16 Dec: Palace (A, League Cup) 0-1.\n- 13 Dec: Forest (H) 2-2.\n- 10 Dec: Milan (A, Europa League) 0-3.\n- 6 Dec: Newcastle (A) 1-0, against ten men.\n- They are unbeaten in four league games.\n\n**Rest**\n- United have three days' rest and Sunderland four.\n- United have had no midweek match since 8 Dec. Sunderland had two, on 10 and 16 Dec.\n- Both play again on 2 Jan: United at Brighton, Sunderland at home to Hull.\n\n**Availability: United (reports 27\u201329 Dec)**\n- Out: Ugarte, Yoro, \u0160e\u0161ko, Baleba.\n- Doubtful: Dorgu (requested his substitution against Forest), De Ligt, Mart\u00ednez (fitness test).\n- Cunha missed Forest through illness and a minor injury; reporters expect him back, but I found no club confirmation.\n- Nobody is suspended.\n\n**Availability: Sunderland**\n- Suspended: Angulo (fifth booking).\n- Out: Xhaka, Brobbey, Talbi, Meunier, Browne.\n- Doubtful: Le F\u00e9e, Rigg, Alderete, Mundle. One outlet rules Mundle out.\n- Ballard and Isidor returned to the squad at Everton.\n\n**Line-ups (not confirmed)**\n- One predicted United XI: Lammens; Dalot, Maguire, Shaw, Dorgu; Mainoo, Tielemans; Mbeumo, Fernandes, Mount; Rashford. Cunha could replace Mount.\n- Sunderland's XI at Everton: Roefs; Hume, O'Nien, Reinildo, Mukiele, Danso; Diarra, Sadiki, Ahoka; Angulo, Tutierov. Angulo must be replaced; Isidor, Fofana and Ta Bi are options.\n- Tactical note: Danso's long throws troubled Everton.\n\n**Managers**\n- Pochettino, after the Arsenal defeat, said United would avoid relegation.\n- Le Bris, after Everton, called Meunier's muscle injury a further setback with no known timescale.\n\n**Meetings**\n- 2025-26: United won 2-0 at Old Trafford; the latest meeting finished 0-0.\n- Sunderland's last win at Old Trafford came in May 2014; four league defeats there have followed.\n\n**Rumour**\n- Sunderland have reportedly enquired about Palace's Evann Guessand. This has no bearing on this match.\n\n**Not found**\n- Pre-match press conference quotes from either manager.\n- Official line-ups.\n- Results of the fitness tests.\n\n**Officials:** Stuart Attwell is listed as referee.",
+   "sources": [
+    {
+     "url": "https://savemanutd.com/reports/gw18-sunderland-home-preview",
+     "title": "Man Utd vs Sunderland: Preview, 30 Dec | Save Man Utd"
+    },
+    {
+     "url": "https://thefalse9.com/2026/12/man-utd-vs-sunderland-lineups-team-news-cunha-angulo-30-december.html",
+     "title": "Man Utd vs Sunderland Lineups and Team News: Cunha Nears Return, Angulo Banned"
+    },
+    {
+     "url": "https://news-usa.today/manchester-united-host-sunderland-trafford-wednesday/",
+     "title": "Manchester United Host Sunderland at Old Trafford on Wednesday - News USA Today"
+    },
+    {
+     "url": "https://hoofoot.net/full-matches/premier-league/manchester-united-vs-nottingham-forest-highlights-december-27-2026/",
+     "title": "Manchester United vs Nottingham Forest Highlights - December 27, 2026"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-arsenal",
+     "title": "Arsenal 3-2 Man Utd (Dec 20, 2026) Final Score - ESPN"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879207/manchester-united-crystal-palace",
+     "title": "C Palace 2-1 Man Utd (Dec 13, 2026) Final Score - ESPN"
+    },
+    {
+     "url": "https://www.manutd.com/en/matches/mens-team/fixtures",
+     "title": "Men's Team | Fixtures & Results | Manchester United"
+    },
+    {
+     "url": "https://www.manutd.com/en/news/how-to-watch-and-follow-united-v-sunderland-on-30-dec-2026",
+     "title": "How to watch and follow Man Utd v Sunderland | Manchester United"
+    },
+    {
+     "url": "https://www.safc.com/news/2026/december/20/sunderland-injury-update-after-palace-draw/",
+     "title": "Sunderland Injury Update after Palace Draw - Sunderland AFC"
+    },
+    {
+     "url": "https://bleacherreport.com/game/crystal-palace-vs-sunderland-2026-12-16-19-30",
+     "title": "Sunderland AFC vs. Crystal Palace - December 16, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report"
+    },
+    {
+     "url": "https://thefalse9.com/2026/12/sunderland-news-today-16-december-2026.html",
+     "title": "Sunderland News Today: Forest Draw, Isidor Injury and Palace Cup (16 December)"
+    },
+    {
+     "url": "https://www.sunderlandafc.news/results/",
+     "title": "Sunderland AFC Live Scores & Latest Match Results"
+    },
+    {
+     "url": "https://bleacherreport.com/game/newcastle-united-vs-sunderland-2026-12-5-15-00",
+     "title": "Sunderland AFC vs. Newcastle United - December 06, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report"
+    },
+    {
+     "url": "https://www.winonbetonline.com/sunderland-team-analysis-december-2026/",
+     "title": "Sunderland Team Analysis: 15th in December 2026"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
+     "title": "Man United injury, suspension list and return dates vs. Sunderland: Patrick Dorgu, Benjamin Sesko, Matthijs de Ligt latest - Sports Mole"
+    },
+    {
+     "url": "https://www.aol.co.uk/articles/manchester-united-xi-vs-sunderland-104344000.html",
+     "title": "Manchester United XI vs Sunderland: Confirmed team news, predicted lineup, injury latest for Premier League - AOL"
+    },
+    {
+     "url": "https://www.livescore.com/en/news/football/team/sunderland/daily/sunday-sunderland-daily-news-20261227/",
+     "title": "Sunday 27th Sunderland Daily News - LiveScore Daily News"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+     "title": "Preview: Manchester United vs. Sunderland - prediction, team news, lineups - Sports Mole"
+    },
+    {
+     "url": "https://khelnow.com/football/manchester-united-vs-sunderland-preview-premier-league-202612",
+     "title": "Manchester United vs Sunderland Preview, prediction, injury news & lineups | Premier League 2026-27"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/preview-manchester-united-vs-sunderland-184500777.html",
+     "title": "PREVIEW | Manchester United vs Sunderland: team news, lineups, predictions (Premier League 30/12) - Yahoo Sports"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/man-utd/news/sunderland-suspension-hands-man-utd-early-boost_611841.html",
+     "title": "Man Utd handed early team news boost as suspension for Sunderland clash confirmed - Sports Mole"
+    },
+    {
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879210",
+     "title": "Man Utd 3-1 Coventry (Dec 5, 2026) Game Analysis - ESPN"
+    },
+    {
+     "url": "https://www.archysport.com/2026/12/thomas-meunier-miss-sunderlands-manchester-united-trip-muscle-injury/",
+     "title": "Thomas Meunier to Miss Sunderland's Manchester United Trip with Muscle Injury as Eight Players Remain Out - Archysport"
+    },
+    {
+     "url": "https://www.playmakerstats.com/news/preview-manchester-united-vs-sunderland-team-news-lineups-predictions-premier-league-30-12/1296255",
+     "title": "PREVIEW | Manchester United vs Sunderland: team news, lineups, predictions (Premier League 30/12)"
+    }
+   ],
+   "model_id": "anthropic/claude-opus-5.6",
+   "cost_usd": 0.348692
+  },
+  "analyses": [
+   {
+    "persona": "Alex the Analyst",
+    "model_id": "anthropic/claude-opus-5.6",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30MUNSUN-MUN": 0.6,
+     "KXEPLGAME-26DEC30MUNSUN-SUN": 0.175,
+     "KXEPLGAME-26DEC30MUNSUN-TIE": 0.225
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Home advantage and stronger underlying squad quality for United",
+     "United's recent xG has outperformed results, including away at Arsenal and Palace",
+     "Sunderland miss Xhaka, Brobbey, Talbi and the suspended Angulo",
+     "Sunderland's attack is weak at 16 goals in 17 league games"
+    ],
+    "risks": [
+     "United have conceded 35 in 17 and have one league clean sheet",
+     "Sunderland are unbeaten in four league games and draw often",
+     "United fitness doubts over Cunha, Dorgu, De Ligt and Mart\u00ednez",
+     "No confirmed line-ups or market odds to check against"
+    ],
+    "reasoning": "A typical home side wins about 43-45% of league games, and the table alone would not justify a large uplift because United sit below Sunderland with a worse goal difference. United's recent xG, squad quality and Sunderland's long absentee list support moving the home win to around 60%, though the xG sample covers only a couple of matches. United's poor defensive record and Sunderland's recent resilience keep the draw and away win meaningful, while head-to-head history and the lack of consecutive United wins get little weight.",
+    "error": null,
+    "prompt_tokens": 2505,
+    "completion_tokens": 418,
+    "cost_usd": 0.01838
+   },
+   {
+    "persona": "Jordan the Journalist",
+    "model_id": "openai/gpt-6.3-astra",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30MUNSUN-MUN": 0.54,
+     "KXEPLGAME-26DEC30MUNSUN-SUN": 0.21,
+     "KXEPLGAME-26DEC30MUNSUN-TIE": 0.25
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "United have home advantage and stronger underlying attacking performances.",
+     "United generated 5.55 combined xG against Arsenal and Palace despite losing both matches.",
+     "Sunderland are unbeaten in four league games but face significant absences, including suspended Angulo.",
+     "United have conceded 35 goals in 17 league matches, exposing substantial defensive vulnerability."
+    ],
+    "risks": [
+     "Both teams have several unresolved injury and fitness concerns.",
+     "Sunderland have an extra day of recovery.",
+     "United have not recorded consecutive league victories this season.",
+     "Official starting line-ups remain unconfirmed."
+    ],
+    "reasoning": "Manchester United are moderate favourites because of home advantage, recent chance creation and Sunderland's depleted squad. However, United's poor defensive record and Sunderland's improving league form make an away victory a meaningful possibility. The teams' relatively close league positions and uncertain availability justify keeping the draw probability around 25%.",
+    "error": null,
+    "prompt_tokens": 1319,
+    "completion_tokens": 225,
+    "cost_usd": 0.022184
+   },
+   {
+    "persona": "Casey the Contrarian",
+    "model_id": "google/gemini-4-carbon",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30MUNSUN-MUN": 0.55,
+     "KXEPLGAME-26DEC30MUNSUN-SUN": 0.2,
+     "KXEPLGAME-26DEC30MUNSUN-TIE": 0.25
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "United's underlying attack remains elite despite 17th place, generating over 2.5 xG away at both Arsenal and Crystal Palace before beating Forest 2-0.",
+     "Home advantage at Old Trafford pairs with vastly superior squad depth for a Champions League side likely regressing positively toward its true talent level.",
+     "Sunderland face severe attacking and midfield depletion with scorer Angulo suspended alongside absences to Xhaka, Brobbey, Meunier, and several doubts.",
+     "Sunderland's four-match unbeaten league run and extra recovery day keep them competitive as a low-block threat."
+    ],
+    "risks": [
+     "United have conceded 35 goals in 17 league matches and remain without Ugarte, Baleba, and Yoro, with De Ligt and Martinez also doubtful.",
+     "Makeshift defensive pairings for United could be exposed by set pieces and Danso's long throws.",
+     "Unconfirmed fitness tests and potential festive squad rotation ahead of January 2 fixtures could alter both starting elevens."
+    ],
+    "reasoning": "While the league table frames this as an even relegation battle, Manchester United's Champions League pedigree and dominant recent xG metrics point to severe variance rather than true bottom-three quality. Facing a Sunderland side stripped of key starters like Xhaka, Brobbey, and the suspended Angulo gives United a clear edge at Old Trafford following their 2-0 win over Forest. However, United's depleted defensive spine and Sunderland's recent resilience leave meaningful scope for a draw or set-piece-driven upset.",
+    "error": null,
+    "prompt_tokens": 1746,
+    "completion_tokens": 1222,
+    "cost_usd": 0.031424
+   },
+   {
+    "persona": "Goals model",
+    "model_id": "stats/dixon-coles-v1",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30MUNSUN-MUN": 0.49672012296525536,
+     "KXEPLGAME-26DEC30MUNSUN-SUN": 0.23556490125244908,
+     "KXEPLGAME-26DEC30MUNSUN-TIE": 0.26771497578229553
+    },
+    "confidence": null,
+    "key_factors": [],
+    "risks": [],
+    "reasoning": "Expected goals Manchester United 1.66, Sunderland 1.08, from results up to 2026-12-27. Knows nothing about injuries, line-ups or rest.",
+    "error": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "cost_usd": 0.0
+   }
+  ],
+  "consensus": {
+   "probabilities": {
+    "KXEPLGAME-26DEC30MUNSUN-MUN": 0.5466800307413139,
+    "KXEPLGAME-26DEC30MUNSUN-SUN": 0.20514122531311227,
+    "KXEPLGAME-26DEC30MUNSUN-TIE": 0.24817874394557388
+   },
+   "confidence": 0.6557337432175179,
+   "spread": 0.10327987703474462,
+   "summary": "All four make Manchester United favourites, with the draw second and Sunderland third, and the three analysts all cite United's recent xG and Sunderland's absentees against United's weak defence. The largest gap is over United's win chance: Alex says 60%, the goals model 50%. Alex moves well above a typical home baseline on xG, squad quality and Sunderland's absences, while the model relies only on past results and ignores injuries and line-ups. Jordan and Casey sit between them, giving more weight to United's defensive problems and Sunderland's resilience."
+  },
+  "decisions": [
+   {
+    "ticker": "KXEPLGAME-26DEC30MUNSUN-MUN",
+    "recommendation": "PASS",
+    "edge": 0.046619969258686104,
+    "expected_value": 0.0,
+    "reason": "Edge +4.7% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30MUNSUN-SUN",
+    "recommendation": "PASS",
+    "edge": 0.025241225313112257,
+    "expected_value": 0.0,
+    "reason": "Edge +2.5% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30MUNSUN-TIE",
+    "recommendation": "PASS",
+    "edge": 0.016078743945573876,
+    "expected_value": 0.0,
+    "reason": "Edge +1.6% after fees is below 5%"
+   }
+  ],
+  "orders": [],
+  "results": [],
+  "cost_usd": 0.42709199999999997
+ },
+ {
+  "status": "complete",
+  "error": null,
+  "created_at": "2026-12-29T08:18:48.671407Z",
+  "event": {
+   "event_ticker": "KXEPLGAME-26DEC30NEWNFO",
+   "series_ticker": "KXEPLGAME",
+   "title": "Newcastle vs Nottingham Forest",
+   "category": "Sports",
+   "rules": "If Newcastle wins the Newcastle vs Nottingham Forest professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Nottingham Forest wins the Newcastle vs Nottingham Forest professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Tie is the result of the Newcastle vs Nottingham Forest professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.",
+   "starts_at": "2026-12-30T19:30:00Z",
+   "close_time": "2027-01-01T19:30:00Z",
+   "fee_multiplier": 1.0,
+   "mutually_exclusive": true,
+   "outcomes": [
+    {
+     "ticker": "KXEPLGAME-26DEC30NEWNFO-NEW",
+     "name": "Newcastle",
+     "yes_bid": 0.45,
+     "yes_ask": 0.46,
+     "no_ask": 0.55,
+     "volume": 7089.55,
+     "open_interest": 6848.29
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30NEWNFO-NFO",
+     "name": "Nottingham Forest",
+     "yes_bid": 0.27,
+     "yes_ask": 0.28,
+     "no_ask": 0.73,
+     "volume": 1062.2,
+     "open_interest": 652.51
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30NEWNFO-TIE",
+     "name": "Tie",
+     "yes_bid": 0.27,
+     "yes_ask": 0.28,
+     "no_ask": 0.73,
+     "volume": 384.0,
+     "open_interest": 384.0
+    }
+   ]
+  },
+  "research": {
+   "summary": "# Newcastle v Nottingham Forest: St James' Park, 30 Dec 2026, 19:30 UTC\n\n**Resolution note:** As worded, a home win, away win and draw each resolve \"Yes\". This looks like three separate markets, so check which outcome is being forecast.\n\n## Confirmed facts\n\n**Table (17 games each)**\n- Newcastle: 10th, 25 points. Forest: 13th, 18 points.\n- Goals scored: 26 v 17.\n\n**Newcastle's December (WLWWL)**\n- Man Utd 2-1, Sunderland 0-1, Ipswich 3-0, Brentford 4-1, Man City 1-2 (26 Dec).\n- Home record: two wins and four losses in nine, with three blanks.\n\n**Forest's last six (WDDDWL)**\n- Chelsea 3-2 (27 Nov), Hull 1-1 (2 Dec), Brighton 0-0 (5 Dec), Sunderland 2-2 (13 Dec), Everton 2-1 (20 Dec), then 0-2 at Man Utd (27 Dec).\n- Away record: one win in nine, at Aston Villa on 12 September.\n\n**Rest**\n- Newcastle have about 95 hours between kick-offs and Forest about 75, calculated from 20:00 on 26 Dec and 16:30 on 27 Dec.\n\n**Newcastle absences**\n- Out: Livramento and reserve goalkeeper Jaouen.\n- Doubt: Thiaw. A collision with Joelinton ended his City game after 72 minutes; Jaissle hopes to have him back.\n- Burn: the ankle problem from Brentford did not stop him completing the City match.\n\n**Forest absences**\n- Out: Chris Wood. On 18 Dec, Glasner's estimate was two to three weeks (hamstring).\n- Doubts: Schlager, Mu\u00f1oz and Jair Cunha took knocks at Old Trafford; the FPL site gives each a 75% chance.\n- Savona is listed as injured by FotMob.\n- McAtee and Dom\u00ednguez: training again by 23 Dec.\n\n**Manager comment**\n- Glasner, after Old Trafford: \"We will definitely need fresh legs and fresh minds.\"\n\n**Recent meetings**\n- The most recent finished 1-1.\n- FotMob's head-to-head tally: Newcastle 8 wins, Forest 4, draws 2 (period not stated).\n\n**Referee:** Simon Hooper.\n\n## Conflicting reports\n\n- **Wissa:** One preview calls him suspended. A later one says his ban covered one match and he is back, which fits his having missed the City game.\n- **Dom\u00ednguez:** FotMob still has him unavailable despite his return to training.\n- **Milenkovi\u0107:** A 21 Dec headline mentioned a \"horror knee injury\", but Sports Mole floats him as a possible starter. I could not establish what the headline refers to.\n\n## Media-predicted line-ups (not confirmed)\n\n- **Newcastle (4-2-3-1):** Hornicek; Miley, Thiaw, Burn, Hall; Gonz\u00e1lez, Ramsey; Murphy, Joelinton, Barnes; Fernandez-Pardo. Sch\u00e4r or Botman would cover for Thiaw.\n- **Forest (3-4-2-1):** Sels; Milenkovi\u0107, Diomande, Murillo; Mu\u00f1oz, Sangar\u00e9, Schlager, Netz; Ndoye, Gibbs-White; Delap. Neco Williams and Igor Jesus are suggested as rotation options.\n\n**Players in form**\n- Barnes has eight goals and three assists this season.\n- Delap had four goals in six league games before the Man Utd match.\n\n## Transfer rumour\n\n- Man Utd have been linked with Gibbs-White. The window opens on 1 January, after this match.\n\n## Not found\n\n- Full pre-match press conferences from either manager, or any fitness update from 29 Dec training.\n- Any newly confirmed suspension for this match.\n- Dates and scores for earlier meetings, or the date of the 1-1 draw.\n- Expected-goals data or a weather forecast.\n\nOfficial line-ups are due roughly an hour before kick-off. Thiaw and Forest's three knocks are the main items to recheck.",
+   "sources": [
+    {
+     "url": "https://statz.ai/news/19722025-newcastle-vs-forest-predictions-betting-tips",
+     "title": "Newcastle vs Nottingham Forest Predictions and Betting Tips"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html",
+     "title": "Preview: Newcastle United vs Nottingham Forest - prediction, team news, lineups - Sports Mole"
+    },
+    {
+     "url": "https://premierleaguenewsnow.com/2026/12/29/newcastle-predicted-lineup-nottingham-forest-wissa/",
+     "title": "Newcastle predicted lineup vs Nottingham Forest, Burn fit"
+    },
+    {
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-newcastle-vs-nottingham-forest-30-12-26-premier-league/",
+     "title": "Newcastle vs Nottingham Forest Betting Tips: Prediction & Lineups"
+    },
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50729845/newcastle-united-vs-manchester-city-team-news-injury-updates",
+     "title": "Newcastle United vs Manchester City team news, injury updates - ESPN"
+    },
+    {
+     "url": "https://www.fantasyical.com/premier-league/injuries/nottingham-forest/",
+     "title": "Nottingham Forest Injuries & Team News \u2014 Updated Hourly | Fantasy iCal"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/nottingham-forest-forward-set-spell-143600216.html",
+     "title": "Nottingham Forest forward set for spell out with hamstring injury - Yahoo Sports"
+    },
+    {
+     "url": "https://www.fotmob.com/matches/nottingham-forest-vs-newcastle-united/3gocct",
+     "title": "Newcastle vs Nottm Forest - live score, predicted lineups and H2H stats"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/glasner-reveals-double-nottingham-forest-160500801.html",
+     "title": "Glasner reveals double Nottingham Forest injury boost ahead of Man Utd match - Yahoo Sports"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/preview-newcastle-vs-nottingham-forest-185000506.html",
+     "title": "PREVIEW | Newcastle vs Nottingham Forest: team news, lineups, predictions (Premier League 30/12) - Yahoo Sports"
+    },
+    {
+     "url": "https://www.newcastleunited.com/en/news/match-officials-confirmed-for-magpies-visit-of-nottingham-forest",
+     "title": "Match officials confirmed for Magpies' visit of Notting... | NUFC"
+    },
+    {
+     "url": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Nottingham+Forest/Injuries+and+Suspensions",
+     "title": "Nottm Forest Injuries and Suspensions news | Breaking News"
+    },
+    {
+     "url": "https://dave.sport/news/nottingham-forest-injury-news-man-utd/",
+     "title": "Nottingham Forest injury news \u2013 2 back in training for Man Utd"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+     "title": "2026\u201327 Premier League - Wikipedia"
+    },
+    {
+     "url": "https://m.dongqiudi.com/en/lineups/54483846",
+     "title": "Line-ups Newcastle vs Nottingham Forest: team news and injuries | Premier League"
+    }
+   ],
+   "model_id": "anthropic/claude-opus-5.6",
+   "cost_usd": 0.318456
+  },
+  "analyses": [
+   {
+    "persona": "Alex the Analyst",
+    "model_id": "openai/gpt-6.3-astra",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30NEWNFO-NEW": 0.55,
+     "KXEPLGAME-26DEC30NEWNFO-NFO": 0.2,
+     "KXEPLGAME-26DEC30NEWNFO-TIE": 0.25
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Newcastle have seven more points and nine more goals after 17 matches.",
+     "Forest have won just one of nine away matches.",
+     "Newcastle have approximately 20 additional hours of recovery time.",
+     "Forest are without Chris Wood and have several fitness doubts."
+    ],
+    "risks": [
+     "Newcastle have won only two of nine home matches.",
+     "Forest have lost just once in their last six league games.",
+     "Several starting players have uncertain availability.",
+     "Expected-goals and detailed defensive performance data are unavailable."
+    ],
+    "reasoning": "Starting from typical Premier League home advantage, Newcastle's superior season-long results and scoring output justify making them clear favourites. Forest's poor away record, shorter recovery period and injury concerns provide a modest additional advantage to Newcastle. However, Newcastle's disappointing home record and Forest's recent resilience limit the home-win estimate to 55%, with a substantial 25% probability of a draw.",
+    "error": null,
+    "prompt_tokens": 1329,
+    "completion_tokens": 249,
+    "cost_usd": 0.023244
+   },
+   {
+    "persona": "Jordan the Journalist",
+    "model_id": "google/gemini-4-carbon",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30NEWNFO-NEW": 0.54,
+     "KXEPLGAME-26DEC30NEWNFO-NFO": 0.2,
+     "KXEPLGAME-26DEC30NEWNFO-TIE": 0.26
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Newcastle hold a seven-point table lead, superior goalscoring output (26 vs 17), and home advantage.",
+     "Newcastle benefit from roughly 20 extra hours of festive rest, while Forest manager Oliver Glasner signaled a need to rotate.",
+     "Forest have won just one of nine away league matches this season and remain without striker Chris Wood.",
+     "Newcastle's inconsistent home record (two wins in nine) and Forest's recent draw habit temper the home side's edge."
+    ],
+    "risks": [
+     "Late fitness updates on Malick Thiaw and three Forest starters carrying knocks from Dec 27 remain unconfirmed.",
+     "Conflicting reports surround the availability of Nikola Milenkovic and Yoane Wissa.",
+     "Heavy festive squad rotation could disrupt expected tactical setups and increase match variance.",
+     "Single-game soccer outcomes carry inherent randomness regardless of form and rest advantages."
+    ],
+    "reasoning": "Confirmed league standings, goal production, and a 95-hour versus 75-hour rest advantage strongly favor Newcastle at St James' Park, especially given Nottingham Forest's lone away win in nine attempts and multiple fitness doubts. However, Newcastle's underwhelming home record of two wins in nine games prevents pricing them as overwhelming favorites. Weighting recent December form alongside Forest's tendency to grind out draws points to a 54% probability of a home win, 26% for a tie, and 20% for an away upset.",
+    "error": null,
+    "prompt_tokens": 1713,
+    "completion_tokens": 713,
+    "cost_usd": 0.021112
+   },
+   {
+    "persona": "Casey the Contrarian",
+    "model_id": "anthropic/claude-opus-5.6",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30NEWNFO-NEW": 0.51,
+     "KXEPLGAME-26DEC30NEWNFO-NFO": 0.235,
+     "KXEPLGAME-26DEC30NEWNFO-TIE": 0.255
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Newcastle lead by seven points and have scored 26 goals to Forest's 17",
+     "Forest have one away win in nine league games",
+     "Newcastle have about 20 more hours of recovery, and Glasner has flagged fatigue",
+     "Forest drew three of their last six, which supports a meaningful draw chance"
+    ],
+    "risks": [
+     "Newcastle's home record is weak: two wins, four losses and three blanks in nine",
+     "Thiaw may miss out, weakening the home defence",
+     "Forest have lost only once in six and carry a threat through Delap and Gibbs-White",
+     "Line-ups are unconfirmed and holiday rotation could shift the balance"
+    ],
+    "reasoning": "Newcastle deserve to be favourites given their stronger attack, recent 3-0 and 4-1 wins, extra rest and Forest's poor away record. The obvious home-advantage view is tempered by Newcastle winning only two of nine at St James' Park and by Forest's recent resilience, so I keep the home win close to even. No bookmaker odds or expected-goals data were available to check this estimate, and team news on Thiaw and Forest's three knocks could move it modestly.",
+    "error": null,
+    "prompt_tokens": 2548,
+    "completion_tokens": 425,
+    "cost_usd": 0.018692
+   },
+   {
+    "persona": "Goals model",
+    "model_id": "stats/dixon-coles-v1",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30NEWNFO-NEW": 0.4757616869128974,
+     "KXEPLGAME-26DEC30NEWNFO-NFO": 0.24875674539529966,
+     "KXEPLGAME-26DEC30NEWNFO-TIE": 0.27548156769180315
+    },
+    "confidence": null,
+    "key_factors": [],
+    "risks": [],
+    "reasoning": "Expected goals Newcastle 1.58, Nottingham Forest 1.09, from results up to 2026-12-27. Knows nothing about injuries, line-ups or rest.",
+    "error": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "cost_usd": 0.0
+   }
+  ],
+  "consensus": {
+   "probabilities": {
+    "KXEPLGAME-26DEC30NEWNFO-NEW": 0.5189404217282244,
+    "KXEPLGAME-26DEC30NEWNFO-NFO": 0.22093918634882492,
+    "KXEPLGAME-26DEC30NEWNFO-TIE": 0.2601203919229508
+   },
+   "confidence": 0.7525389563763245,
+   "spread": 0.07423831308710266,
+   "summary": "(No summary: OpenRouter HTTP 402: {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fi"
+  },
+  "decisions": [
+   {
+    "ticker": "KXEPLGAME-26DEC30NEWNFO-NEW",
+    "recommendation": "PASS",
+    "edge": 0.04154042172822439,
+    "expected_value": 0.0,
+    "reason": "Edge +4.2% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30NEWNFO-NFO",
+    "recommendation": "PASS",
+    "edge": 0.035260813651175095,
+    "expected_value": 0.0,
+    "reason": "Edge +3.5% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30NEWNFO-TIE",
+    "recommendation": "PASS",
+    "edge": -0.00392039192295076,
+    "expected_value": 0.0,
+    "reason": "Edge -0.4% after fees is below 5%"
+   }
+  ],
+  "orders": [],
+  "results": [],
+  "cost_usd": 0.381504
+ },
+ {
+  "status": "complete",
+  "error": null,
+  "created_at": "2026-12-29T08:18:53.102796Z",
+  "event": {
+   "event_ticker": "KXEPLGAME-26DEC30AVLLFC",
+   "series_ticker": "KXEPLGAME",
+   "title": "Aston Villa vs Liverpool",
+   "category": "Sports",
+   "rules": "If Aston Villa wins the Aston Villa vs Liverpool professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Liverpool wins the Aston Villa vs Liverpool professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Tie is the result of the Aston Villa vs Liverpool professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.",
+   "starts_at": "2026-12-30T20:15:00Z",
+   "close_time": "2027-01-01T20:15:00Z",
+   "fee_multiplier": 1.0,
+   "mutually_exclusive": true,
+   "outcomes": [
+    {
+     "ticker": "KXEPLGAME-26DEC30AVLLFC-AVL",
+     "name": "Aston Villa",
+     "yes_bid": 0.37,
+     "yes_ask": 0.38,
+     "no_ask": 0.63,
+     "volume": 52274.81,
+     "open_interest": 51004.81
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30AVLLFC-LFC",
+     "name": "Liverpool",
+     "yes_bid": 0.37,
+     "yes_ask": 0.38,
+     "no_ask": 0.63,
+     "volume": 13281.5,
+     "open_interest": 12145.87
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30AVLLFC-TIE",
+     "name": "Tie",
+     "yes_bid": 0.24,
+     "yes_ask": 0.25,
+     "no_ask": 0.76,
+     "volume": 3290.35,
+     "open_interest": 2615.7
+    }
+   ]
+  },
+  "research": {
+   "summary": "# Aston Villa vs Liverpool: briefing as of 29 Dec 2026, 08:18 UTC\n\n**Fixture:** Premier League, Villa Park, 30 Dec, 20:15 GMT. Andy Madley referees.\n\n## Standings and form\n- After 17 games each, Villa's record reads W7 D7 L3 (28 pts, +8) and Liverpool's W8 D6 L3 (30 pts, +7).\n- **Villa, December league results:** 2-1 Everton (2nd), 3-3 Crystal Palace (5th), 6-0 Coventry (13th), 2-0 at Chelsea (21st), 2-0 Leeds (26th).\n- Villa's last league defeat dates from 12 Sept, 13 games ago.\n- **Liverpool, December league results:** beat Sunderland (midweek, score not found), 0-3 at Chelsea (5th), 1-1 with Everton (date not found), 2-1 Tottenham (weekend of 19-20th), 1-1 at Hull (26th).\n- Liverpool's last three away league trips have brought no win.\n- At Hull, Opta logged Liverpool at 1.93 xG before the break and 0.7 after it.\n\n## Availability: confirmed or consistently reported\n**Villa**\n- Out: Gomes (ban), Goretzka (hamstring) and Onana (ACL).\n- Doubts: Lindel\u00f6f (thigh) and Alysson, whose absence against Leeds was for personal reasons. Alysson scored both goals at Chelsea.\n\n**Liverpool**\n- Out: Kerkez (ban), Gravenberch, Bradley, Endo and Ekitike. One preview lists Gravenberch only as a doubt.\n- Van Dijk (knee) has missed five straight matches. Most reports expect him to be absent, but I found no official ruling-out.\n- Araujo is available after suspension. One preview lists him as banned, which conflicts with several other reports.\n- Barcola and Gakpo missed the Hull game. Iraola put this down to one illness and one injury without saying who had which.\n\n## Unconfirmed\n- Dutch reporter Joost Blaauwhof played down fears of a long Gakpo layoff on 28 Dec, but did not say he would play.\n\n## Expected line-ups (media predictions)\n- **Villa:** Suzuki; Cash, Harwood-Bellis, Mings or Torres, Maatsen or Ruggeri; Kamara, Barkley; McGinn, Buend\u00eda, Manzambi; Jackson.\n- **Liverpool:** Alisson; Frimpong or Gomez, Araujo, Jacquet, Tsimikas; Mac Allister, Szoboszlai or Nyoni; Ngumoha or Mu\u00f1oz, Wirtz, Barcola if fit; Isak.\n\n## Rest and congestion\n- Both played on 26 Dec: Villa at home at 12:30, Liverpool away at 17:30. Villa therefore have about five more hours of recovery and no travel.\n- Before that, Villa played on 21 Dec, a day or two after Liverpool's Tottenham match.\n- Liverpool next play Coventry on 2 Jan. I did not find Villa's next fixture.\n\n## Manager comments\n- **Iraola (26 Dec), on Van Dijk:** \"We are giving more time to the knee.\"\n- **Emery (21 Dec), on home form:** \"at home we're not feeling strong, comfortable or confident like usually.\" Villa have since beaten Leeds at home.\n\n## Recent meetings\n- Villa have not kept Liverpool scoreless in any of their past 17 league meetings.\n- Emery's record against Iraola stands at five wins and three draws from eight, all before Iraola joined Liverpool.\n\n## Not found\n- Scores and dates of the latest head-to-heads\n- Pre-match press conferences for this game from either manager\n- Training updates from 29 Dec\n- Official line-ups, which normally come shortly before kick-off\n\n**Resolution note:** The text lists Villa win, Liverpool win and tie as separate outcomes, all judged on 90 minutes plus stoppage time.",
+   "sources": [
+    {
+     "url": "https://premierleaguenewsnow.com/2026/12/29/aston-villa-liverpool-preview-team-news-lineups/",
+     "title": "Aston Villa vs Liverpool preview, team news and lineups"
+    },
+    {
+     "url": "https://www.squawka.com/us/news/premier-league/match-preview-aston-villa-vs-liverpool-30-12-26-premier-league/",
+     "title": "Aston Villa vs Liverpool Prediction: Stats & Lineups"
+    },
+    {
+     "url": "https://www.espn.com/soccer/report/_/gameId/401878737",
+     "title": "Aston Villa 2-0 Leeds (Dec 26, 2026) Game Analysis - ESPN"
+    },
+    {
+     "url": "https://www.whoscored.com/matches/1983653/preview/england-premier-league-2026-2027-aston-villa-liverpool",
+     "title": "Aston Villa-Liverpool - Premier League 2026/2027 Statistical Preview"
+    },
+    {
+     "url": "https://theanalyst.com/articles/hull-city-vs-liverpool-stats-premier-league-boxing-day-2026",
+     "title": "Hull City 1-1 Liverpool Stats: Egan Equaliser Keeps Tigers Unbeaten at Home | Opta Analyst"
+    },
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50899447/liverpool-vs-aston-villa-team-news-injury-updates",
+     "title": "Liverpool team news, injury updates vs. Aston Villa - ESPN"
+    },
+    {
+     "url": "https://www.liverpool.com/liverpool-fc-news/features/virgil-van-dijk-among-13-35110172",
+     "title": "Virgil van Dijk among 13 players at risk of missing Aston Villa vs Liverpool | Liverpool.com"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-gakpo-barcola-latest-liverpool-injury-suspension-list-vs-villa_611934.html",
+     "title": "Liverpool injury, suspension list and return dates vs. Aston Villa: Virgil van Dijk, Cody Gakpo, Bradley Barcola latest - Sports Mole"
+    },
+    {
+     "url": "https://www.newsy-today.com/dutch-journalist-gakpo-injury-serious-villa-visit/",
+     "title": "Dutch Journalist Says Gakpo Injury Not Serious Before Villa Visit - Newsy Today"
+    },
+    {
+     "url": "https://www.thesportsbank.net/football/liverpool/kerkez-barcola-gakpo-van-dijk/",
+     "title": "Liverpool Team News at Aston Villa: Kerkez, Barcola, Gakpo, Van Dijk"
+    },
+    {
+     "url": "https://www.premierleague.com/en/news/4803229/this-is-my-christmas-day-says-emery",
+     "title": "'This is my Christmas Day,' says Emery"
+    }
+   ],
+   "model_id": "anthropic/claude-opus-5.6",
+   "cost_usd": 0.317128
+  },
+  "analyses": [
+   {
+    "persona": "Alex the Analyst",
+    "model_id": "google/gemini-4-carbon",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30AVLLFC-AVL": 0.39,
+     "KXEPLGAME-26DEC30AVLLFC-LFC": 0.34,
+     "KXEPLGAME-26DEC30AVLLFC-TIE": 0.27
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Near-identical season performance through 17 matches (+8 goal difference for Villa vs +7 for Liverpool).",
+     "Standard Premier League home-field advantage at Villa Park, slightly reinforced by no travel since Boxing Day.",
+     "Significant Liverpool absences including Kerkez, midfield depth, and likely Van Dijk, offsetting their higher baseline squad talent.",
+     "High season-to-date draw rates for both clubs (38% combined) alongside evenly matched team strengths."
+    ],
+    "risks": [
+     "Uncertain fitness of Liverpool wingers Barcola and Gakpo as well as Villa's Alysson ahead of pre-match press conferences.",
+     "Liverpool's elite attacking core (Isak, Wirtz) gives them a higher ceiling despite defensive and midfield injuries.",
+     "Villa's midfield depth is tested with Onana, Goretzka, and Gomes all ruled out.",
+     "Inherent high variance of single-match soccer outcomes."
+    ],
+    "reasoning": "Through 17 league matches, Aston Villa (+8 goal difference, 28 points) and Liverpool (+7 goal difference, 30 points) have demonstrated nearly identical underlying performance. While Liverpool possess superior baseline attacking talent, key defensive and midfield absences\u2014most notably Van Dijk's likely continued layoff\u2014neutralize their squad edge and leave Villa as slight favorites with standard home-field advantage. Given how closely matched the sides are, the draw probability sits slightly above the Premier League average at 27%.",
+    "error": null,
+    "prompt_tokens": 1683,
+    "completion_tokens": 996,
+    "cost_usd": 0.026652
+   },
+   {
+    "persona": "Jordan the Journalist",
+    "model_id": "anthropic/claude-opus-5.6",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30AVLLFC-AVL": 0.415,
+     "KXEPLGAME-26DEC30AVLLFC-LFC": 0.315,
+     "KXEPLGAME-26DEC30AVLLFC-TIE": 0.27
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Villa are unbeaten in 13 league games and won four of five in December",
+     "Liverpool are winless in their last three away league trips",
+     "Liverpool lack Kerkez and several others, with Van Dijk expected to miss out",
+     "Villa have home advantage and about five more hours of recovery"
+    ],
+    "risks": [
+     "Villa are missing Gomes, Goretzka and Onana, thinning their midfield",
+     "Liverpool's attacking quality and 1.93 first-half xG at Hull suggest results may understate their level",
+     "Fitness of Van Dijk, Barcola, Gakpo and Alysson is unresolved",
+     "No betting odds, official line-ups or pre-match press conferences were available"
+    ],
+    "reasoning": "The firmest evidence, the league table and recent results, shows two closely matched sides, with Villa in better form and Liverpool struggling away from home. Home advantage, slightly longer rest and Liverpool's defensive absences make Villa modest favourites, though their own midfield losses and Liverpool's stronger attacking talent limit that edge. Both teams draw often (13 draws in 34 combined league games), so a tie deserves a slightly above-average share, while conflicting injury reports keep confidence at medium.",
+    "error": null,
+    "prompt_tokens": 2494,
+    "completion_tokens": 444,
+    "cost_usd": 0.018856
+   },
+   {
+    "persona": "Casey the Contrarian",
+    "model_id": "openai/gpt-6.3-astra",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30AVLLFC-AVL": 0.4,
+     "KXEPLGAME-26DEC30AVLLFC-LFC": 0.34,
+     "KXEPLGAME-26DEC30AVLLFC-TIE": 0.26
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Villa are unbeaten in 13 league matches and have home advantage.",
+     "Liverpool have significant defensive absences, with Van Dijk likely unavailable.",
+     "Liverpool are winless in three consecutive away league games.",
+     "Season-long records and goal differences suggest closely matched teams."
+    ],
+    "risks": [
+     "Late fitness updates could materially strengthen Liverpool's lineup.",
+     "Villa's midfield absences reduce their depth and defensive protection.",
+     "Liverpool generated 2.63 xG at Hull despite drawing 1-1.",
+     "Emery has expressed concerns about Villa's home performances."
+    ],
+    "reasoning": "Villa deserve a modest advantage given their sustained form, home advantage and Liverpool's defensive availability problems. However, Liverpool's underlying attacking threat and comparable season-long performance make them more dangerous than their recent away results suggest. The relatively even matchup and both teams' frequent draws support a 26% probability of a tie.",
+    "error": null,
+    "prompt_tokens": 1299,
+    "completion_tokens": 231,
+    "cost_usd": 0.022224
+   },
+   {
+    "persona": "Goals model",
+    "model_id": "stats/dixon-coles-v1",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30AVLLFC-AVL": 0.41799197915726877,
+     "KXEPLGAME-26DEC30AVLLFC-LFC": 0.31720423491626054,
+     "KXEPLGAME-26DEC30AVLLFC-TIE": 0.26480378592647075
+    },
+    "confidence": null,
+    "key_factors": [],
+    "risks": [],
+    "reasoning": "Expected goals Aston Villa 1.61, Liverpool 1.38, from results up to 2026-12-27. Knows nothing about injuries, line-ups or rest.",
+    "error": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "cost_usd": 0.0
+   }
+  ],
+  "consensus": {
+   "probabilities": {
+    "KXEPLGAME-26DEC30AVLLFC-AVL": 0.4057479947893172,
+    "KXEPLGAME-26DEC30AVLLFC-LFC": 0.32805105872906515,
+    "KXEPLGAME-26DEC30AVLLFC-TIE": 0.2662009464816177
+   },
+   "confidence": 0.9066934028091042,
+   "spread": 0.027991979157268754,
+   "summary": "(No summary: OpenRouter HTTP 402: {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fi"
+  },
+  "decisions": [
+   {
+    "ticker": "KXEPLGAME-26DEC30AVLLFC-AVL",
+    "recommendation": "PASS",
+    "edge": 0.009247994789317218,
+    "expected_value": 0.0,
+    "reason": "Edge +0.9% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30AVLLFC-LFC",
+    "recommendation": "PASS",
+    "edge": 0.025548941270934846,
+    "expected_value": 0.0,
+    "reason": "Edge +2.6% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30AVLLFC-TIE",
+    "recommendation": "PASS",
+    "edge": 0.003000946481617684,
+    "expected_value": 0.0,
+    "reason": "Edge +0.3% after fees is below 5%"
+   }
+  ],
+  "orders": [],
+  "results": [],
+  "cost_usd": 0.38486000000000004
+ },
+ {
+  "status": "complete",
+  "error": null,
+  "created_at": "2026-12-29T08:18:57.104871Z",
+  "event": {
+   "event_ticker": "KXEPLGAME-26DEC30IPSCFC",
+   "series_ticker": "KXEPLGAME",
+   "title": "Ipswich Town vs Chelsea",
+   "category": "Sports",
+   "rules": "If Ipswich Town wins the Ipswich Town vs Chelsea professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Chelsea wins the Ipswich Town vs Chelsea professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.\nIf Tie is the result of the Ipswich Town vs Chelsea professional EPL soccer game originally scheduled for Dec 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes.",
+   "starts_at": "2026-12-30T20:15:00Z",
+   "close_time": "2027-01-01T20:15:00Z",
+   "fee_multiplier": 1.0,
+   "mutually_exclusive": true,
+   "outcomes": [
+    {
+     "ticker": "KXEPLGAME-26DEC30IPSCFC-IPS",
+     "name": "Ipswich Town",
+     "yes_bid": 0.18,
+     "yes_ask": 0.19,
+     "no_ask": 0.82,
+     "volume": 603.79,
+     "open_interest": 575.8
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30IPSCFC-CFC",
+     "name": "Chelsea",
+     "yes_bid": 0.59,
+     "yes_ask": 0.6,
+     "no_ask": 0.41,
+     "volume": 12308.95,
+     "open_interest": 11872.6
+    },
+    {
+     "ticker": "KXEPLGAME-26DEC30IPSCFC-TIE",
+     "name": "Tie",
+     "yes_bid": 0.21,
+     "yes_ask": 0.22,
+     "no_ask": 0.79,
+     "volume": 587.68,
+     "open_interest": 352.6
+    }
+   ]
+  },
+  "research": {
+   "summary": "# Ipswich Town vs Chelsea: briefing (as of 29 Dec 2026)\n\n**Resolution note:** As supplied, all three outcomes (Ipswich, Chelsea, tie) resolve \"Yes\". These look like three separate contracts, so check which one you are forecasting.\n\n## Standings\n- After 17 games, the gap is 13 points: Ipswich have 13 (W3 D4 L10, GD -17) and Chelsea 26 (W8 D2 L7, GD +3).\n- That puts the hosts 20th and the visitors 8th.\n\n## Recent form\n**Ipswich**\n- Their last league victory came on 10 October.\n- December results found: 1-2 at Leeds, 0-3 v Newcastle (12th), 0-4 at Brighton (20th), 0-0 v Brentford (26th).\n- Florentino's strike at Leeds is their sole goal in five December league matches.\n- Against Brentford, xG favoured Ipswich, 1.37 to 0.99.\n- Home league record: W2 D3 L3.\n\n**Chelsea**\n- December results: 2-1 v Crystal Palace (2nd), 3-0 v Liverpool (5th), 3-3 at Manchester City (12th), 0-2 v Aston Villa (21st), 3-1 at Coventry (27th).\n- Only one of eight away league games has brought a clean sheet.\n- Sources disagree on away wins: four or three.\n\n## Managers\n- **Ipswich:** Gary O'Neil lost his job on 20 December, and caretaker Sone Aluko takes his second match.\n- **Reported, not confirmed:** Carlos Corber\u00e1n is the target of advanced negotiations, following failed talks with Anthony Barry. I found no announcement.\n\n## Team news\n**Chelsea**\n- Out: James (knee), Hato (back), Anselmino (thigh), Emegha (hamstring).\n- Jo\u00e3o Pedro is a doubt. He scored three at Coventry before going off on 66 minutes. Alonso said afterwards: \"It's still too early to tell.\"\n- **Reported by The Sun:** a Monday scan ruled out serious damage, with rest advised and his availability unresolved.\n- Chelsea took 16 points from his seven league starts, against 10 from the other ten games.\n- Colwill's one-match ban is over; some previews still list him as suspended.\n- Palestra's fitness is unclear after he missed the Coventry squad.\n- Alonso described Caicedo's withdrawal on Sunday as workload management.\n\n**Ipswich**\n- Palacios and Furlong are flagged out, although Aluko called Palacios \"very close\" on 24 December.\n- Emersonn is listed as doubtful with a knee knock.\n\n## Predicted line-ups (media projections)\n- **Ipswich (4-2-3-1):** Walton; Ouattara, Diop, O'Shea, Davis; Luki\u0107, Matusiwa; Fatawu, Florentino, Clarke; Flemming.\n- **Chelsea (4-2-3-1):** Martinez; Gusto, Acheampong, Colwill, Chavarria; Caicedo, Lavia; Neto, Palmer, Rogers; Welbeck. Outlets differ on Jo\u00e3o Pedro or Welbeck, and Lavia or Henderson.\n\n## Rest and schedule\n- Ipswich have four days between matches and Chelsea three.\n- Next up: Ipswich visit Arsenal on 2 January, and Chelsea host Newcastle on 3 January.\n- One more yellow card would suspend Pedro Neto.\n\n## Recent meetings\n- 13 April 2025: Chelsea 2-2 Ipswich. 30 December 2024: Ipswich 2-0 Chelsea.\n- Both squads and managers have changed substantially since.\n\n## Not found\n- Any Alonso or Aluko pre-match comments about this fixture. Reports conflict on Alonso: one expected him to speak on Tuesday afternoon, while another says no new press conference is coming.\n- Aluko's explanation for Emersonn's Boxing Day absence.\n- The result of Ipswich's other December league match.\n- The match referee or a weather forecast.\n- Official line-ups, which are not yet published.",
+   "sources": [
+    {
+     "url": "https://www.squawka.com/us/news/premier-league/match-preview-ipswich-town-vs-chelsea-30-12-26-premier-league/",
+     "title": "Ipswich Town vs Chelsea Prediction: Stats & Lineups"
+    },
+    {
+     "url": "https://www.playmakerstats.com/news/preview-ipswich-town-vs-chelsea-team-news-lineups-predictions-premier-league-30-12/1296309",
+     "title": "PREVIEW | Ipswich Town vs Chelsea: team news, lineups, predictions (Premier League 30/12)"
+    },
+    {
+     "url": "https://premierleaguenewsnow.com/2026/12/29/chelsea-predicted-lineup-ipswich-town/",
+     "title": "Chelsea predicted lineup vs Ipswich Town, Welbeck starts"
+    },
+    {
+     "url": "https://www.espn.com/soccer/report/_/gameId/401878744",
+     "title": "Ipswich 0-3 Newcastle (Dec 12, 2026) Game Analysis - ESPN"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401878744/newcastle-united-ipswich-town",
+     "title": "Ipswich 0-3 Newcastle (Dec 12, 2026) Final Score - ESPN"
+    },
+    {
+     "url": "https://www.itfc.co.uk/news/2026/december/20/brighton-v-ipswich-town-match-report",
+     "title": "Ipswich Town FC Football Club"
+    },
+    {
+     "url": "https://www.brentfordfc.com/en/matches/mens/ipswich-town-v-brentford-premier-league-20261226?tab=live",
+     "title": "Ipswich Town v Brentford - 26 December 2026 - Brentford FC"
+    },
+    {
+     "url": "https://www.soccernews.com/prediction-ipswich-vs-chelsea/410813/",
+     "title": "Prediction: Ipswich vs Chelsea - SoccerNews"
+    },
+    {
+     "url": "https://www.espn.com/soccer/match/_/gameId/401879196/brentford-ipswich-town",
+     "title": "Ipswich 0-0 Brentford (Dec 26, 2026) Final Score - ESPN"
+    },
+    {
+     "url": "https://www.mightytips.com/football-predictions/ipswich-town-vs-chelsea-prediction-30-12-2026/",
+     "title": "Ipswich Town vs Chelsea Prediction, Odds & Betting Tips | 30.12.2026 | Premier League"
+    },
+    {
+     "url": "https://www.chelseafc.com/en/match/chelsea-vs-crystal-palace-english-premier-league-2026-12-02",
+     "title": "Chelsea v Crystal Palace | Match | Official Site | Chelsea Football Club"
+    },
+    {
+     "url": "https://www.espn.com/soccer/report/_/gameId/401879213",
+     "title": "Chelsea 3-0 Liverpool (Dec 5, 2026) Game Analysis - ESPN"
+    },
+    {
+     "url": "https://www.eplmatches.com/epl/manchester-city-3-3-chelsea-highlights-2026-27/13153/",
+     "title": "Manchester City 3-3 Chelsea Highlights & Match Report"
+    },
+    {
+     "url": "https://hoofoot.net/full-matches/premier-league/chelsea-vs-aston-villa-highlights-december-21-2026/",
+     "title": "Chelsea vs Aston Villa Highlights - December 21, 2026"
+    },
+    {
+     "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/7925064469202080232",
+     "title": "Coventry 1 - 3 Chelsea - Match Report & Highlights"
+    },
+    {
+     "url": "https://sports.yahoo.com/soccer/articles/preview-ipswich-town-vs-chelsea-192000534.html",
+     "title": "PREVIEW | Ipswich Town vs Chelsea: team news, lineups, predictions (Premier League 30/12) - Yahoo Sports"
+    },
+    {
+     "url": "https://thefalse9.com/2026/12/ipswich-town-vs-chelsea-lineups-team-news-joao-pedro-colwill-30-december.html",
+     "title": "Ipswich vs Chelsea Lineups: Jo\u00e3o Pedro Knee, Colwill Back"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+     "title": "Preview: Ipswich Town vs. Chelsea - prediction, team news, lineups - Sports Mole"
+    },
+    {
+     "url": "https://www.chelseafc.com/en/match/coventry-city-vs-chelsea-english-premier-league-2026-12-27",
+     "title": "Coventry City v Chelsea | Match | Official Site | Chelsea Football Club"
+    },
+    {
+     "url": "https://roundtable.io/sports/soccer/premier-league/chelsea/match-day/ipswich-vs-chelsea-premier-league-preview-team-news-prediction-how-to-watch",
+     "title": "Ipswich vs Chelsea: Premier League Preview, Team News, Prediction & How To Watch"
+    },
+    {
+     "url": "https://www.newsbreak.com/the-standard-2033851/5094779119491-chelsea-xi-vs-ipswich-confirmed-team-news-predicted-lineup-injury-latest-for-premier-league",
+     "title": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League - NewsBreak"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/chelsea-given-pedro-injury-update-ahead-of-ipswich-game_611991.html",
+     "title": "Chelsea injury news: Joao Pedro 'update' emerges amid fears over knee issue - Sports Mole"
+    },
+    {
+     "url": "https://www.newsbeep.com/862871/",
+     "title": "Joao Pedro injury latest - and why we won't get an Alonso update - NewsBeep"
+    }
+   ],
+   "model_id": "anthropic/claude-opus-5.6",
+   "cost_usd": 0.361592
+  },
+  "analyses": [
+   {
+    "persona": "Alex the Analyst",
+    "model_id": "anthropic/claude-opus-5.6",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30IPSCFC-IPS": 0.18,
+     "KXEPLGAME-26DEC30IPSCFC-CFC": 0.6,
+     "KXEPLGAME-26DEC30IPSCFC-TIE": 0.22
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Chelsea lead by 13 points and 20 goals of goal difference after 17 games",
+     "Ipswich have one goal in five December league games and no league win since 10 October",
+     "Home advantage helps, but Ipswich's home record is only W2 D3 L3",
+     "Jo\u00e3o Pedro is doubtful, and Chelsea's points return is much lower without him starting"
+    ],
+    "risks": [
+     "Caretaker bounce: Ipswich won the xG 1.37 to 0.99 against Brentford",
+     "Chelsea's away defence is leaky, with one clean sheet in eight",
+     "Late team news on Jo\u00e3o Pedro and possible rotation on short rest",
+     "Small samples: 17 league games and one match under Aluko"
+    ],
+    "reasoning": "A bottom side hosting an upper-mid-table side with far stronger squad quality typically implies an away win chance of roughly 55-65%, with draws in the low 20s. Ipswich's weak attack and goal difference support the upper part of that range, while Jo\u00e3o Pedro's doubt, Chelsea's porous away defence and Ipswich's improved Boxing Day display pull it back slightly. I give little weight to the Jo\u00e3o Pedro points split, the managerial change and past meetings, because the samples are small and the squads have changed.",
+    "error": null,
+    "prompt_tokens": 2526,
+    "completion_tokens": 445,
+    "cost_usd": 0.019004
+   },
+   {
+    "persona": "Jordan the Journalist",
+    "model_id": "openai/gpt-6.3-astra",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30IPSCFC-IPS": 0.17,
+     "KXEPLGAME-26DEC30IPSCFC-CFC": 0.61,
+     "KXEPLGAME-26DEC30IPSCFC-TIE": 0.22
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Chelsea are 13 points ahead with a 20-goal advantage in goal difference.",
+     "Ipswich have scored only once in five December league matches.",
+     "Chelsea have scored 11 goals in their last five league matches.",
+     "Ipswich have lost only three of eight home league games."
+    ],
+    "risks": [
+     "Jo\u00e3o Pedro's availability remains uncertain after his Coventry hat-trick.",
+     "Chelsea have kept just one clean sheet in eight away league games.",
+     "Ipswich showed improvement under caretaker manager Sone Aluko against Brentford.",
+     "Chelsea have one fewer day of recovery and could rotate their squad."
+    ],
+    "reasoning": "Chelsea's superior season-long performance and substantially stronger recent attacking form make them clear favourites. Ipswich's prolonged winless run and scoring difficulties outweigh their relatively competitive home record, although Chelsea's defensive vulnerability leaves meaningful upset potential. Uncertainty surrounding Jo\u00e3o Pedro, fixture congestion and Ipswich's managerial change temper the away-win estimate to 61%.",
+    "error": null,
+    "prompt_tokens": 1311,
+    "completion_tokens": 227,
+    "cost_usd": 0.022184
+   },
+   {
+    "persona": "Casey the Contrarian",
+    "model_id": "google/gemini-4-carbon",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30IPSCFC-IPS": 0.21,
+     "KXEPLGAME-26DEC30IPSCFC-CFC": 0.54,
+     "KXEPLGAME-26DEC30IPSCFC-TIE": 0.25
+    },
+    "confidence": "medium",
+    "key_factors": [
+     "Clear quality gap between 8th-placed Chelsea and bottom-placed Ipswich, who are winless since October with one goal in five December games.",
+     "Ipswich have been far more competitive at home (W2 D3 L3) and generated superior xG in a 0-0 draw in caretaker Sone Aluko's debut.",
+     "Jo\u00e3o Pedro is doubtful with rest advised on a three-day turnaround, and Chelsea average just 1.0 point per game when he does not start.",
+     "Chelsea have kept only one clean sheet in eight away league matches and remain depleted across the backline."
+    ],
+    "risks": [
+     "Jo\u00e3o Pedro could start despite scan precautions, materially boosting Chelsea's attacking ceiling.",
+     "Small-sample noise in Chelsea's with-or-without Jo\u00e3o Pedro split could overstate his absence given attackers like Palmer, Neto, and Rogers.",
+     "Ipswich's prolonged scoring drought could negate any defensive vulnerabilities Chelsea show on the road.",
+     "Late managerial news around Carlos Corber\u00e1n or unannounced lineup rotations ahead of New Year fixtures could shift team morale and strength."
+    ],
+    "reasoning": "Chelsea are rightful favorites given the 13-point gap, superior December form, and Ipswich's severe scoring drought since October. However, the obvious view can overrate an away side with a modest +3 goal difference, one away clean sheet in eight, a three-day turnaround, and a likely rested Jo\u00e3o Pedro\u2014without whom Chelsea's output has dropped sharply. Combined with Ipswich's respectable home resilience (only three losses in eight) and improved underlying metrics in caretaker Sone Aluko's first match, Chelsea's win probability is tempered to 54% alongside meaningful draw and upset chances.",
+    "error": null,
+    "prompt_tokens": 1715,
+    "completion_tokens": 1384,
+    "cost_usd": 0.03454
+   },
+   {
+    "persona": "Goals model",
+    "model_id": "stats/dixon-coles-v1",
+    "status": "ok",
+    "probabilities": {
+     "KXEPLGAME-26DEC30IPSCFC-IPS": 0.2325860126333336,
+     "KXEPLGAME-26DEC30IPSCFC-CFC": 0.5402819759691669,
+     "KXEPLGAME-26DEC30IPSCFC-TIE": 0.22713201139749944
+    },
+    "confidence": null,
+    "key_factors": [],
+    "risks": [],
+    "reasoning": "Expected goals Ipswich Town 1.35, Chelsea 2.12, from results up to 2026-12-27. Knows nothing about injuries, line-ups or rest.",
+    "error": null,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "cost_usd": 0.0
+   }
+  ],
+  "consensus": {
+   "probabilities": {
+    "KXEPLGAME-26DEC30IPSCFC-IPS": 0.1981465031583334,
+    "KXEPLGAME-26DEC30IPSCFC-CFC": 0.5725704939922918,
+    "KXEPLGAME-26DEC30IPSCFC-TIE": 0.22928300284937486
+   },
+   "confidence": 0.7666666666666668,
+   "spread": 0.06999999999999995,
+   "summary": "(No summary: OpenRouter HTTP 402: {\"error\":{\"message\":\"Insufficient credits. Add more using https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://openrouter.ai/settings/credits, or lower max_tokens / prompt size to fi"
+  },
+  "decisions": [
+   {
+    "ticker": "KXEPLGAME-26DEC30IPSCFC-IPS",
+    "recommendation": "PASS",
+    "edge": -0.0026534968416665992,
+    "expected_value": 0.0,
+    "reason": "Edge -0.3% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30IPSCFC-CFC",
+    "recommendation": "PASS",
+    "edge": 0.00042950600770826075,
+    "expected_value": 0.0,
+    "reason": "Edge +0.0% after fees is below 5%"
+   },
+   {
+    "ticker": "KXEPLGAME-26DEC30IPSCFC-TIE",
+    "recommendation": "PASS",
+    "edge": -0.002816997150625139,
+    "expected_value": 0.0,
+    "reason": "Edge -0.3% after fees is below 5%"
+   }
+  ],
+  "orders": [],
+  "results": [],
+  "cost_usd": 0.43732000000000004
+ }
+]
