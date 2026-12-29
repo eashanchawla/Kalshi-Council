@@ -4,7 +4,7 @@
 Wave 1, so those features now start from existing code:
 
 - Features 2 to 5 (research, council, betting, result checker): working for events with several outcomes.
-  Still open: persona rotation between runs, and running the checker on a schedule.
+  Still open: running the checker on a schedule.
 - Feature 1 (markets): the client works. Its two endpoints are stubs.
 - Feature 6 (analytics) and feature 7 (frontend): not started. The endpoints return 501.
 - Wave 2: `services/pipeline.py` and the command line exist. The API run endpoint does not.
