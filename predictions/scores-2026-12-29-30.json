@@ -1,0 +1,214 @@
+{
+ "waiting": [],
+ "match_result": {
+  "Kalshi price": {
+   "matches": 10,
+   "log_loss": 0.8449069254958816,
+   "brier": 0.4879221970496409,
+   "favourite_won": 6
+  },
+  "Council": {
+   "matches": 10,
+   "log_loss": 0.9281723037517431,
+   "brier": 0.5508324339762706,
+   "favourite_won": 6
+  },
+  "anthropic/claude-opus-5.6": {
+   "matches": 10,
+   "log_loss": 0.9167265864650401,
+   "brier": 0.539635,
+   "favourite_won": 6
+  },
+  "openai/gpt-6.3-astra": {
+   "matches": 10,
+   "log_loss": 0.9270887120687465,
+   "brier": 0.55228,
+   "favourite_won": 6
+  },
+  "google/gemini-4-carbon": {
+   "matches": 10,
+   "log_loss": 0.9566457921642437,
+   "brier": 0.57268,
+   "favourite_won": 6
+  },
+  "stats/dixon-coles-v1": {
+   "matches": 10,
+   "log_loss": 0.9177396773117092,
+   "brier": 0.544421006932164,
+   "favourite_won": 6
+  }
+ },
+ "goals": {
+  "Over 2.5": {
+   "Goals model": {
+    "matches": 10,
+    "log_loss": 0.6916301273871353,
+    "brier": 0.24933991703690275,
+    "happened": 6.0
+   },
+   "Kalshi price": {
+    "matches": 10,
+    "log_loss": 0.6913165771093068,
+    "brier": 0.24941999999999998,
+    "happened": 6.0
+   }
+  },
+  "Both score": {
+   "Goals model": {
+    "matches": 10,
+    "log_loss": 0.739313445168096,
+    "brier": 0.27236228728761264,
+    "happened": 5.0
+   },
+   "Kalshi price": {
+    "matches": 10,
+    "log_loss": 0.6836729168241094,
+    "brier": 0.24573750000000003,
+    "happened": 5.0
+   }
+  }
+ },
+ "matches": [
+  {
+   "title": "Hull City vs Leeds United",
+   "winner": "Leeds United",
+   "chance_given_to_winner": {
+    "Kalshi price": 0.533,
+    "Council": 0.4034,
+    "anthropic/claude-opus-5.6": 0.43,
+    "openai/gpt-6.3-astra": 0.39,
+    "google/gemini-4-carbon": 0.38,
+    "stats/dixon-coles-v1": 0.4136
+   },
+   "orders": [
+    {
+     "ticker": "KXEPLGAME-26DEC29HULLEE-LEE",
+     "side": "NO",
+     "contracts": 10,
+     "price": 0.48,
+     "fee": 0.1748,
+     "cost": 4.9748,
+     "broker": "dry_run",
+     "pnl": -4.9748
+    }
+   ]
+  },
+  {
+   "title": "Tottenham vs Brighton",
+   "winner": "Tie",
+   "chance_given_to_winner": {
+    "Kalshi price": 0.2808,
+    "Council": 0.274,
+    "openai/gpt-6.3-astra": 0.26,
+    "google/gemini-4-carbon": 0.27,
+    "anthropic/claude-opus-5.6": 0.27,
+    "stats/dixon-coles-v1": 0.2961
+   },
+   "orders": []
+  },
+  {
+   "title": "Everton vs Manchester City",
+   "winner": "Tie",
+   "chance_given_to_winner": {
+    "Kalshi price": 0.2161,
+    "Council": 0.2367,
+    "google/gemini-4-carbon": 0.24,
+    "anthropic/claude-opus-5.6": 0.22,
+    "openai/gpt-6.3-astra": 0.23,
+    "stats/dixon-coles-v1": 0.2567
+   },
+   "orders": []
+  },
+  {
+   "title": "Coventry vs Brentford",
+   "winner": "Brentford",
+   "chance_given_to_winner": {
+    "Kalshi price": 0.5522,
+    "Council": 0.5254,
+    "anthropic/claude-opus-5.6": 0.53,
+    "openai/gpt-6.3-astra": 0.52,
+    "google/gemini-4-carbon": 0.48,
+    "stats/dixon-coles-v1": 0.5715
+   },
+   "orders": []
+  },
+  {
+   "title": "Crystal Palace vs Bournemouth",
+   "winner": "Bournemouth",
+   "chance_given_to_winner": {
+    "Kalshi price": 0.4826,
+    "Council": 0.4131,
+    "openai/gpt-6.3-astra": 0.44,
+    "google/gemini-4-carbon": 0.37,
+    "anthropic/claude-opus-5.6": 0.42,
+    "stats/dixon-coles-v1": 0.4223
+   },
+   "orders": []
+  },
+  {
+   "title": "Fulham vs Arsenal",
+   "winner": "Arsenal",
+   "chance_given_to_winner": {
+    "Kalshi price": 0.6517,
+    "Council": 0.6139,
+    "google/gemini-4-carbon": 0.61,
+    "anthropic/claude-opus-5.6": 0.635,
+    "openai/gpt-6.3-astra": 0.63,
+    "stats/dixon-coles-v1": 0.5807
+   },
+   "orders": []
+  },
+  {
+   "title": "Manchester United vs Sunderland",
+   "winner": "Manchester United",
+   "chance_given_to_winner": {
+    "Kalshi price": 0.6181,
+    "Council": 0.5467,
+    "anthropic/claude-opus-5.6": 0.6,
+    "openai/gpt-6.3-astra": 0.54,
+    "google/gemini-4-carbon": 0.55,
+    "stats/dixon-coles-v1": 0.4967
+   },
+   "orders": []
+  },
+  {
+   "title": "Newcastle vs Nottingham Forest",
+   "winner": "Tie",
+   "chance_given_to_winner": {
+    "Kalshi price": 0.2736,
+    "Council": 0.2601,
+    "openai/gpt-6.3-astra": 0.25,
+    "google/gemini-4-carbon": 0.26,
+    "anthropic/claude-opus-5.6": 0.255,
+    "stats/dixon-coles-v1": 0.2755
+   },
+   "orders": []
+  },
+  {
+   "title": "Aston Villa vs Liverpool",
+   "winner": "Liverpool",
+   "chance_given_to_winner": {
+    "Kalshi price": 0.3769,
+    "Council": 0.3281,
+    "google/gemini-4-carbon": 0.34,
+    "anthropic/claude-opus-5.6": 0.315,
+    "openai/gpt-6.3-astra": 0.34,
+    "stats/dixon-coles-v1": 0.3172
+   },
+   "orders": []
+  },
+  {
+   "title": "Ipswich Town vs Chelsea",
+   "winner": "Chelsea",
+   "chance_given_to_winner": {
+    "Kalshi price": 0.598,
+    "Council": 0.5726,
+    "anthropic/claude-opus-5.6": 0.6,
+    "openai/gpt-6.3-astra": 0.61,
+    "google/gemini-4-carbon": 0.54,
+    "stats/dixon-coles-v1": 0.5403
+   },
+   "orders": []
+  }
+ ]
+}
